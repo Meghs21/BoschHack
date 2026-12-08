@@ -83,3 +83,9 @@ def test_real_outputs():
     assert ev.height == 2 and not {"label", "is_alert"} & set(ev.columns)
     act = D.activity(PROCESSED)
     assert set(act.columns) == {"ts", "log lines", "error lines"}
+
+
+def test_detail_priority_follows_replay_risk():
+    app = (ROOT / "dashboard" / "app.py").read_text(encoding="utf-8")
+    assert "rec.get('priority'" not in app and 'rec.get("priority"' not in app      # the saved priority is the FINAL risk's
+    assert "PRIORITY.get(risk" in app

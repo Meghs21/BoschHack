@@ -18,6 +18,7 @@ import streamlit as st
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 from dashboard import data as D  # noqa: E402
+from agents.recommender.recommend import PRIORITY  # noqa: E402
 
 OUT, PROCESSED = ROOT / "data" / "outputs", ROOT / "data" / "processed"
 # status colours (reference palette): High = critical, Med = serious, Low = neutral grey; always shown with the word
@@ -130,7 +131,7 @@ with tab_q:
     x, r, rec = d["incidents"][iid], d["risk"][iid], d["recs"].get(iid, {})
     risk = D.risk_as_of(r, asof) if asof else r["risk_now"]
     st.divider()
-    st.markdown(f"### {iid} &nbsp; {badge(risk)} &nbsp; {rec.get('priority', '')}", unsafe_allow_html=True)
+    st.markdown(f"### {iid} &nbsp; {badge(risk)} &nbsp; {PRIORITY.get(risk, '')}", unsafe_allow_html=True)
     st.markdown(f"**{rec.get('title', '-')}** · owner: **{rec.get('owner', '-')}** · {x['start'][:16].replace('T', ' ')} → "
                 f"{x['end'][11:16]} UTC · {x['n_racks']} rack(s) · {x['duration_min']:.0f} min · {x['kind']}")
     if asof and asof < D.t(x["end"]):

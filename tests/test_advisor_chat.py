@@ -99,3 +99,23 @@ def test_key_only_from_environment(monkeypatch):
     assert chat.api_key() == "test-not-a-real-key"
     src = open(chat.__file__, encoding="utf-8").read()
     assert "gsk_" not in src
+
+
+def test_numbers_must_come_from_tools(ctx):
+    from agents.advisor.chat import unbacked_numbers
+    seen = {0.37, 64.0, 519.0, 2336.0}
+    assert unbacked_numbers("37% escalated, 64 racks, 519 lines, 2,336 cited, 3 hints", seen) == []      # fraction -> %, comma
+    assert unbacked_numbers("about 35% chance, 120 racks", seen) == ["120", "35%"]
+    assert unbacked_numbers("L-4221898 on R77-M0-NC-I:J18-U11 at 2005-11-18T13:34:57Z, 13:40, T341, 172.16.96.116:59217", set()) == []
+    tool = json.dumps({"incident_id": "INC-A", "n_racks": 2})
+    f = Fake(tool_msg(("get_incident", {"incident_id": "INC-A"})), text_msg("INC-A has a 35% chance of growing (L-1)."),
+             text_msg("INC-A is on 2 racks (L-1)."))
+    r = Advisor(f, ctx).ask("what is INC-A?")
+    assert r["verified"] and r["fixes"] == 1 and "35%" in f.sent[2]["messages"][-1]["content"]
+
+
+def test_unicode_hyphens_cannot_hide_ids(ctx):
+    f = Fake(text_msg("See INC‑Z and L‑1 on R01."))                          # non-breaking hyphens
+    r = Advisor(f, ctx, max_fixes=0).ask("?")
+    assert not r["verified"] and any("INC-Z is not a known incident" in p for p in r["problems"])
+    assert "INC-Z" in r["answer"] and "‑" not in r["answer"]

@@ -14,6 +14,8 @@ from pathlib import Path
 import polars as pl
 import pytest
 
+from agents.recommender.recommend import PRIORITY
+
 from agents.advisor import tools as T
 from agents.advisor.tools import Context, call
 
@@ -127,6 +129,7 @@ def test_replay_hides_the_future(ctx):
     assert (g["risk_now"], g["n_racks"], g["racks"], g["active"], g["end"], g["duration_min"]) == ("Med", 1, ["R01"], True, None, 6.0)
     assert [t["template_id"] for t in g["threads"]] == ["T20"] and "lines" not in g["threads"][0]    # final counts hidden
     assert g["risk"]["upgraded_at"] is None and len(g["risk"]["live"]) == 1 and "note" in g and "spread" not in g
+    assert g["recommendation"]["priority"] == PRIORITY["Med"]                       # not the final High's P1
     assert [x["log_id"] for x in call(ctx, "get_evidence", {"incident_id": "INC-A"})["lines"]] == ["L-1"]
     assert [x["log_id"] for x in call(ctx, "search_logs", {"start": iso(10, 0), "end": iso(23)})["lines"]] == ["L-1", "L-4"]
     assert call(ctx, "rack_history", {"rack": "R01", "before": iso(23)})["total"] == 1
@@ -135,6 +138,7 @@ def test_replay_hides_the_future(ctx):
     ctx.as_of = at(10, 12)
     g = call(ctx, "get_incident", {"incident_id": "INC-A"})
     assert (g["risk_now"], g["n_racks"], g["racks"]) == ("High", 2, ["R01", "R02"]) and g["risk"]["upgraded_at"] == iso(10, 10)
+    assert g["recommendation"]["priority"] == PRIORITY["High"]
 
 
 # ---------------------------------------------------------------- answer checker

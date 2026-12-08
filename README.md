@@ -41,7 +41,7 @@ We say this on purpose instead of hiding it.
 
 ```bash
 pip install -r requirements.txt
-python -m pytest -q                                  # 231 pass, 1 skipped with the data; a fresh clone without data/processed: 223 pass, 9 skipped
+python -m pytest -q                                  # 234 pass, 1 skipped with the data; a fresh clone without data/processed: 226 pass, 9 skipped
 ```
 
 The data is not in the repo (the raw log is 709 MB). Download `BGL.tar.gz` from LogHub
@@ -64,7 +64,7 @@ export GROQ_API_KEY=...            # PowerShell: $env:GROQ_API_KEY = "..."   nev
 python -m agents.advisor.chat "Why is INC-0384 High risk and what should I do?"
 python -m agents.advisor.chat --as-of 2005-11-18T13:40:00Z "What is happening right now?"
 ```
-Model: `LOGPULSE_LLM_MODEL` (default `llama-3.3-70b-versatile`). Without a key everything else works and the dashboard says how to set one.
+Model: `LOGPULSE_LLM_MODEL` (default `openai/gpt-oss-120b`; answers take ~35–75 s). Without a key everything else works and the dashboard says how to set one.
 
 ## The agents
 
@@ -151,8 +151,14 @@ so whether the actions are right cannot be measured from the data.
 ### Advisor (`agents/advisor/`)
 - **9 tools** (list/get incidents, evidence, log search, top templates, similar past incidents, rack history, metrics, `check_answer`).
 - **Replay-safe**: with an "as of" clock the tools only show what was known then (no future incidents, risk, racks or log lines).
-- **Chat**: the LLM must answer through the tools; its answer is checked (incident ids exist and are visible at the clock, every log id /
-  rack / node is backed). Failed checks go back to the model up to 2 times; if it still fails, the answer is shown **flagged**, never hidden.
+- **Chat**: the LLM must answer through the tools; its answer is checked: incident ids exist and are visible at the clock, every log id /
+  rack / node is backed, and **every number appears in a tool result** (no invented probabilities). Failed checks go back to the model
+  up to 2 times; if it still fails, the answer is shown **flagged**, never hidden.
+- **Live test** (Groq, `openai/gpt-oss-120b`): questions about INC-0384, a replay question at 13:35 and a monthly question were all
+  verified; in replay it reported Med on 5 racks and nothing from the future; when the tools could not answer, it said so.
+  The live test found three problems that are now fixed and tested: an invented percentage, ids written with Unicode hyphens that
+  slipped past the id check, and a replay leak (the saved priority came from the final risk).
+- **Limit**: the checks back ids and numbers, not every sentence. The tool calls are shown with each answer so they can be verified.
 
 ### Dashboard (`dashboard/`)
 Incident queue (all incidents, risk shown as colour + word), incident detail (actions, reasons, threads, cited log lines),
@@ -188,13 +194,13 @@ Time to notice: first alert median **2.4 min** after a failure starts (90% withi
   full test period before the hold-out existed; 9 Agent 5 misses on dev-test were seen and deliberately **not** fixed (that would be tuning on it).
 
 ## Tests
-`python -m pytest -q` → **231 passed, 1 skipped**. Highlights:
+`python -m pytest -q` → **234 passed, 1 skipped**. Highlights:
 - Planted synthetic worlds with known answers for every agent (e.g. 8 planted cases for Agent 2, 11 planted evidence errors the checker must catch).
 - **No-future-data tests**: cutting the data at each decision time gives identical decisions; replay views hide what wasn't known yet.
 - **No-label tests**: static checks plus flipped labels → identical output.
 - Real-data regression tests (skip when the data is missing).
 - **Mutation checks**: planted bugs per component, all caught (Agent 2 5/5, Agent 3 5/5, Agent 4 7/7, Agent 5 11/11, dashboard 5/5, Advisor tools 11/11).
-- The Advisor chat is tested with a scripted fake model (no network).
+- The Advisor chat is tested with a scripted fake model (no network), and was tested live against Groq.
 
 ## Repository layout
 | Path | What |

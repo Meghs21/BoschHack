@@ -27,7 +27,7 @@ from pathlib import Path
 import polars as pl
 
 from agents.recommender.check import LOG_ID, RACK, lookup
-from agents.recommender.recommend import LOCATION
+from agents.recommender.recommend import LOCATION, PRIORITY
 
 LOG_COLS = ["log_id", "ts", "rack", "node", "level", "component", "template_id", "message"]   # never label columns
 MAX_ROWS, MAX_TEXT = 50, 300
@@ -158,7 +158,8 @@ def get_incident(ctx: Context, incident_id: str) -> dict:
         "upgraded_at": r.get("upgraded_at") if r.get("upgraded_at") and ctx.clip(_t(r["upgraded_at"])) == _t(r["upgraded_at"]) else None}
     out = {**b, "racks": racks[:20], "kind": x["kind"], "origin": x.get("origin"), "threads": threads, "risk": risk,
            "recommendation": {k: rec.get(k) for k in ("priority", "category", "title", "owner", "means", "likely_cause", "urgency",
-                                                      "actions", "why_this_category", "also_seen", "verified")}}
+                                                      "actions", "why_this_category", "also_seen", "verified")}
+                              | {"priority": PRIORITY.get(b["risk_now"], rec.get("priority"))}}   # follows the risk AS OF the clock
     if b["active"]:
         out["note"] = ("incident still active at the replay clock: racks/duration/risk are as of the clock; the recommendation text "
                        "was written from the incident's lines up to its end")

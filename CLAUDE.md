@@ -149,13 +149,26 @@ Anthropic/OpenAI tool format, `call(ctx, name, args)` = dispatcher that returns 
   clipped to T. So the Advisor can run inside the dashboard's replay without seeing the future.
 - Outputs bounded (≤ 50 rows, text cut at 300 chars). No label column is ever read.
 - **Advisor chat** (`agents/advisor/chat.py`): an OpenAI-compatible tool-calling loop, default provider **Groq** (`GROQ_API_KEY`,
-  model `LOGPULSE_LLM_MODEL`, default `llama-3.3-70b-versatile`). Model → tools → … → final text → **check**: every incident id it names
-  must exist (and be decided by the replay clock), and `check_answer` on its log ids / racks / nodes (scoped to the incident if it names
+  model `LOGPULSE_LLM_MODEL`, default `openai/gpt-oss-120b`; `llama-3.3-70b-versatile` is not offered on this account). Model → tools → … → final text →
+  **check**: every number must be in a tool result, every incident id it names must exist (and be decided by the replay clock),
+  and `check_answer` on its log ids / racks / nodes (scoped to the incident if it names
   exactly one). Failed checks go back to the model (max 2 fixes); if still failing, the answer is returned with `verified = False`
   and the problems, never hidden. Max 8 model turns; tool results cut at 8,000 chars; tool errors and bad JSON go back to the model.
   CLI: `python -m agents.advisor.chat [--as-of T] "question"`; dashboard tab "Ask the Advisor" (uses the replay clock).
   The key is read from the environment only (Windows: also the User environment in the registry, so no restart is needed for the CLI).
   Never write the key into a file: git on this machine tracks the whole home folder.
+  **Live test (2026-12-08, `openai/gpt-oss-120b`, Groq):** "Why is INC-0384 High risk?", a replay question at 13:35/13:36 and
+  "most incidents per rack in December" → all verified (0–1 fix rounds); in replay it said Med on 5 racks and nothing about
+  the later spread to 64 racks; for the December question it said the tools can't count per rack instead of guessing.
+  Answers take ~35–75 s (reasoning model + fix rounds). The live test found 3 problems, all fixed with tests:
+  (1) an invented "≈35 % escalation probability" passed the id check → new **number check**: every number ≥ 10 or with % must
+  appear in a tool result or the question (fractions back percentages: 0.37 → 37%); ids, rack/node names, dates, times, template
+  ids and IPs are not counted as numbers. (2) the model writes ids with Unicode non-breaking hyphens (INC‑0384), which hid them
+  from the id patterns → hyphens are normalised before checking (and in the answer shown). (3) **a replay leak**: get_incident and
+  the dashboard detail header showed the recommendation's saved priority, which comes from the FINAL risk (P1 for INC-0384 at
+  13:35 while it was Med) → priority now follows the risk as of the clock.
+  The checks back ids and numbers, not every sentence: a wrong reason built from real ids can still pass (seen once: "same rack
+  recent" attributed to R77 without a tool saying which rack). The answer shows the tool calls so an operator can verify.
 
 ### Dashboard (`dashboard/app.py` Streamlit + `dashboard/data.py` testable data layer)
 `python -m streamlit run dashboard/app.py` (or the `logpulse-dashboard` entry in `.claude/launch.json`), port 8501.
@@ -347,6 +360,7 @@ ECOD (PyOD), PCA (loglizer), GBM. Keep the GBM as the Day-2 predictor and retest
 | 2026-12-07 | Slides use the strict (report) rules only | the loose rules credit alerts on other racks |
 | 2026-12-07 | Agent 2 is anomaly detection: main metric = window-level P/R/F1 against label lines | the standard BGL benchmark; the early-warning limits belong to Agent 4 |
 | 2026-12-07 | **a2-0.5**: signal = suspicious errors (error lines minus 121 templates harmless in training) | level-based errors caused 1,733 false alarms, and the ≥ 3 gate caused 498 misses; F1 rose from 0.733 to 0.954 (the EDA notebook's "templates, not severity" advice) |
+| 2026-12-08 | Advisor model = openai/gpt-oss-120b; numbers must come from tools; replay priority follows the risk as of the clock | live test: llama-3.3-70b is not on the account; the model invented a probability that passed the id check; the saved priority leaked the final risk into replay |
 | 2026-12-08 | Advisor LLM = Groq (OpenAI-compatible) with a check-and-fix loop | the key provided is a Groq key; answers must pass the same evidence rules as Agent 5, failures are shown not hidden |
 | 2026-12-08 | Advisor tools first (LLM-agnostic, replay-safe, with an answer checker); LLM later | no API key on this machine; the tools are the part that can leak labels or the future, so they are built and tested first |
 | 2026-12-08 | Dashboard: show every incident sorted by risk, replay clock instead of a generated live stream | "Low = later, never hidden" (Agent 4 finding); replay of the real BGL timeline is the live demo without generating data |
@@ -423,12 +437,15 @@ Measured on the full data, test period. Scripts are in the session scratchpad (d
   (merged) and 23% of failures are split over > 1 incident. Choose the gap on training only, and keep per-signature "threads" inside an incident.
 - Evidence is a 5-line sample per anomaly: incident counts must come from logs (store.py), not from the evidence lists.
 
-## Testing (whole suite 231 pass, 1 skipped)
-**Advisor chat** (`tests/test_advisor_chat.py`, 9 tests, scripted fake model, no network): tool calls run and their results reach the
+## Testing (whole suite 234 pass, 1 skipped)
+**Advisor chat** (`tests/test_advisor_chat.py`, 11 tests, scripted fake model, no network): tool calls run and their results reach the
 model; a bad answer (missing log id, foreign rack) is sent back with the problems and fixed; one that stays bad is returned flagged
 (invented incident id); the replay clock reaches the system prompt and the tools, and naming a future incident fails the check; unknown
 tool / bad JSON go back to the model; step limit; bounded tool output; key only from the environment. The tests caught a real bug:
-the incident-id pattern only matched 4-digit ids, so invented ids like "INC-Z" escaped the check.
+the incident-id pattern only matched 4-digit ids, so invented ids like "INC-Z" escaped the check. Added after the live test: numbers
+must come from tools (35% rejected, 0.37 → 37% and 2,336 accepted, ids/dates/IPs ignored, and the loop sends it back), and Unicode
+hyphens can't hide an invented id. Replay priority: tools at 10:06 give Med's P2, at 10:12 High's P1; a dashboard test forbids the
+saved (final) priority. Both fail when the fix is removed.
 **Advisor tools** (`tests/test_advisor.py`, 15 tests, planted 3-incident world): schemas match function signatures (names, required),
 dispatcher returns errors; filters/order/limit; similar and history are past-only (a later incident is never "similar"); evidence and
 log search; replay at 10:04 / 10:06 / 10:12 (not decided → hidden; Med with 1 rack, no final counts, no future evidence or logs;
@@ -505,7 +522,7 @@ python -m evaluation.run_predictor                   # GBM predictor, scored lik
 python -m agents.correlator.run                      # Agent 3 alone -> incidents.json / .parquet
 python -m evaluation.evaluate_incidents              # incident scorecard + gap sweep (chosen on training)
 python -m agents.log_analyst.remine_templates      # re-mine templates on the existing hand-off (no raw re-parse)
-python -m pytest -q                                  # 231 pass, 1 skipped
+python -m pytest -q                                  # 234 pass, 1 skipped
 python -m agents.advisor.tools [name '<json args>']   # list / call the Advisor tools
 python -m agents.advisor.chat [--as-of T] "question"  # Advisor chat (needs GROQ_API_KEY)
 python -m streamlit run dashboard/app.py              # operator dashboard (port 8501)
