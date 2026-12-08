@@ -1,0 +1,53 @@
+2026-12-07 17:55:41,572 model.features grid: 64 racks x 61841 windows, 538405 eligible cells (13.6%), 17464 positives, 8179 episodes
+2026-12-07 17:55:41,944 run_predictor grid built in 40s
+2026-12-07 17:55:56,659 model.predictor boosting rounds chosen on validation: 300
+2026-12-07 17:56:21,915 run_predictor trained in 80s
+{
+ "importance_top6": {
+  "ev15": 0.0005146979808260578,
+  "sys_ev15": 0.000504583669608308,
+  "z_ev": 0.00024609359165073987,
+  "sys_er15": 0.00022740409447970233,
+  "uniq": 9.91057711856649e-05,
+  "ev24h": 3.796428530295805e-05
+ },
+ "test": {
+  "gbm": {
+   "alert_moments_test": 233,
+   "failure_moments_test": 165,
+   "recall_early": 0.376,
+   "recall": 0.806,
+   "precision": 0.657,
+   "median_lead_min": 70.6,
+   "false_alarms_per_day": 1.24
+  },
+  "naive_er15": {
+   "alert_moments_test": 258,
+   "failure_moments_test": 165,
+   "recall_early": 0.43,
+   "recall": 1.0,
+   "precision": 0.767,
+   "median_lead_min": 78.0,
+   "false_alarms_per_day": 0.93
+  },
+  "gbm_same_alert_count_as_agent2": {
+   "alert_moments_test": 233,
+   "failure_moments_test": 165,
+   "recall_early": 0.376,
+   "recall": 0.806,
+   "precision": 0.657,
+   "median_lead_min": 70.6,
+   "false_alarms_per_day": 1.24
+  },
+  "agent2_a2-0.4": {
+   "alert_moments_test": 233,
+   "failure_moments_test": 168,
+   "recall_early": 0.405,
+   "recall": 0.935,
+   "precision": 0.755,
+   "median_lead_min": 75.3,
+   "false_alarms_per_day": 0.88
+  }
+ },
+ "seconds": 88
+}

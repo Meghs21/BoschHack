@@ -1,0 +1,45 @@
+{
+  "version": "a2-0.5",
+  "data_dir": "C:\\Users\\meghna\\AppData\\Local\\Claude-Data\\claude_pzs8sxrjxfjjc\\scratch-workspaces\\c389bbe5-28d0-4227-a6ac-83bcf8ab4d98\\6551c599-e202-4f31-8df9-9c4158dfb9c9\\scratch-2026-12-07-098b90\\logpulse_agent1\\data\\processed",
+  "config": {
+    "window_min": 5,
+    "baseline_windows": 288,
+    "z_hard": 4.0,
+    "z_soft": 2.5,
+    "spike_volume_z": 3.0,
+    "rare_min_train_count": 5,
+    "merge_gap_min": 10,
+    "cooldown_min": 60,
+    "budget_per_day": 6.0,
+    "budget_step": 0.5,
+    "budget_max_tries": 4,
+    "train_fraction": 0.7,
+    "harmless_min_count": 20,
+    "harmless_max_share": 0.05,
+    "mad_floor": {
+      "error_ratio": 0.05,
+      "susp_errors": 0.25,
+      "new_templates": 1.0,
+      "rare_templates": 1.0,
+      "log_total": 0.25
+    },
+    "min_count": {
+      "error_ratio": [
+        "errors",
+        3
+      ],
+      "susp_errors": [
+        "susp_errors",
+        1
+      ],
+      "new_templates": [
+        "new_templates",
+        2
+      ],
+      "rare_templates": [
+        "rare_templates",
+        2
+      ]
+    }
+  }
+}

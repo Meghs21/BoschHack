@@ -1,0 +1,4502 @@
+[
+  {
+    "rack": "R62",
+    "ts": "2005-11-04T17:40:00Z",
+    "total": 15616,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 38.62,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R62",
+    "ts": "2005-11-04T17:30:00Z",
+    "total": 10240,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 36.94,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R62",
+    "ts": "2005-11-04T17:50:00Z",
+    "total": 10240,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 36.94,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R62",
+    "ts": "2005-11-04T18:05:00Z",
+    "total": 10240,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 36.94,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R63",
+    "ts": "2005-11-10T02:45:00Z",
+    "total": 10240,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 36.94,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R63",
+    "ts": "2005-11-04T23:30:00Z",
+    "total": 9505,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 36.64,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R67",
+    "ts": "2005-11-03T23:10:00Z",
+    "total": 9344,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 36.57,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R66",
+    "ts": "2005-11-03T23:10:00Z",
+    "total": 9225,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 36.52,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R63",
+    "ts": "2005-11-04T23:50:00Z",
+    "total": 9195,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 36.51,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R62",
+    "ts": "2005-11-04T18:00:00Z",
+    "total": 9024,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 36.43,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R67",
+    "ts": "2005-11-03T23:25:00Z",
+    "total": 7920,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 35.91,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R66",
+    "ts": "2005-11-03T22:50:00Z",
+    "total": 7294,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 35.58,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R67",
+    "ts": "2005-11-03T23:05:00Z",
+    "total": 7254,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 35.56,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R66",
+    "ts": "2005-11-03T23:05:00Z",
+    "total": 6976,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 35.4,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R66",
+    "ts": "2005-11-03T23:25:00Z",
+    "total": 6826,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 35.31,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R67",
+    "ts": "2005-11-03T22:50:00Z",
+    "total": 6536,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 35.14,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R62",
+    "ts": "2005-11-04T18:15:00Z",
+    "total": 6491,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 35.11,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R66",
+    "ts": "2005-11-03T23:30:00Z",
+    "total": 6158,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 34.9,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R67",
+    "ts": "2005-11-03T23:20:00Z",
+    "total": 6061,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 34.84,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R62",
+    "ts": "2005-11-04T16:55:00Z",
+    "total": 6009,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 34.8,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R67",
+    "ts": "2005-11-03T23:30:00Z",
+    "total": 5864,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 34.71,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R00",
+    "ts": "2005-08-03T01:00:00Z",
+    "total": 5584,
+    "errors": 2840,
+    "error_ratio": 0.5086,
+    "z_log_total": 34.51,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R66",
+    "ts": "2005-11-03T23:20:00Z",
+    "total": 5547,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 34.48,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R62",
+    "ts": "2005-11-04T22:10:00Z",
+    "total": 5128,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 34.17,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R63",
+    "ts": "2005-11-11T07:10:00Z",
+    "total": 5124,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 34.17,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R62",
+    "ts": "2005-11-04T18:40:00Z",
+    "total": 5120,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 34.16,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R62",
+    "ts": "2005-11-04T18:55:00Z",
+    "total": 5120,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 34.16,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R62",
+    "ts": "2005-11-08T00:15:00Z",
+    "total": 5120,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 34.16,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R62",
+    "ts": "2005-11-08T18:15:00Z",
+    "total": 5120,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 34.16,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R62",
+    "ts": "2005-11-08T19:15:00Z",
+    "total": 5120,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 34.16,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R62",
+    "ts": "2005-11-09T23:35:00Z",
+    "total": 5120,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 34.16,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R62",
+    "ts": "2005-11-10T00:25:00Z",
+    "total": 5120,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 34.16,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R63",
+    "ts": "2005-11-04T19:10:00Z",
+    "total": 5120,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 34.16,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R63",
+    "ts": "2005-11-04T21:30:00Z",
+    "total": 5120,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 34.16,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R63",
+    "ts": "2005-11-04T21:50:00Z",
+    "total": 5120,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 34.16,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R63",
+    "ts": "2005-11-08T00:00:00Z",
+    "total": 5120,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 34.16,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R63",
+    "ts": "2005-11-08T00:10:00Z",
+    "total": 5120,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 34.16,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R63",
+    "ts": "2005-11-08T19:25:00Z",
+    "total": 5120,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 34.16,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R63",
+    "ts": "2005-11-08T22:40:00Z",
+    "total": 5120,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 34.16,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R63",
+    "ts": "2005-11-10T00:35:00Z",
+    "total": 5120,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 34.16,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R63",
+    "ts": "2005-11-10T00:50:00Z",
+    "total": 5120,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 34.16,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R63",
+    "ts": "2005-11-11T07:00:00Z",
+    "total": 5120,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 34.16,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R62",
+    "ts": "2005-11-04T17:35:00Z",
+    "total": 4872,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 33.97,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R27",
+    "ts": "2005-06-14T17:20:00Z",
+    "total": 4695,
+    "errors": 4695,
+    "error_ratio": 1.0,
+    "z_log_total": 33.82,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R62",
+    "ts": "2005-11-09T23:45:00Z",
+    "total": 4657,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 33.79,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R63",
+    "ts": "2005-11-10T00:25:00Z",
+    "total": 4652,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 33.78,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R27",
+    "ts": "2005-06-14T17:50:00Z",
+    "total": 4639,
+    "errors": 4639,
+    "error_ratio": 1.0,
+    "z_log_total": 33.77,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R26",
+    "ts": "2005-06-14T17:45:00Z",
+    "total": 4636,
+    "errors": 4636,
+    "error_ratio": 1.0,
+    "z_log_total": 33.77,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R26",
+    "ts": "2005-06-14T18:00:00Z",
+    "total": 4602,
+    "errors": 4602,
+    "error_ratio": 1.0,
+    "z_log_total": 33.74,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R27",
+    "ts": "2005-06-14T18:05:00Z",
+    "total": 4576,
+    "errors": 4576,
+    "error_ratio": 1.0,
+    "z_log_total": 33.72,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R27",
+    "ts": "2005-06-14T17:40:00Z",
+    "total": 4558,
+    "errors": 4558,
+    "error_ratio": 1.0,
+    "z_log_total": 33.7,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R27",
+    "ts": "2005-06-14T18:10:00Z",
+    "total": 4480,
+    "errors": 4480,
+    "error_ratio": 1.0,
+    "z_log_total": 33.63,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R27",
+    "ts": "2005-06-14T17:35:00Z",
+    "total": 4448,
+    "errors": 4448,
+    "error_ratio": 1.0,
+    "z_log_total": 33.6,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R27",
+    "ts": "2005-06-14T17:55:00Z",
+    "total": 4417,
+    "errors": 4417,
+    "error_ratio": 1.0,
+    "z_log_total": 33.57,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R26",
+    "ts": "2005-06-14T18:05:00Z",
+    "total": 4365,
+    "errors": 4365,
+    "error_ratio": 1.0,
+    "z_log_total": 33.53,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R26",
+    "ts": "2005-06-14T17:50:00Z",
+    "total": 4356,
+    "errors": 4356,
+    "error_ratio": 1.0,
+    "z_log_total": 33.52,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R26",
+    "ts": "2005-06-14T17:40:00Z",
+    "total": 4354,
+    "errors": 4354,
+    "error_ratio": 1.0,
+    "z_log_total": 33.52,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R27",
+    "ts": "2005-06-14T17:25:00Z",
+    "total": 4352,
+    "errors": 4352,
+    "error_ratio": 1.0,
+    "z_log_total": 33.51,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R26",
+    "ts": "2005-06-14T18:10:00Z",
+    "total": 4341,
+    "errors": 4341,
+    "error_ratio": 1.0,
+    "z_log_total": 33.5,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R27",
+    "ts": "2005-06-14T17:45:00Z",
+    "total": 4338,
+    "errors": 4338,
+    "error_ratio": 1.0,
+    "z_log_total": 33.5,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R62",
+    "ts": "2005-08-26T18:45:00Z",
+    "total": 4335,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 33.5,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R26",
+    "ts": "2005-06-14T17:55:00Z",
+    "total": 4332,
+    "errors": 4332,
+    "error_ratio": 1.0,
+    "z_log_total": 33.5,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R67",
+    "ts": "2005-08-26T19:25:00Z",
+    "total": 4283,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 33.45,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R66",
+    "ts": "2005-08-26T19:25:00Z",
+    "total": 4277,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 33.44,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R27",
+    "ts": "2005-06-14T18:00:00Z",
+    "total": 4256,
+    "errors": 4256,
+    "error_ratio": 1.0,
+    "z_log_total": 33.43,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R62",
+    "ts": "2005-11-04T17:00:00Z",
+    "total": 4231,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 33.4,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R62",
+    "ts": "2005-11-10T00:10:00Z",
+    "total": 4214,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 33.39,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R62",
+    "ts": "2005-08-26T19:00:00Z",
+    "total": 4165,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 33.34,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R27",
+    "ts": "2005-06-14T17:30:00Z",
+    "total": 4128,
+    "errors": 4128,
+    "error_ratio": 1.0,
+    "z_log_total": 33.3,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R63",
+    "ts": "2005-08-26T19:00:00Z",
+    "total": 4096,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 33.27,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R62",
+    "ts": "2005-11-08T18:25:00Z",
+    "total": 3905,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 33.08,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R66",
+    "ts": "2005-08-26T19:20:00Z",
+    "total": 3808,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 32.98,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R62",
+    "ts": "2005-11-04T18:10:00Z",
+    "total": 3757,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 32.93,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R62",
+    "ts": "2005-11-08T18:05:00Z",
+    "total": 3692,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 32.86,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R67",
+    "ts": "2005-08-26T19:20:00Z",
+    "total": 3676,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 32.84,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R63",
+    "ts": "2005-11-08T21:10:00Z",
+    "total": 3640,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 32.8,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R67",
+    "ts": "2005-11-03T22:45:00Z",
+    "total": 3538,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 32.69,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R62",
+    "ts": "2005-11-04T22:15:00Z",
+    "total": 3270,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 32.37,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R62",
+    "ts": "2005-11-03T23:50:00Z",
+    "total": 3041,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 32.08,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R62",
+    "ts": "2005-11-04T22:05:00Z",
+    "total": 3012,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 32.04,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R62",
+    "ts": "2005-11-08T22:30:00Z",
+    "total": 2902,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 31.89,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R66",
+    "ts": "2005-11-03T22:45:00Z",
+    "total": 2868,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 31.85,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R61",
+    "ts": "2005-11-03T22:50:00Z",
+    "total": 2816,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 31.77,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R64",
+    "ts": "2005-11-03T22:45:00Z",
+    "total": 2816,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 31.77,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R64",
+    "ts": "2005-11-03T23:45:00Z",
+    "total": 2796,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 31.75,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R25",
+    "ts": "2005-06-14T18:20:00Z",
+    "total": 2688,
+    "errors": 2688,
+    "error_ratio": 1.0,
+    "z_log_total": 31.59,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R20",
+    "ts": "2005-06-14T16:55:00Z",
+    "total": 2599,
+    "errors": 2599,
+    "error_ratio": 1.0,
+    "z_log_total": 31.45,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R60",
+    "ts": "2005-08-26T19:10:00Z",
+    "total": 2589,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 31.44,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R60",
+    "ts": "2005-11-03T22:50:00Z",
+    "total": 2528,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 31.34,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R64",
+    "ts": "2005-08-26T19:10:00Z",
+    "total": 2528,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 31.34,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R20",
+    "ts": "2005-06-14T18:25:00Z",
+    "total": 2504,
+    "errors": 2504,
+    "error_ratio": 1.0,
+    "z_log_total": 31.3,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R21",
+    "ts": "2005-06-14T18:20:00Z",
+    "total": 2496,
+    "errors": 2496,
+    "error_ratio": 1.0,
+    "z_log_total": 31.29,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R65",
+    "ts": "2005-11-03T22:45:00Z",
+    "total": 2480,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 31.27,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R20",
+    "ts": "2005-06-14T18:05:00Z",
+    "total": 2478,
+    "errors": 2478,
+    "error_ratio": 1.0,
+    "z_log_total": 31.26,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R21",
+    "ts": "2005-06-14T16:55:00Z",
+    "total": 2464,
+    "errors": 2464,
+    "error_ratio": 1.0,
+    "z_log_total": 31.24,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R65",
+    "ts": "2005-11-03T22:50:00Z",
+    "total": 2448,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 31.21,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R60",
+    "ts": "2005-11-03T22:45:00Z",
+    "total": 2432,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 31.19,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R10",
+    "ts": "2005-08-03T01:00:00Z",
+    "total": 2423,
+    "errors": 1238,
+    "error_ratio": 0.5109,
+    "z_log_total": 31.17,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R20",
+    "ts": "2005-06-14T17:20:00Z",
+    "total": 2403,
+    "errors": 2403,
+    "error_ratio": 1.0,
+    "z_log_total": 31.14,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R25",
+    "ts": "2005-06-14T17:40:00Z",
+    "total": 2400,
+    "errors": 2400,
+    "error_ratio": 1.0,
+    "z_log_total": 31.13,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R17",
+    "ts": "2005-07-24T00:35:00Z",
+    "total": 2396,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 31.13,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R24",
+    "ts": "2005-06-14T16:40:00Z",
+    "total": 2395,
+    "errors": 2395,
+    "error_ratio": 1.0,
+    "z_log_total": 31.13,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R24",
+    "ts": "2005-06-14T18:25:00Z",
+    "total": 2385,
+    "errors": 2385,
+    "error_ratio": 1.0,
+    "z_log_total": 31.11,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R24",
+    "ts": "2005-06-14T18:20:00Z",
+    "total": 2383,
+    "errors": 2383,
+    "error_ratio": 1.0,
+    "z_log_total": 31.11,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R65",
+    "ts": "2005-11-03T23:45:00Z",
+    "total": 2380,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 31.1,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R21",
+    "ts": "2005-06-14T16:35:00Z",
+    "total": 2368,
+    "errors": 2368,
+    "error_ratio": 1.0,
+    "z_log_total": 31.08,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R25",
+    "ts": "2005-06-14T18:25:00Z",
+    "total": 2368,
+    "errors": 2368,
+    "error_ratio": 1.0,
+    "z_log_total": 31.08,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R60",
+    "ts": "2005-11-03T23:45:00Z",
+    "total": 2368,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 31.08,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R21",
+    "ts": "2005-06-14T18:10:00Z",
+    "total": 2364,
+    "errors": 2364,
+    "error_ratio": 1.0,
+    "z_log_total": 31.07,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R24",
+    "ts": "2005-06-14T16:55:00Z",
+    "total": 2360,
+    "errors": 2360,
+    "error_ratio": 1.0,
+    "z_log_total": 31.07,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R21",
+    "ts": "2005-06-14T17:25:00Z",
+    "total": 2343,
+    "errors": 2343,
+    "error_ratio": 1.0,
+    "z_log_total": 31.04,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R25",
+    "ts": "2005-06-14T17:45:00Z",
+    "total": 2336,
+    "errors": 2336,
+    "error_ratio": 1.0,
+    "z_log_total": 31.03,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R64",
+    "ts": "2005-08-26T19:05:00Z",
+    "total": 2336,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 31.03,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R65",
+    "ts": "2005-08-26T19:05:00Z",
+    "total": 2336,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 31.03,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R65",
+    "ts": "2005-08-26T19:10:00Z",
+    "total": 2320,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 31.0,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R20",
+    "ts": "2005-06-14T16:40:00Z",
+    "total": 2304,
+    "errors": 2304,
+    "error_ratio": 1.0,
+    "z_log_total": 30.97,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R21",
+    "ts": "2005-06-14T16:40:00Z",
+    "total": 2304,
+    "errors": 2304,
+    "error_ratio": 1.0,
+    "z_log_total": 30.97,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R21",
+    "ts": "2005-06-14T18:25:00Z",
+    "total": 2304,
+    "errors": 2304,
+    "error_ratio": 1.0,
+    "z_log_total": 30.97,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R24",
+    "ts": "2005-06-14T17:50:00Z",
+    "total": 2302,
+    "errors": 2302,
+    "error_ratio": 1.0,
+    "z_log_total": 30.97,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R21",
+    "ts": "2005-06-14T17:45:00Z",
+    "total": 2298,
+    "errors": 2298,
+    "error_ratio": 1.0,
+    "z_log_total": 30.96,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R24",
+    "ts": "2005-06-14T17:30:00Z",
+    "total": 2290,
+    "errors": 2290,
+    "error_ratio": 1.0,
+    "z_log_total": 30.95,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R20",
+    "ts": "2005-06-14T18:20:00Z",
+    "total": 2264,
+    "errors": 2264,
+    "error_ratio": 1.0,
+    "z_log_total": 30.9,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R20",
+    "ts": "2005-06-14T17:50:00Z",
+    "total": 2239,
+    "errors": 2239,
+    "error_ratio": 1.0,
+    "z_log_total": 30.86,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R24",
+    "ts": "2005-06-14T18:15:00Z",
+    "total": 2239,
+    "errors": 2239,
+    "error_ratio": 1.0,
+    "z_log_total": 30.86,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R20",
+    "ts": "2005-06-14T17:35:00Z",
+    "total": 2237,
+    "errors": 2237,
+    "error_ratio": 1.0,
+    "z_log_total": 30.85,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R64",
+    "ts": "2005-11-03T22:50:00Z",
+    "total": 2228,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 30.84,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R62",
+    "ts": "2005-11-08T22:35:00Z",
+    "total": 2226,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 30.83,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R21",
+    "ts": "2005-06-14T18:00:00Z",
+    "total": 2208,
+    "errors": 2208,
+    "error_ratio": 1.0,
+    "z_log_total": 30.8,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R24",
+    "ts": "2005-06-14T17:35:00Z",
+    "total": 2208,
+    "errors": 2208,
+    "error_ratio": 1.0,
+    "z_log_total": 30.8,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R25",
+    "ts": "2005-06-14T16:55:00Z",
+    "total": 2208,
+    "errors": 2208,
+    "error_ratio": 1.0,
+    "z_log_total": 30.8,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R24",
+    "ts": "2005-06-14T18:10:00Z",
+    "total": 2177,
+    "errors": 2177,
+    "error_ratio": 1.0,
+    "z_log_total": 30.74,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R21",
+    "ts": "2005-06-14T17:35:00Z",
+    "total": 2176,
+    "errors": 2176,
+    "error_ratio": 1.0,
+    "z_log_total": 30.74,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R25",
+    "ts": "2005-06-14T17:55:00Z",
+    "total": 2169,
+    "errors": 2169,
+    "error_ratio": 1.0,
+    "z_log_total": 30.73,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R61",
+    "ts": "2005-11-03T22:45:00Z",
+    "total": 2154,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 30.7,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R25",
+    "ts": "2005-06-14T18:00:00Z",
+    "total": 2151,
+    "errors": 2151,
+    "error_ratio": 1.0,
+    "z_log_total": 30.7,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R24",
+    "ts": "2005-06-14T16:35:00Z",
+    "total": 2149,
+    "errors": 2149,
+    "error_ratio": 1.0,
+    "z_log_total": 30.69,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R24",
+    "ts": "2005-06-14T17:20:00Z",
+    "total": 2144,
+    "errors": 2144,
+    "error_ratio": 1.0,
+    "z_log_total": 30.68,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R24",
+    "ts": "2005-06-14T17:55:00Z",
+    "total": 2144,
+    "errors": 2144,
+    "error_ratio": 1.0,
+    "z_log_total": 30.68,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R24",
+    "ts": "2005-06-14T18:05:00Z",
+    "total": 2144,
+    "errors": 2144,
+    "error_ratio": 1.0,
+    "z_log_total": 30.68,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R25",
+    "ts": "2005-06-14T17:50:00Z",
+    "total": 2144,
+    "errors": 2144,
+    "error_ratio": 1.0,
+    "z_log_total": 30.68,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R20",
+    "ts": "2005-06-14T18:00:00Z",
+    "total": 2130,
+    "errors": 2130,
+    "error_ratio": 1.0,
+    "z_log_total": 30.66,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R24",
+    "ts": "2005-06-14T17:25:00Z",
+    "total": 2126,
+    "errors": 2126,
+    "error_ratio": 1.0,
+    "z_log_total": 30.65,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R62",
+    "ts": "2005-11-04T22:00:00Z",
+    "total": 2124,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 30.65,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R21",
+    "ts": "2005-06-14T17:40:00Z",
+    "total": 2118,
+    "errors": 2118,
+    "error_ratio": 1.0,
+    "z_log_total": 30.63,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R37",
+    "ts": "2005-12-01T14:40:00Z",
+    "total": 2116,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 30.63,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R24",
+    "ts": "2005-06-14T17:45:00Z",
+    "total": 2114,
+    "errors": 2114,
+    "error_ratio": 1.0,
+    "z_log_total": 30.63,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R20",
+    "ts": "2005-06-14T17:25:00Z",
+    "total": 2112,
+    "errors": 2112,
+    "error_ratio": 1.0,
+    "z_log_total": 30.62,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R20",
+    "ts": "2005-06-14T18:10:00Z",
+    "total": 2112,
+    "errors": 2112,
+    "error_ratio": 1.0,
+    "z_log_total": 30.62,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R21",
+    "ts": "2005-06-14T17:55:00Z",
+    "total": 2112,
+    "errors": 2112,
+    "error_ratio": 1.0,
+    "z_log_total": 30.62,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R25",
+    "ts": "2005-06-14T17:20:00Z",
+    "total": 2112,
+    "errors": 2112,
+    "error_ratio": 1.0,
+    "z_log_total": 30.62,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R25",
+    "ts": "2005-06-14T18:05:00Z",
+    "total": 2112,
+    "errors": 2112,
+    "error_ratio": 1.0,
+    "z_log_total": 30.62,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R17",
+    "ts": "2005-07-24T00:45:00Z",
+    "total": 2100,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 30.6,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R71",
+    "ts": "2005-12-01T16:35:00Z",
+    "total": 2095,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 30.59,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R05",
+    "ts": "2005-12-01T16:30:00Z",
+    "total": 2087,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 30.58,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R06",
+    "ts": "2005-12-01T14:35:00Z",
+    "total": 2083,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 30.57,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R60",
+    "ts": "2005-08-26T19:05:00Z",
+    "total": 2083,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 30.57,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R04",
+    "ts": "2005-12-01T14:35:00Z",
+    "total": 2082,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 30.57,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R14",
+    "ts": "2005-12-01T14:35:00Z",
+    "total": 2082,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 30.57,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R62",
+    "ts": "2005-12-01T16:40:00Z",
+    "total": 2082,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 30.57,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R71",
+    "ts": "2005-12-01T14:40:00Z",
+    "total": 2082,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 30.57,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R20",
+    "ts": "2005-06-14T17:55:00Z",
+    "total": 2081,
+    "errors": 2081,
+    "error_ratio": 1.0,
+    "z_log_total": 30.56,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R03",
+    "ts": "2005-12-01T16:30:00Z",
+    "total": 2080,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 30.56,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R21",
+    "ts": "2005-06-14T17:50:00Z",
+    "total": 2080,
+    "errors": 2080,
+    "error_ratio": 1.0,
+    "z_log_total": 30.56,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R24",
+    "ts": "2005-06-14T18:00:00Z",
+    "total": 2080,
+    "errors": 2080,
+    "error_ratio": 1.0,
+    "z_log_total": 30.56,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R62",
+    "ts": "2005-11-03T23:45:00Z",
+    "total": 2080,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 30.56,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R62",
+    "ts": "2005-12-01T14:45:00Z",
+    "total": 2079,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 30.56,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R74",
+    "ts": "2005-12-01T16:35:00Z",
+    "total": 2078,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 30.56,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R05",
+    "ts": "2005-12-01T14:35:00Z",
+    "total": 2075,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 30.55,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R21",
+    "ts": "2005-06-14T17:20:00Z",
+    "total": 2073,
+    "errors": 2073,
+    "error_ratio": 1.0,
+    "z_log_total": 30.55,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R20",
+    "ts": "2005-06-14T17:40:00Z",
+    "total": 2071,
+    "errors": 2071,
+    "error_ratio": 1.0,
+    "z_log_total": 30.55,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R56",
+    "ts": "2005-12-01T14:40:00Z",
+    "total": 2061,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 30.53,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R20",
+    "ts": "2005-06-14T17:30:00Z",
+    "total": 2060,
+    "errors": 2060,
+    "error_ratio": 1.0,
+    "z_log_total": 30.52,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R32",
+    "ts": "2005-12-01T14:40:00Z",
+    "total": 2057,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 30.52,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R20",
+    "ts": "2005-06-14T18:15:00Z",
+    "total": 2056,
+    "errors": 2056,
+    "error_ratio": 1.0,
+    "z_log_total": 30.52,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R24",
+    "ts": "2005-06-25T10:20:00Z",
+    "total": 2055,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 30.51,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R01",
+    "ts": "2005-12-01T14:35:00Z",
+    "total": 2054,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 30.51,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R61",
+    "ts": "2005-12-01T16:40:00Z",
+    "total": 2054,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 30.51,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R22",
+    "ts": "2005-12-01T14:50:00Z",
+    "total": 2053,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 30.51,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R00",
+    "ts": "2005-12-01T14:35:00Z",
+    "total": 2052,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 30.51,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R21",
+    "ts": "2005-06-14T18:05:00Z",
+    "total": 2052,
+    "errors": 2052,
+    "error_ratio": 1.0,
+    "z_log_total": 30.51,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R22",
+    "ts": "2005-12-01T16:45:00Z",
+    "total": 2052,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 30.51,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R26",
+    "ts": "2005-06-09T04:05:00Z",
+    "total": 2052,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 30.51,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R35",
+    "ts": "2005-12-01T14:35:00Z",
+    "total": 2052,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 30.51,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R07",
+    "ts": "2005-12-01T16:30:00Z",
+    "total": 2051,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 30.51,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R34",
+    "ts": "2005-12-01T16:30:00Z",
+    "total": 2051,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 30.51,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R56",
+    "ts": "2005-12-01T16:35:00Z",
+    "total": 2051,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 30.51,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R65",
+    "ts": "2005-12-01T16:40:00Z",
+    "total": 2051,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 30.51,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R66",
+    "ts": "2005-12-01T16:40:00Z",
+    "total": 2051,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 30.51,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R06",
+    "ts": "2005-07-07T14:35:00Z",
+    "total": 2049,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 30.5,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R06",
+    "ts": "2005-07-07T14:55:00Z",
+    "total": 2049,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 30.5,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R13",
+    "ts": "2005-12-01T14:35:00Z",
+    "total": 2049,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 30.5,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R00",
+    "ts": "2005-07-03T00:45:00Z",
+    "total": 2048,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 30.5,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R00",
+    "ts": "2005-07-15T15:40:00Z",
+    "total": 2048,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 30.5,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R00",
+    "ts": "2005-07-23T17:25:00Z",
+    "total": 2048,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 30.5,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R01",
+    "ts": "2005-07-03T00:45:00Z",
+    "total": 2048,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 30.5,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R01",
+    "ts": "2005-07-14T02:45:00Z",
+    "total": 2048,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 30.5,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R01",
+    "ts": "2005-07-15T15:40:00Z",
+    "total": 2048,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 30.5,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R01",
+    "ts": "2005-07-23T17:25:00Z",
+    "total": 2048,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 30.5,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R02",
+    "ts": "2005-12-01T14:35:00Z",
+    "total": 2048,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 30.5,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R04",
+    "ts": "2005-07-03T00:45:00Z",
+    "total": 2048,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 30.5,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R04",
+    "ts": "2005-07-15T15:40:00Z",
+    "total": 2048,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 30.5,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R04",
+    "ts": "2005-07-23T17:25:00Z",
+    "total": 2048,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 30.5,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R05",
+    "ts": "2005-07-03T00:45:00Z",
+    "total": 2048,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 30.5,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R05",
+    "ts": "2005-07-14T02:45:00Z",
+    "total": 2048,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 30.5,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R05",
+    "ts": "2005-07-15T15:40:00Z",
+    "total": 2048,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 30.5,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R05",
+    "ts": "2005-07-23T17:25:00Z",
+    "total": 2048,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 30.5,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R06",
+    "ts": "2005-07-01T09:20:00Z",
+    "total": 2048,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 30.5,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R07",
+    "ts": "2005-07-01T09:20:00Z",
+    "total": 2048,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 30.5,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R07",
+    "ts": "2005-07-07T14:35:00Z",
+    "total": 2048,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 30.5,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R07",
+    "ts": "2005-07-07T14:55:00Z",
+    "total": 2048,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 30.5,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R12",
+    "ts": "2005-12-01T14:35:00Z",
+    "total": 2048,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 30.5,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R14",
+    "ts": "2005-07-24T00:55:00Z",
+    "total": 2048,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 30.5,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R15",
+    "ts": "2005-07-24T00:55:00Z",
+    "total": 2048,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 30.5,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R16",
+    "ts": "2005-12-01T14:35:00Z",
+    "total": 2048,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 30.5,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R20",
+    "ts": "2005-06-14T16:35:00Z",
+    "total": 2048,
+    "errors": 2048,
+    "error_ratio": 1.0,
+    "z_log_total": 30.5,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R20",
+    "ts": "2005-06-14T17:45:00Z",
+    "total": 2048,
+    "errors": 2048,
+    "error_ratio": 1.0,
+    "z_log_total": 30.5,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R20",
+    "ts": "2005-06-25T10:20:00Z",
+    "total": 2048,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 30.5,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R21",
+    "ts": "2005-06-14T17:30:00Z",
+    "total": 2048,
+    "errors": 2048,
+    "error_ratio": 1.0,
+    "z_log_total": 30.5,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R21",
+    "ts": "2005-06-14T18:15:00Z",
+    "total": 2048,
+    "errors": 2048,
+    "error_ratio": 1.0,
+    "z_log_total": 30.5,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R21",
+    "ts": "2005-06-14T18:30:00Z",
+    "total": 2048,
+    "errors": 2048,
+    "error_ratio": 1.0,
+    "z_log_total": 30.5,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R21",
+    "ts": "2005-06-25T10:20:00Z",
+    "total": 2048,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 30.5,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R21",
+    "ts": "2005-12-01T14:50:00Z",
+    "total": 2048,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 30.5,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R23",
+    "ts": "2005-12-01T14:50:00Z",
+    "total": 2048,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 30.5,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R23",
+    "ts": "2005-12-01T16:45:00Z",
+    "total": 2048,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 30.5,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R24",
+    "ts": "2005-06-14T17:40:00Z",
+    "total": 2048,
+    "errors": 2048,
+    "error_ratio": 1.0,
+    "z_log_total": 30.5,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R24",
+    "ts": "2005-12-01T14:50:00Z",
+    "total": 2048,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 30.5,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R25",
+    "ts": "2005-06-14T17:25:00Z",
+    "total": 2048,
+    "errors": 2048,
+    "error_ratio": 1.0,
+    "z_log_total": 30.5,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R25",
+    "ts": "2005-06-14T17:30:00Z",
+    "total": 2048,
+    "errors": 2048,
+    "error_ratio": 1.0,
+    "z_log_total": 30.5,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R25",
+    "ts": "2005-06-14T17:35:00Z",
+    "total": 2048,
+    "errors": 2048,
+    "error_ratio": 1.0,
+    "z_log_total": 30.5,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R25",
+    "ts": "2005-06-14T18:10:00Z",
+    "total": 2048,
+    "errors": 2048,
+    "error_ratio": 1.0,
+    "z_log_total": 30.5,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R25",
+    "ts": "2005-06-14T18:15:00Z",
+    "total": 2048,
+    "errors": 2048,
+    "error_ratio": 1.0,
+    "z_log_total": 30.5,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R25",
+    "ts": "2005-06-25T10:20:00Z",
+    "total": 2048,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 30.5,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R25",
+    "ts": "2005-12-01T14:50:00Z",
+    "total": 2048,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 30.5,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R26",
+    "ts": "2005-12-01T14:50:00Z",
+    "total": 2048,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 30.5,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R27",
+    "ts": "2005-06-09T04:05:00Z",
+    "total": 2048,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 30.5,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R27",
+    "ts": "2005-12-01T14:50:00Z",
+    "total": 2048,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 30.5,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R27",
+    "ts": "2005-12-01T16:45:00Z",
+    "total": 2048,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 30.5,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R30",
+    "ts": "2005-12-01T14:35:00Z",
+    "total": 2048,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 30.5,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R33",
+    "ts": "2005-12-01T14:40:00Z",
+    "total": 2048,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 30.5,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R33",
+    "ts": "2005-12-01T16:30:00Z",
+    "total": 2048,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 30.5,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R36",
+    "ts": "2005-12-01T16:30:00Z",
+    "total": 2048,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 30.5,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R41",
+    "ts": "2005-12-01T14:45:00Z",
+    "total": 2048,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 30.5,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R41",
+    "ts": "2005-12-01T16:40:00Z",
+    "total": 2048,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 30.5,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R42",
+    "ts": "2005-12-01T14:50:00Z",
+    "total": 2048,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 30.5,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R43",
+    "ts": "2005-12-01T14:50:00Z",
+    "total": 2048,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 30.5,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R50",
+    "ts": "2005-12-01T14:40:00Z",
+    "total": 2048,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 30.5,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R51",
+    "ts": "2005-12-01T14:40:00Z",
+    "total": 2048,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 30.5,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R53",
+    "ts": "2005-12-01T16:35:00Z",
+    "total": 2048,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 30.5,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R54",
+    "ts": "2005-12-01T14:40:00Z",
+    "total": 2048,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 30.5,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R55",
+    "ts": "2005-12-01T14:40:00Z",
+    "total": 2048,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 30.5,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R57",
+    "ts": "2005-12-01T14:40:00Z",
+    "total": 2048,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 30.5,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R61",
+    "ts": "2005-08-26T19:05:00Z",
+    "total": 2048,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 30.5,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R61",
+    "ts": "2005-08-26T19:10:00Z",
+    "total": 2048,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 30.5,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R61",
+    "ts": "2005-11-03T23:45:00Z",
+    "total": 2048,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 30.5,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R63",
+    "ts": "2005-12-01T14:45:00Z",
+    "total": 2048,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 30.5,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R63",
+    "ts": "2005-12-01T16:40:00Z",
+    "total": 2048,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 30.5,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R64",
+    "ts": "2005-08-26T19:30:00Z",
+    "total": 2048,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 30.5,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R66",
+    "ts": "2005-12-01T14:45:00Z",
+    "total": 2048,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 30.5,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R67",
+    "ts": "2005-11-03T23:15:00Z",
+    "total": 2048,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 30.5,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R67",
+    "ts": "2005-12-01T16:40:00Z",
+    "total": 2048,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 30.5,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R72",
+    "ts": "2005-12-01T16:35:00Z",
+    "total": 2048,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 30.5,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R75",
+    "ts": "2005-12-01T16:35:00Z",
+    "total": 2048,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 30.5,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R76",
+    "ts": "2005-12-01T16:35:00Z",
+    "total": 2048,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 30.5,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R77",
+    "ts": "2005-12-01T16:35:00Z",
+    "total": 2048,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 30.5,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R14",
+    "ts": "2005-07-04T14:15:00Z",
+    "total": 2047,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 30.5,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R11",
+    "ts": "2005-07-24T00:35:00Z",
+    "total": 2043,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 30.49,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R52",
+    "ts": "2005-12-01T16:35:00Z",
+    "total": 2038,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 30.48,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R57",
+    "ts": "2005-12-01T16:35:00Z",
+    "total": 2038,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 30.48,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R07",
+    "ts": "2005-12-01T14:35:00Z",
+    "total": 2037,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 30.48,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R14",
+    "ts": "2005-07-24T00:45:00Z",
+    "total": 2037,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 30.48,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R55",
+    "ts": "2005-12-01T16:35:00Z",
+    "total": 2037,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 30.48,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R15",
+    "ts": "2005-07-24T00:35:00Z",
+    "total": 2034,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 30.47,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R54",
+    "ts": "2005-12-01T16:35:00Z",
+    "total": 2029,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 30.46,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R25",
+    "ts": "2005-06-14T18:30:00Z",
+    "total": 2016,
+    "errors": 2016,
+    "error_ratio": 1.0,
+    "z_log_total": 30.44,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R45",
+    "ts": "2005-12-01T16:40:00Z",
+    "total": 2000,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 30.41,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R11",
+    "ts": "2005-07-04T14:15:00Z",
+    "total": 1984,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 30.37,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R11",
+    "ts": "2005-07-24T00:45:00Z",
+    "total": 1984,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 30.37,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R11",
+    "ts": "2005-07-24T00:55:00Z",
+    "total": 1984,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 30.37,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R17",
+    "ts": "2005-07-24T00:55:00Z",
+    "total": 1984,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 30.37,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R24",
+    "ts": "2005-06-14T18:30:00Z",
+    "total": 1984,
+    "errors": 1984,
+    "error_ratio": 1.0,
+    "z_log_total": 30.37,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R13",
+    "ts": "2005-07-24T00:35:00Z",
+    "total": 1983,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 30.37,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R10",
+    "ts": "2005-07-24T00:35:00Z",
+    "total": 1972,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 30.35,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R10",
+    "ts": "2005-07-24T00:40:00Z",
+    "total": 1970,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 30.35,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R44",
+    "ts": "2005-12-01T16:40:00Z",
+    "total": 1953,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 30.31,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R15",
+    "ts": "2005-07-24T00:45:00Z",
+    "total": 1947,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 30.3,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R16",
+    "ts": "2005-07-24T00:35:00Z",
+    "total": 1940,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 30.28,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R12",
+    "ts": "2005-07-24T00:35:00Z",
+    "total": 1930,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 30.26,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R14",
+    "ts": "2005-07-23T18:25:00Z",
+    "total": 1923,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 30.25,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R26",
+    "ts": "2005-11-21T15:15:00Z",
+    "total": 1904,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 30.21,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R66",
+    "ts": "2005-11-03T23:15:00Z",
+    "total": 1899,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 30.2,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R46",
+    "ts": "2005-12-01T16:40:00Z",
+    "total": 1887,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 30.17,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R26",
+    "ts": "2005-11-21T15:00:00Z",
+    "total": 1872,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 30.14,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R12",
+    "ts": "2005-07-24T00:45:00Z",
+    "total": 1869,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 30.13,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R62",
+    "ts": "2005-11-04T22:20:00Z",
+    "total": 1858,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 30.11,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R11",
+    "ts": "2005-07-24T01:30:00Z",
+    "total": 1856,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 30.11,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R24",
+    "ts": "2005-06-21T18:15:00Z",
+    "total": 1856,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 30.11,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R25",
+    "ts": "2005-06-21T18:15:00Z",
+    "total": 1856,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 30.11,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R60",
+    "ts": "2005-08-26T19:30:00Z",
+    "total": 1856,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 30.11,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R20",
+    "ts": "2005-06-14T18:30:00Z",
+    "total": 1848,
+    "errors": 1848,
+    "error_ratio": 1.0,
+    "z_log_total": 30.09,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R13",
+    "ts": "2005-07-24T00:45:00Z",
+    "total": 1841,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 30.07,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R65",
+    "ts": "2005-08-26T19:30:00Z",
+    "total": 1834,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 30.06,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R10",
+    "ts": "2005-12-01T14:35:00Z",
+    "total": 1826,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 30.04,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R61",
+    "ts": "2005-08-26T19:30:00Z",
+    "total": 1826,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 30.04,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R26",
+    "ts": "2005-11-21T14:45:00Z",
+    "total": 1825,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 30.04,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R16",
+    "ts": "2005-07-24T00:45:00Z",
+    "total": 1823,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 30.04,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R26",
+    "ts": "2005-11-21T14:55:00Z",
+    "total": 1816,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 30.02,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R35",
+    "ts": "2005-12-01T16:35:00Z",
+    "total": 1798,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 29.98,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R14",
+    "ts": "2005-07-24T00:30:00Z",
+    "total": 1796,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 29.98,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R11",
+    "ts": "2005-07-23T18:25:00Z",
+    "total": 1792,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 29.97,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R12",
+    "ts": "2005-07-24T00:55:00Z",
+    "total": 1792,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 29.97,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R13",
+    "ts": "2005-07-24T00:40:00Z",
+    "total": 1792,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 29.97,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R60",
+    "ts": "2005-08-26T19:25:00Z",
+    "total": 1792,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 29.97,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R64",
+    "ts": "2005-08-26T19:25:00Z",
+    "total": 1792,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 29.97,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R26",
+    "ts": "2005-12-01T16:45:00Z",
+    "total": 1784,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 29.95,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R40",
+    "ts": "2005-12-01T16:40:00Z",
+    "total": 1784,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 29.95,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R03",
+    "ts": "2005-12-01T14:35:00Z",
+    "total": 1782,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 29.94,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R14",
+    "ts": "2005-07-24T00:35:00Z",
+    "total": 1774,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 29.93,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R21",
+    "ts": "2005-06-21T18:15:00Z",
+    "total": 1774,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 29.93,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R15",
+    "ts": "2005-12-01T14:35:00Z",
+    "total": 1769,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 29.91,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R65",
+    "ts": "2005-08-26T19:25:00Z",
+    "total": 1760,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 29.89,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R36",
+    "ts": "2005-06-25T10:30:00Z",
+    "total": 1756,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 29.89,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R17",
+    "ts": "2005-12-01T14:35:00Z",
+    "total": 1745,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 29.86,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R11",
+    "ts": "2005-12-01T14:35:00Z",
+    "total": 1739,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 29.85,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R31",
+    "ts": "2005-12-01T14:35:00Z",
+    "total": 1733,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 29.83,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R26",
+    "ts": "2005-11-21T15:10:00Z",
+    "total": 1731,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 29.83,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R04",
+    "ts": "2005-07-14T02:45:00Z",
+    "total": 1728,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 29.82,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R15",
+    "ts": "2005-07-04T14:15:00Z",
+    "total": 1728,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 29.82,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R16",
+    "ts": "2005-07-24T00:55:00Z",
+    "total": 1728,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 29.82,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R32",
+    "ts": "2005-06-25T10:30:00Z",
+    "total": 1728,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 29.82,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R13",
+    "ts": "2005-07-24T00:55:00Z",
+    "total": 1695,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 29.74,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R35",
+    "ts": "2005-07-14T02:35:00Z",
+    "total": 1690,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 29.73,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R00",
+    "ts": "2005-07-23T19:30:00Z",
+    "total": 1683,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 29.72,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R52",
+    "ts": "2005-12-01T14:40:00Z",
+    "total": 1670,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 29.68,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R12",
+    "ts": "2005-07-04T14:15:00Z",
+    "total": 1664,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 29.67,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R35",
+    "ts": "2005-06-25T10:30:00Z",
+    "total": 1664,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 29.67,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R16",
+    "ts": "2005-07-24T00:30:00Z",
+    "total": 1655,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 29.65,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R15",
+    "ts": "2005-07-24T00:30:00Z",
+    "total": 1646,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 29.63,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R24",
+    "ts": "2005-12-01T16:45:00Z",
+    "total": 1613,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 29.55,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R14",
+    "ts": "2005-12-01T16:30:00Z",
+    "total": 1601,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 29.52,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R12",
+    "ts": "2005-07-24T01:30:00Z",
+    "total": 1600,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 29.51,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R31",
+    "ts": "2005-06-25T10:30:00Z",
+    "total": 1600,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 29.51,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R32",
+    "ts": "2005-07-14T03:20:00Z",
+    "total": 1600,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 29.51,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R34",
+    "ts": "2005-06-25T10:30:00Z",
+    "total": 1600,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 29.51,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R37",
+    "ts": "2005-06-25T10:30:00Z",
+    "total": 1600,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 29.51,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R37",
+    "ts": "2005-12-01T16:35:00Z",
+    "total": 1600,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 29.51,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R65",
+    "ts": "2005-11-03T22:40:00Z",
+    "total": 1598,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 29.51,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R64",
+    "ts": "2005-11-03T22:40:00Z",
+    "total": 1591,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 29.49,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R32",
+    "ts": "2005-12-01T16:35:00Z",
+    "total": 1585,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 29.48,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R51",
+    "ts": "2005-12-01T16:35:00Z",
+    "total": 1582,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 29.47,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R23",
+    "ts": "2005-07-18T17:20:00Z",
+    "total": 1568,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 29.43,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R02",
+    "ts": "2005-06-15T04:45:00Z",
+    "total": 1556,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 29.4,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R02",
+    "ts": "2005-06-15T04:35:00Z",
+    "total": 1545,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 29.37,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R02",
+    "ts": "2005-06-15T04:50:00Z",
+    "total": 1538,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 29.36,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R02",
+    "ts": "2005-06-15T04:40:00Z",
+    "total": 1537,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 29.35,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R00",
+    "ts": "2005-07-14T02:30:00Z",
+    "total": 1536,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 29.35,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R01",
+    "ts": "2005-07-14T02:30:00Z",
+    "total": 1536,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 29.35,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R07",
+    "ts": "2005-07-14T04:00:00Z",
+    "total": 1536,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 29.35,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R10",
+    "ts": "2005-07-24T00:25:00Z",
+    "total": 1536,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 29.35,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R10",
+    "ts": "2005-07-24T01:05:00Z",
+    "total": 1536,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 29.35,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R12",
+    "ts": "2005-07-23T18:25:00Z",
+    "total": 1536,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 29.35,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R12",
+    "ts": "2005-07-24T00:25:00Z",
+    "total": 1536,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 29.35,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R13",
+    "ts": "2005-07-24T00:25:00Z",
+    "total": 1536,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 29.35,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R14",
+    "ts": "2005-07-09T13:55:00Z",
+    "total": 1536,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 29.35,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R14",
+    "ts": "2005-07-24T00:25:00Z",
+    "total": 1536,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 29.35,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R15",
+    "ts": "2005-07-24T00:25:00Z",
+    "total": 1536,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 29.35,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R16",
+    "ts": "2005-07-04T14:15:00Z",
+    "total": 1536,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 29.35,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R16",
+    "ts": "2005-07-24T00:25:00Z",
+    "total": 1536,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 29.35,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R20",
+    "ts": "2005-07-14T03:30:00Z",
+    "total": 1536,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 29.35,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R30",
+    "ts": "2005-06-25T10:30:00Z",
+    "total": 1536,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 29.35,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R32",
+    "ts": "2005-07-09T19:40:00Z",
+    "total": 1536,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 29.35,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R32",
+    "ts": "2005-07-10T14:45:00Z",
+    "total": 1536,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 29.35,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R32",
+    "ts": "2005-07-14T03:35:00Z",
+    "total": 1536,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 29.35,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R32",
+    "ts": "2005-07-16T06:35:00Z",
+    "total": 1536,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 29.35,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R32",
+    "ts": "2005-07-17T11:05:00Z",
+    "total": 1536,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 29.35,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R32",
+    "ts": "2005-07-18T17:20:00Z",
+    "total": 1536,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 29.35,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R32",
+    "ts": "2005-07-25T01:55:00Z",
+    "total": 1536,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 29.35,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R32",
+    "ts": "2005-07-27T02:20:00Z",
+    "total": 1536,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 29.35,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R33",
+    "ts": "2005-06-25T10:30:00Z",
+    "total": 1536,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 29.35,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R34",
+    "ts": "2005-07-25T01:50:00Z",
+    "total": 1536,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 29.35,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R75",
+    "ts": "2005-08-28T09:05:00Z",
+    "total": 1536,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 29.35,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R77",
+    "ts": "2005-08-28T08:55:00Z",
+    "total": 1536,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 29.35,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R77",
+    "ts": "2005-08-28T09:10:00Z",
+    "total": 1536,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 29.35,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R02",
+    "ts": "2005-12-01T16:30:00Z",
+    "total": 1533,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 29.34,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R60",
+    "ts": "2005-11-03T22:40:00Z",
+    "total": 1526,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 29.32,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R20",
+    "ts": "2005-07-14T02:30:00Z",
+    "total": 1524,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 29.32,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R17",
+    "ts": "2005-07-24T00:40:00Z",
+    "total": 1518,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 29.3,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R17",
+    "ts": "2005-07-24T00:25:00Z",
+    "total": 1511,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 29.28,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R34",
+    "ts": "2005-07-09T19:35:00Z",
+    "total": 1507,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 29.27,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R32",
+    "ts": "2005-06-25T16:05:00Z",
+    "total": 1506,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 29.27,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R34",
+    "ts": "2005-06-25T16:00:00Z",
+    "total": 1506,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 29.27,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R15",
+    "ts": "2005-07-24T00:40:00Z",
+    "total": 1502,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 29.26,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R02",
+    "ts": "2005-06-21T04:10:00Z",
+    "total": 1498,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 29.25,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R10",
+    "ts": "2005-07-23T18:20:00Z",
+    "total": 1498,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 29.25,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R35",
+    "ts": "2005-07-04T03:20:00Z",
+    "total": 1494,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 29.24,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R35",
+    "ts": "2005-07-10T04:05:00Z",
+    "total": 1492,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 29.23,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R61",
+    "ts": "2005-11-03T22:40:00Z",
+    "total": 1492,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 29.23,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R02",
+    "ts": "2005-06-15T16:20:00Z",
+    "total": 1490,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 29.23,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R34",
+    "ts": "2005-07-09T18:35:00Z",
+    "total": 1490,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 29.23,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R11",
+    "ts": "2005-07-24T01:10:00Z",
+    "total": 1483,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 29.21,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R02",
+    "ts": "2005-06-06T18:05:00Z",
+    "total": 1479,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 29.2,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R02",
+    "ts": "2005-06-15T05:25:00Z",
+    "total": 1479,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 29.2,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R13",
+    "ts": "2005-07-23T15:30:00Z",
+    "total": 1478,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 29.2,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R15",
+    "ts": "2005-07-23T15:30:00Z",
+    "total": 1478,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 29.2,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R02",
+    "ts": "2005-07-16T06:45:00Z",
+    "total": 1472,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 29.18,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R02",
+    "ts": "2005-07-17T11:15:00Z",
+    "total": 1472,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 29.18,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R03",
+    "ts": "2005-07-27T02:30:00Z",
+    "total": 1472,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 29.18,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R10",
+    "ts": "2005-07-24T01:25:00Z",
+    "total": 1472,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 29.18,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R10",
+    "ts": "2005-07-25T01:55:00Z",
+    "total": 1472,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 29.18,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R12",
+    "ts": "2005-07-24T01:05:00Z",
+    "total": 1472,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 29.18,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R13",
+    "ts": "2005-07-04T14:15:00Z",
+    "total": 1472,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 29.18,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R14",
+    "ts": "2005-07-24T01:30:00Z",
+    "total": 1472,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 29.18,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R16",
+    "ts": "2005-07-23T18:25:00Z",
+    "total": 1472,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 29.18,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R17",
+    "ts": "2005-07-16T06:40:00Z",
+    "total": 1472,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 29.18,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R17",
+    "ts": "2005-07-17T11:10:00Z",
+    "total": 1472,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 29.18,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R17",
+    "ts": "2005-07-24T01:05:00Z",
+    "total": 1472,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 29.18,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R17",
+    "ts": "2005-07-27T02:25:00Z",
+    "total": 1472,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 29.18,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R20",
+    "ts": "2005-07-09T17:45:00Z",
+    "total": 1472,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 29.18,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R20",
+    "ts": "2005-07-25T01:45:00Z",
+    "total": 1472,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 29.18,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R34",
+    "ts": "2005-07-14T03:15:00Z",
+    "total": 1472,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 29.18,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R02",
+    "ts": "2005-06-06T18:10:00Z",
+    "total": 1468,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 29.17,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R17",
+    "ts": "2005-07-01T11:20:00Z",
+    "total": 1468,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 29.17,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R10",
+    "ts": "2005-07-01T11:20:00Z",
+    "total": 1459,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 29.14,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R35",
+    "ts": "2005-07-14T04:05:00Z",
+    "total": 1456,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 29.14,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R02",
+    "ts": "2005-06-06T18:15:00Z",
+    "total": 1453,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 29.13,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R32",
+    "ts": "2005-07-14T02:35:00Z",
+    "total": 1450,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 29.12,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R10",
+    "ts": "2005-06-25T16:05:00Z",
+    "total": 1444,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 29.1,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R02",
+    "ts": "2005-06-06T17:50:00Z",
+    "total": 1443,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 29.1,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R35",
+    "ts": "2005-07-14T03:35:00Z",
+    "total": 1443,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 29.1,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R02",
+    "ts": "2005-06-15T05:20:00Z",
+    "total": 1441,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 29.1,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R02",
+    "ts": "2005-06-15T05:15:00Z",
+    "total": 1440,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 29.09,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R02",
+    "ts": "2005-06-15T05:40:00Z",
+    "total": 1439,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 29.09,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R70",
+    "ts": "2005-12-01T14:40:00Z",
+    "total": 1439,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 29.09,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R17",
+    "ts": "2005-07-23T15:30:00Z",
+    "total": 1436,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 29.08,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R25",
+    "ts": "2005-07-14T02:35:00Z",
+    "total": 1432,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 29.07,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R62",
+    "ts": "2005-11-08T18:10:00Z",
+    "total": 1428,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 29.06,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R32",
+    "ts": "2005-07-10T04:05:00Z",
+    "total": 1421,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 29.04,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R03",
+    "ts": "2005-07-09T18:45:00Z",
+    "total": 1418,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 29.03,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R30",
+    "ts": "2005-12-01T16:30:00Z",
+    "total": 1418,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 29.03,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R75",
+    "ts": "2005-12-01T14:40:00Z",
+    "total": 1415,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 29.02,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R61",
+    "ts": "2005-12-01T14:45:00Z",
+    "total": 1414,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 29.02,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R05",
+    "ts": "2005-07-09T18:50:00Z",
+    "total": 1410,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 29.01,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R02",
+    "ts": "2005-06-06T17:45:00Z",
+    "total": 1409,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 29.01,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R17",
+    "ts": "2005-07-24T01:25:00Z",
+    "total": 1409,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 29.01,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R20",
+    "ts": "2005-07-09T18:30:00Z",
+    "total": 1409,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 29.01,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R04",
+    "ts": "2005-07-14T02:35:00Z",
+    "total": 1408,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 29.0,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R05",
+    "ts": "2005-07-27T02:35:00Z",
+    "total": 1408,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 29.0,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R15",
+    "ts": "2005-07-16T06:40:00Z",
+    "total": 1408,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 29.0,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R15",
+    "ts": "2005-07-24T01:05:00Z",
+    "total": 1408,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 29.0,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R17",
+    "ts": "2005-07-04T14:15:00Z",
+    "total": 1408,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 29.0,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R17",
+    "ts": "2005-07-09T20:20:00Z",
+    "total": 1408,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 29.0,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R17",
+    "ts": "2005-07-25T01:55:00Z",
+    "total": 1408,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 29.0,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R26",
+    "ts": "2005-07-14T03:30:00Z",
+    "total": 1408,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 29.0,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R26",
+    "ts": "2005-07-25T01:45:00Z",
+    "total": 1408,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 29.0,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R32",
+    "ts": "2005-07-09T20:15:00Z",
+    "total": 1408,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 29.0,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R35",
+    "ts": "2005-07-10T14:45:00Z",
+    "total": 1408,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 29.0,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R41",
+    "ts": "2005-08-28T09:25:00Z",
+    "total": 1408,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 29.0,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R65",
+    "ts": "2005-12-01T14:45:00Z",
+    "total": 1408,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 29.0,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R70",
+    "ts": "2005-08-28T09:00:00Z",
+    "total": 1408,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 29.0,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R72",
+    "ts": "2005-12-01T14:45:00Z",
+    "total": 1404,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 28.99,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R76",
+    "ts": "2005-12-01T14:45:00Z",
+    "total": 1402,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 28.99,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R77",
+    "ts": "2005-12-01T14:45:00Z",
+    "total": 1400,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 28.98,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R20",
+    "ts": "2005-07-14T04:00:00Z",
+    "total": 1396,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 28.97,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R30",
+    "ts": "2005-07-14T03:20:00Z",
+    "total": 1396,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 28.97,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R73",
+    "ts": "2005-12-01T14:45:00Z",
+    "total": 1396,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 28.97,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R04",
+    "ts": "2005-12-01T16:30:00Z",
+    "total": 1392,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 28.96,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R36",
+    "ts": "2005-07-14T04:00:00Z",
+    "total": 1390,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 28.95,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R23",
+    "ts": "2005-07-04T03:20:00Z",
+    "total": 1381,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 28.93,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R25",
+    "ts": "2005-07-04T04:05:00Z",
+    "total": 1380,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 28.92,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R20",
+    "ts": "2005-06-25T18:45:00Z",
+    "total": 1378,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 28.92,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R26",
+    "ts": "2005-07-09T18:30:00Z",
+    "total": 1378,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 28.92,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R25",
+    "ts": "2005-07-04T03:20:00Z",
+    "total": 1377,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 28.91,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R10",
+    "ts": "2005-07-09T18:40:00Z",
+    "total": 1375,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 28.91,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R25",
+    "ts": "2005-07-10T14:45:00Z",
+    "total": 1371,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 28.9,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R32",
+    "ts": "2005-07-14T04:05:00Z",
+    "total": 1370,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 28.89,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R31",
+    "ts": "2005-12-01T16:30:00Z",
+    "total": 1365,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 28.88,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R37",
+    "ts": "2005-07-27T19:25:00Z",
+    "total": 1365,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 28.88,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R25",
+    "ts": "2005-12-01T16:45:00Z",
+    "total": 1363,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 28.87,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R02",
+    "ts": "2005-06-06T18:20:00Z",
+    "total": 1354,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 28.85,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R17",
+    "ts": "2005-12-01T16:30:00Z",
+    "total": 1354,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 28.85,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R23",
+    "ts": "2005-07-14T02:35:00Z",
+    "total": 1352,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 28.84,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R21",
+    "ts": "2005-12-01T16:45:00Z",
+    "total": 1350,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 28.83,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R20",
+    "ts": "2005-07-10T04:00:00Z",
+    "total": 1348,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 28.83,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R20",
+    "ts": "2005-07-10T14:40:00Z",
+    "total": 1348,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 28.83,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R02",
+    "ts": "2005-06-06T17:40:00Z",
+    "total": 1346,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 28.82,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R46",
+    "ts": "2005-12-01T14:45:00Z",
+    "total": 1346,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 28.82,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R02",
+    "ts": "2005-06-06T17:55:00Z",
+    "total": 1345,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 28.82,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R01",
+    "ts": "2005-07-23T19:30:00Z",
+    "total": 1344,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 28.82,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R02",
+    "ts": "2005-06-15T04:30:00Z",
+    "total": 1344,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 28.82,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R04",
+    "ts": "2005-07-23T19:30:00Z",
+    "total": 1344,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 28.82,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R07",
+    "ts": "2005-07-16T06:45:00Z",
+    "total": 1344,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 28.82,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R07",
+    "ts": "2005-07-17T11:15:00Z",
+    "total": 1344,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 28.82,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R11",
+    "ts": "2005-07-27T02:30:00Z",
+    "total": 1344,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 28.82,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R12",
+    "ts": "2005-07-09T13:55:00Z",
+    "total": 1344,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 28.82,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R12",
+    "ts": "2005-07-27T02:25:00Z",
+    "total": 1344,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 28.82,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R15",
+    "ts": "2005-07-17T11:10:00Z",
+    "total": 1344,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 28.82,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R20",
+    "ts": "2005-07-09T18:10:00Z",
+    "total": 1344,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 28.82,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R23",
+    "ts": "2005-07-13T12:10:00Z",
+    "total": 1344,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 28.82,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R26",
+    "ts": "2005-07-09T17:45:00Z",
+    "total": 1344,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 28.82,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R26",
+    "ts": "2005-07-10T14:40:00Z",
+    "total": 1344,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 28.82,
+    "z_max": 0.0
+  },
+  {
+    "rack": "R35",
+    "ts": "2005-07-09T20:15:00Z",
+    "total": 1344,
+    "errors": 0,
+    "error_ratio": 0.0,
+    "z_log_total": 28.82,
+    "z_max": 0.0
+  }
+]

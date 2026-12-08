@@ -1,0 +1,6 @@
+[
+ "12229 flagged windows (7995 Agent 2 alerts) -> 488 incidents (gap 60 min any rack, 60 min same rack)",
+ "multi-rack incidents: 248 (51%); origin simultaneous in 112 of them",
+ "kind: {'system/hardware': 356, 'unknown': 9, 'application/job': 123}",
+ "longest incident 385 min; incidents without any Agent 2 alert (cooldown-only): 0"
+]

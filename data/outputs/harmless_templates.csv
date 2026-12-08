@@ -1,0 +1,106 @@
+template_id,train_error_lines,train_anomaly_share,example
+T237,84168,0.0,"idoproxydb hit ASSERT condition: ASSERT expression=0 Source file=idotransportmgr.cpp Source line=1043 Function=int IdoTransportMgr::SendPacket(IdoUdpMgr*, BglCtlPavTrace*)"
+T19,47488,0.0,instruction address: 0x0000df30
+T126,41023,0.0,program interrupt: illegal instruction......0
+T16,39568,0.0,ciod: LOGIN chdir(/p/gb2/draeger/benchmark/dat32k_060205) failed: No such file or directory
+T10,38752,0.0,"ciod: Error loading /p/gb2/stella/RAPTOR/65641/raptor: invalid or missing program image, No such file or directory"
+T209,22024,0.0,"ciod: Error loading /home/glosli/src/ddcMD/ddcMD1.1.14/bin/ddcMDbglV: invalid or missing program image, Exec format error"
+T257,21792,0.0,"ciod: Error loading /bgl/apps/hwstab/RAPTOR/temp/raptor: invalid or missing program image, Permission denied"
+T47,18349,0.0,0:00000000 1:1fefff30 2:1eeeeeee 3:00000000
+T114,16219,0.0,Can not get assembly information for node card
+T115,15813,0.0,Node card status: no ALERTs are active. Clock Mode is Low. Clock Select is Midplane. Phy JTAG Reset is asserted. ASIC JTAG Reset is asserted. Temperature Mask is not active. No temperature error. Temperature Limit Error Latch is clear. PGOOD IS NOT ASSERTED. PGOOD ERROR LATCH IS ACTIVE. MPGOOD IS NOT OK. MPGOOD ERROR LATCH IS ACTIVE. The 2.5 volt rail is OK. The 1.5 volt rail is OK.
+T52,14483,0.0,data address: 0x4bffffa4
+T125,14348,0.0,machine check: i-fetch......................0
+T124,14348,0.0,exception syndrome register: 0x00800000
+T35,12850,0.0,floating pt ex mode 0 enable......0
+T36,12849,0.0,debug wait enable.................0
+T129,12308,0.0,data store interrupt caused by dcbf.........0
+T20,6579,0.0211,machine check interrupt
+T29,6483,0.0,machine state register: 0x0000f000
+T30,6464,0.0,wait state enable.................0
+T31,6459,0.0,critical input interrupt enable...0
+T32,6456,0.0,external input interrupt enable...1
+T33,6446,0.0,"problem state (0=sup,1=usr).......1"
+T34,6443,0.0003,floating point instr. enabled.....1
+T37,6410,0.0,instruction address space.........0
+T38,6407,0.0,data address space................0
+T39,6404,0.0,core configuration register: 0x00002000
+T40,6401,0.0,disable store gathering..................0
+T127,6155,0.0,floating point operation....................0
+T128,6155,0.0,store operation.............................1
+T132,6154,0.0,program interrupt: fp cr update.............0
+T130,6154,0.0,auxiliary processor.........................0
+T131,6154,0.0,byte ordering exception.....................0
+T133,6154,0.0,program interrupt: fp cr field .............0
+T229,5558,0.0,"Found invalid node ecid in processor card slot J02, ecid 0000000000000000000000000000"
+T43,4593,0.0,guaranteed instruction cache block touch.0
+T45,4591,0.0,icache prefetch depth....................0
+T214,4184,0.0,Ido packet timeout
+T41,2302,0.0,disable apu instruction broadcast........0
+T42,2300,0.0,disable trace broadcast..................0
+T44,2296,0.0,force load/store alignment...............0
+T201,2296,0.0,ciod: Error creating node map from file /p/gb2/pakin1/sweep3d-5x5x400-10mk-3mmi-1024pes-xyzt/xyzt.map: Permission denied
+T46,2294,0.0,general purpose registers:
+T48,2292,0.0,special purpose registers:
+T49,2292,0.0,lr:003625f0 cr:20000000 xer:00000002 ctr:0037f084
+T53,2172,0.0,rts internal error
+T134,1320,0.0,external input interrupt (unit=0x02 bit=0x0b): torus sender y+ retransmission error was corrected
+T261,1260,0.0,rts: bad message header: packet index 4283373868 greater than max 366 (softheader=00000000 7ffffc40 7db7c4fe ff4f192c) PSR0=00000100 PSR1=00000000 PRXF=0002000a PIXF=00000007
+T151,1176,0.0,"ciod: Error loading /home/spelce1/SPPM_VERIFY/sppm/run/sppm: program image too big, 746264160 > 534511616"
+T197,856,0.0,20
+T260,619,0.0,rts: bad message header: cpu 127 invalid (softheader=7ffffc00 10022d68 00000000 00000000) PSR0=00000100 PSR1=00000000 PRXF=0002000a PIXF=00000007
+T268,544,0.0,CHECK_INITIAL_GLOBAL_INTERRUPT_VALUES
+T195,537,0.0,""
+T141,518,0.0,"While initializing node card iDo machine with LP of FF:F2:9F:16:E8:42:00:0D:60:E9:17:BD caught java.io.IOException: Could not contact iDo with LP=FF:F2:9F:16:E8:42:00:0D:60:E9:17:BD and IP=/10.0.0.237 because java.lang.RuntimeException: Communication error: (DirectIDo for Uninitialized DirectIDo for FF:F2:9F:16:E8:42:00:0D:60:E9:17:BD@/10.0.0.237:0 is in state = COMMUNICATION_ERROR, sequenceNumberIsOk = false, ExpectedSequenceNumber = 0, Reply Sequence Number = -1, timedOut = true, retries = 200, timeout = 1000, Expected Op Command = 5, Actual Op Reply = -1, Expected Sync Command = 10, Actual Sync Reply = -1)"
+T59,472,0.0,ciod: LOGIN chdir(/home/bertsch2/src/bgl_hello) failed: Permission denied
+T24,431,0.0,data read plb error...............0
+T27,426,0.0,d-cache search parity error.......0
+T234,354,0.0,Missing reverse cable: Cable R23-M1-L1 1 F (J04) --> R43-M0-L1 1 C (J06) is present BUT the reverse cable R43-M0-L1 4 F (J12) --> R23-M1-L1 4 C (J14) is missing
+T177,298,0.0,LinkCard power module U58 is not accessible
+T262,238,0.0,rts: bad message header: index 0 greater than total 0 (softheader=00000002 00000001 00000000 00000000) PSR0=00000f00 PSR1=00000000 PRXF=00000002 PIXF=00000007
+T179,235,0.0,LinkCard is not fully functional
+T233,232,0.0,Bad cable going into LinkCard (203937503438383700000000594C31314B34333237303248) Jtag (0) Port (C) - 1 bad wires
+T161,230,0.0,NodeCard power module U67 is not accessible
+T278,227,0.0,Node card status: no ALERTs are active. Clock Mode is Low. Clock Select is Midplane. Phy JTAG Reset is asserted. ASIC JTAG Reset is not asserted. Temperature Mask is not active. No temperature error. Temperature Limit Error Latch is clear. PGOOD IS NOT ASSERTED. PGOOD ERROR LATCH IS ACTIVE. MPGOOD IS NOT OK. MPGOOD ERROR LATCH IS ACTIVE. The 2.5 volt rail is OK. The 1.5 volt rail is OK.
+T21,221,0.0,machine check status register: 0x81000000
+T22,219,0.0,summary...........................1
+T23,217,0.0,instruction plb error.............0
+T25,215,0.0,tlb error.........................0
+T26,215,0.0,i-cache parity error..............0
+T246,214,0.0,rts tree/torus link training failed: wanted: A C X+ X- Y+ Y- Z+ Z- got: A C X+ X- Y- Z+ Z-
+T28,208,0.0,imprecise machine check...........0
+T226,197,0.0,"While initializing service card iDo with LP of FF:F2:9F:15:1F:45:00:0D:60:EA:E0:BA caught java.io.IOException: Could not contact iDo with LP=FF:F2:9F:15:1F:45:00:0D:60:EA:E0:BA and IP=/10.0.0.81 because java.lang.RuntimeException: Communication error: (DirectIDo for Uninitialized DirectIDo for FF:F2:9F:15:1F:45:00:0D:60:EA:E0:BA@/10.0.0.81:0 is in state = COMMUNICATION_ERROR, sequenceNumberIsOk = false, ExpectedSequenceNumber = 0, Reply Sequence Number = -1, timedOut = true, retries = 200, timeout = 1000, Expected Op Command = 5, Actual Op Reply = -1, Expected Sync Command = 10, Actual Sync Reply = -1)"
+T230,171,0.0,"Node card status: ALERT 0, ALERT 1, ALERT 2, ALERT 3 is (are) active. Clock Mode is Low. Clock Select is Midplane. Phy JTAG Reset is asserted. ASIC JTAG Reset is not asserted. Temperature Mask is not active. No temperature error. Temperature Limit Error Latch is clear. PGOOD is asserted. PGOOD error latch is clear. MPGOOD is OK. MPGOOD error latch is clear. The 2.5 volt rail is OK. The 1.5 volt rail is OK."
+T248,171,0.0,rts tree/torus link training failed: wanted: A B C X+ X- Y+ Y- Z+ Z- got: A B C X+ X- Y- Z+ Z-
+T242,168,0.0,Missing reverse cable: Cable R10-M0-L2 4 E (J13) --> R00-M1-L2 4 D (J15) is present BUT the reverse cable R00-M1-L2 1 E (J05) --> R10-M0-L2 1 D (J07) is missing
+T232,166,0.0,"Problem communicating with service card, ido chip: 00000000:00000000:00000000:FFF29F15:1F48000D:60EAE0B7. java.io.IOException: Could not find EthernetSwitch on port:address 1:136"
+T196,130,0.0,max=366
+T159,116,0.0,Node card status: no ALERTs are active. Clock Mode is Low. Clock Select is Midplane. Phy JTAG Reset is asserted. ASIC JTAG Reset is asserted. Temperature Mask is not active. No temperature error. Temperature Limit Error Latch is clear. PGOOD IS NOT ASSERTED. PGOOD ERROR LATCH IS ACTIVE. MPGOOD IS NOT OK. MPGOOD ERROR LATCH IS ACTIVE. THE 2.5 VOLT RAIL IS NOT OK. THE 1.5 VOLT RAIL IS NOT OK.
+T73,109,0.0,capture first directory correctable error address..0
+T202,103,0.0,"04, max=366"
+T249,82,0.0,rts tree/torus link training failed: wanted: A C X+ X- Y+ Y- Z+ Z- got: A C X+ Y- Z+ Z-
+T62,76,0.0,start initialization.....................0
+T88,72,0.0,memory manager uncorrectable error...............1
+T140,64,0.0,SerialNumber(000000000000000000000000fff29f16e842000d60e917bd) IpAddress(10.0.0.237) Status(A)
+T212,64,0.0,"ciod: Error loading ../homme/build.Linux/preqx -n 1800: invalid or missing program image, No such file or directory"
+T167,63,0.0,Target=ido://FF:F2:9F:16:E8:1A:00:0D:60:E9:17:E5/JTAG/0 Message=Invalid JtagId = ffffffff
+T178,60,0.0,NodeCard is not fully functional
+T69,57,0.0,prefetch depth for core 0................1
+T77,54,0.0,uncorrectable error detected in directory 0....0
+T107,54,0.0,0x00000000 0x00000000
+T81,54,0.0,parity error in read queue 0...................0
+T80,54,0.0,parity error in bank 0.........................0
+T250,54,0.0,rts tree/torus link training failed: wanted: C X+ X- Y+ Y- Z+ Z- got: C X+ Y+ Y- Z+ Z-
+T279,49,0.0,Node card status: no ALERTs are active. Clock Mode is Low. Clock Select is Midplane. Phy JTAG Reset is asserted. ASIC JTAG Reset is not asserted. Temperature Mask is not active. No temperature error. Temperature Limit Error Latch is clear. PGOOD IS NOT ASSERTED. PGOOD ERROR LATCH IS ACTIVE. MPGOOD IS NOT OK. MPGOOD ERROR LATCH IS ACTIVE. THE 2.5 VOLT RAIL IS NOT OK. THE 1.5 VOLT RAIL IS NOT OK.
+T171,47,0.0,Node card status: no ALERTs are active. Clock Mode is Low. Clock Select is Midplane. Phy JTAG Reset is asserted. ASIC JTAG Reset is asserted. Temperature Mask is not active. No temperature error. Temperature Limit Error Latch is clear. PGOOD IS NOT ASSERTED. PGOOD ERROR LATCH IS ACTIVE. MPGOOD is OK. MPGOOD ERROR LATCH IS ACTIVE. The 2.5 volt rail is OK. The 1.5 volt rail is OK.
+T251,46,0.0,rts tree/torus link training failed: wanted: A B C X+ X- Y+ Y- Z+ Z- got: A B C X- Y- Z+ Z-
+T61,38,0.0,L3 global control register: 0x001249f0
+T90,36,0.0,memory manager miscompare........................0
+T76,36,0.0,correctable error detected in directory 0......0
+T78,36,0.0,correctable error detected in EDRAM bank 0.....0
+T79,36,0.0,uncorrectable error detected in EDRAM bank 0...0
+T82,36,0.0,number of correctable errors detected in L3 directories...0
+T83,36,0.0,interrupt threshold...0
+T91,36,0.0,memory manager store buffer parity...............0
+T277,35,0.0,"Error getting detailed hw info for node, caught java.io.IOException: Problems with the chip, could not pull all resets"
+T205,26,0.0,DCR 0x2DC : 0x00000000

@@ -1,0 +1,8 @@
+[
+ "488 incidents scored at start + 5 min: High 105, Med 128, Low 255",
+ "rate table learned on 346 training incidents (before 2005-11-01 06:00); base escalation rate 26%",
+ "training escalation rate by band: High 42% (n=69), Low 16% (n=185), Med 35% (n=92)",
+ "live: 25 incidents upgraded as their impact grew; now High 114, Med 135, Low 239",
+ "type -> owner (policy): system/hardware 362, unknown 10, application/job 116",
+ "matrix: no hint -> ['Low', 'Low', 'Med'], >= 1 hint -> ['Med', 'Med', 'High'] for impact single/multi/wide (multi >= 2 racks, wide >= 8)"
+]

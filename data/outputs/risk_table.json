@@ -1,0 +1,99 @@
+{
+ "incidents": 346,
+ "base_rate": 0.263,
+ "by_cell": [
+  {
+   "n_hints": 0,
+   "impact": "multi",
+   "n": 9,
+   "rate": 0.222
+  },
+  {
+   "n_hints": 0,
+   "impact": "single",
+   "n": 176,
+   "rate": 0.159
+  },
+  {
+   "n_hints": 0,
+   "impact": "wide",
+   "n": 18,
+   "rate": 0.444
+  },
+  {
+   "n_hints": 1,
+   "impact": "multi",
+   "n": 16,
+   "rate": 0.188
+  },
+  {
+   "n_hints": 1,
+   "impact": "single",
+   "n": 54,
+   "rate": 0.352
+  },
+  {
+   "n_hints": 1,
+   "impact": "wide",
+   "n": 47,
+   "rate": 0.404
+  },
+  {
+   "n_hints": 2,
+   "impact": "multi",
+   "n": 4,
+   "rate": 0.5
+  },
+  {
+   "n_hints": 2,
+   "impact": "wide",
+   "n": 22,
+   "rate": 0.455
+  }
+ ],
+ "by_risk": [
+  {
+   "risk": "High",
+   "n": 69,
+   "rate": 0.42
+  },
+  {
+   "risk": "Low",
+   "n": 185,
+   "rate": 0.162
+  },
+  {
+   "risk": "Med",
+   "n": 92,
+   "rate": 0.348
+  }
+ ],
+ "by_hint": {
+  "simultaneous_now": {
+   "0": {
+    "simultaneous_now": 0,
+    "n": 273,
+    "rate": 0.234
+   },
+   "1": {
+    "simultaneous_now": 1,
+    "n": 73,
+    "rate": 0.37
+   }
+  },
+  "same_rack_recent": {
+   "0": {
+    "same_rack_recent": 0,
+    "n": 250,
+    "rate": 0.212
+   },
+   "1": {
+    "same_rack_recent": 1,
+    "n": 96,
+    "rate": 0.396
+   }
+  }
+ },
+ "split": "2005-11-01 06:00:00+00:00",
+ "version": "a4-0.2"
+}

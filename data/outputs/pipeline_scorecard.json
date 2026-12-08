@@ -1,0 +1,88 @@
+{
+ "period": [
+  "2005-11-01 06:00:00+00:00",
+  "2005-12-21 00:00:00+00:00"
+ ],
+ "failure_moments": 158,
+ "funnel": {
+  "detected_by_agent2": 0.968,
+  "inside_an_incident": 0.968,
+  "incident_rated_high": 0.278,
+  "incident_rated_med_or_high": 0.487,
+  "incident_med_or_high_by_its_end": 0.589,
+  "lost_between_agent2_and_agent3": 0.0,
+  "never_detected": 0.032
+ },
+ "band_of_failures": {
+  "High": 0.278,
+  "Med": 0.209,
+  "Low": 0.481
+ },
+ "minutes_from_failure_start": {
+  "first_alert": {
+   "median": 2.4,
+   "p90": 4.6,
+   "share_before_start": 0.092
+  },
+  "risk_decision": {
+   "median": 2.0,
+   "p90": 4.6,
+   "share_before_start": 0.261
+  }
+ },
+ "workload": {
+  "days": 49.8,
+  "per_day": {
+   "log_lines": 20414.93,
+   "error_lines": 1835.14,
+   "suspicious_error_lines": 1027.08,
+   "agent2_rack_alerts": 50.21,
+   "agent2_alert_moments": 3.16,
+   "agent3_incidents": 2.43,
+   "agent4_high": 0.66,
+   "agent4_med": 0.56,
+   "agent4_low": 1.21
+  }
+ },
+ "ablation": {
+  "no pipeline: every rack-window with an error line": {
+   "items_per_day": 102.5,
+   "failures_covered": 1.0,
+   "items_on_a_real_failure": 0.648,
+   "note": "window-level scoring (labels per window), shown for scale"
+  },
+  "Agent 2 only: rack alerts": {
+   "items_per_day": 50.2,
+   "failures_covered": 0.968,
+   "items_on_a_real_failure": 0.916
+  },
+  "+ Agent 3: incidents": {
+   "items_per_day": 2.43,
+   "failures_covered": 0.968,
+   "items_on_a_real_failure": 0.942
+  },
+  "+ Agent 4: High + Med only": {
+   "items_per_day": 1.23,
+   "failures_covered": 0.487,
+   "items_on_a_real_failure": 0.934
+  },
+  "+ Agent 4: High only": {
+   "items_per_day": 0.66,
+   "failures_covered": 0.278,
+   "items_on_a_real_failure": 0.939
+  }
+ },
+ "replay": {
+  "cut": "2005-12-01 00:00:00+00:00",
+  "windows_compared": 3317888,
+  "flag_mismatches": 0,
+  "agent2_alerts_cut_run": 6613,
+  "incidents_ended_before_cut_minus_70min": {
+   "full": 425,
+   "cut": 425,
+   "identical": 425
+  },
+  "risk_identical": "425/425"
+ },
+ "lost_examples": []
+}

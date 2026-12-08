@@ -1,0 +1,217 @@
+{
+  "z_hard_used": 4.0,
+  "by_failure_moment": {
+    "full": {
+      "alert_moments_test": 157,
+      "failure_moments_test": 145,
+      "recall_early": 0.338,
+      "recall": 0.979,
+      "precision": 0.949,
+      "median_lead_min": 74.6,
+      "false_alarms_per_day": 0.16
+    },
+    "serious": {
+      "alert_moments_test": 153,
+      "failure_moments_test": 145,
+      "recall_early": 0.324,
+      "recall": 0.972,
+      "precision": 0.961,
+      "median_lead_min": 74.6,
+      "false_alarms_per_day": 0.12
+    },
+    "watch": {
+      "alert_moments_test": 5,
+      "failure_moments_test": 145,
+      "recall_early": 0.028,
+      "recall": 0.034,
+      "precision": 0.6,
+      "median_lead_min": 54.9,
+      "false_alarms_per_day": 0.04
+    },
+    "naive_error_count": {
+      "alert_moments_test": 201,
+      "failure_moments_test": 145,
+      "recall_early": 0.434,
+      "recall": 0.945,
+      "precision": 0.766,
+      "median_lead_min": 74.9,
+      "false_alarms_per_day": 0.94
+    },
+    "random_same_count": {
+      "alert_moments_test": 1611.4,
+      "failure_moments_test": 145,
+      "recall_early": 0.983,
+      "recall": 0.997,
+      "precision": 0.284,
+      "median_lead_min": 97.16,
+      "false_alarms_per_day": 23.197
+    },
+    "random_time_shifted": {
+      "alert_moments_test": 157,
+      "failure_moments_test": 145,
+      "recall_early": 0.212,
+      "recall": 0.283,
+      "precision": 0.277,
+      "median_lead_min": 65.14,
+      "false_alarms_per_day": 2.28
+    },
+    "precision_lift_vs_random_same_count": 3.34,
+    "precision_lift_vs_random_time_shifted": 3.43
+  },
+  "by_rack_episode": "rows below; one failure on 64 racks counts 64 times here",
+  "full": {
+    "events_test": 2498,
+    "episodes_test": 2393,
+    "recall_early_any_rack": 0.447,
+    "recall_any_rack": 0.999,
+    "precision_any_rack": 0.947,
+    "median_lead_min_any_rack": 70.9,
+    "false_alarms_per_day_any_rack": 2.65,
+    "recall_early_same_rack": 0.171,
+    "recall_same_rack": 0.999,
+    "precision_same_rack": 0.917,
+    "median_lead_min_same_rack": 74.7,
+    "false_alarms_per_day_same_rack": 4.16,
+    "episodes_test_unknown_rack": 21
+  },
+  "robust_z_no_rare_no_gate": {
+    "events_test": 2492,
+    "episodes_test": 2393,
+    "recall_early_any_rack": 0.446,
+    "recall_any_rack": 0.998,
+    "precision_any_rack": 0.948,
+    "median_lead_min_any_rack": 70.9,
+    "false_alarms_per_day_any_rack": 2.61,
+    "recall_early_same_rack": 0.171,
+    "recall_same_rack": 0.999,
+    "precision_same_rack": 0.919,
+    "median_lead_min_same_rack": 74.7,
+    "false_alarms_per_day_same_rack": 4.06,
+    "episodes_test_unknown_rack": 21
+  },
+  "plus_load_spike_gate": {
+    "events_test": 2492,
+    "episodes_test": 2393,
+    "recall_early_any_rack": 0.446,
+    "recall_any_rack": 0.998,
+    "precision_any_rack": 0.948,
+    "median_lead_min_any_rack": 70.9,
+    "false_alarms_per_day_any_rack": 2.61,
+    "recall_early_same_rack": 0.171,
+    "recall_same_rack": 0.999,
+    "precision_same_rack": 0.919,
+    "median_lead_min_same_rack": 74.7,
+    "false_alarms_per_day_same_rack": 4.06,
+    "episodes_test_unknown_rack": 21
+  },
+  "naive_error_count": {
+    "events_test": 3208,
+    "episodes_test": 2393,
+    "recall_early_any_rack": 0.422,
+    "recall_any_rack": 0.992,
+    "precision_any_rack": 0.758,
+    "median_lead_min_any_rack": 70.8,
+    "false_alarms_per_day_any_rack": 15.58,
+    "recall_early_same_rack": 0.175,
+    "recall_same_rack": 0.945,
+    "precision_same_rack": 0.671,
+    "median_lead_min_same_rack": 66.8,
+    "false_alarms_per_day_same_rack": 21.19,
+    "episodes_test_unknown_rack": 21
+  },
+  "by_window": {
+    "test_windows": 916992,
+    "anomalous_windows": 3305,
+    "active_windows": 25288,
+    "agent2": {
+      "tp": 3244,
+      "fp": 280,
+      "fn": 61,
+      "precision": 0.921,
+      "recall": 0.982,
+      "f1": 0.95
+    },
+    "agent2_serious": {
+      "tp": 3244,
+      "fp": 273,
+      "fn": 61,
+      "precision": 0.922,
+      "recall": 0.982,
+      "f1": 0.951
+    },
+    "any_error_line": {
+      "tp": 3305,
+      "fp": 1796,
+      "fn": 0,
+      "precision": 0.648,
+      "recall": 1.0,
+      "f1": 0.786
+    },
+    "errors_ge_3_old_rule": {
+      "tp": 2859,
+      "fp": 1710,
+      "fn": 446,
+      "precision": 0.626,
+      "recall": 0.865,
+      "f1": 0.726
+    },
+    "any_suspicious_error": {
+      "tp": 3244,
+      "fp": 273,
+      "fn": 61,
+      "precision": 0.922,
+      "recall": 0.982,
+      "f1": 0.951
+    },
+    "random_precision_same_count": 0.131
+  },
+  "by_level": {
+    "serious": {
+      "events_test": 2492,
+      "episodes_test": 2393,
+      "recall_early_any_rack": 0.446,
+      "recall_any_rack": 0.998,
+      "precision_any_rack": 0.948,
+      "median_lead_min_any_rack": 70.9,
+      "false_alarms_per_day_any_rack": 2.61,
+      "recall_early_same_rack": 0.171,
+      "recall_same_rack": 0.999,
+      "precision_same_rack": 0.919,
+      "median_lead_min_same_rack": 74.7,
+      "false_alarms_per_day_same_rack": 4.06,
+      "episodes_test_unknown_rack": 21
+    },
+    "watch": {
+      "events_test": 6,
+      "episodes_test": 2393,
+      "recall_early_any_rack": 0.015,
+      "recall_any_rack": 0.03,
+      "precision_any_rack": 0.667,
+      "median_lead_min_any_rack": 38.3,
+      "false_alarms_per_day_any_rack": 0.04,
+      "recall_early_same_rack": 0.0,
+      "recall_same_rack": 0.0,
+      "precision_same_rack": 0.167,
+      "median_lead_min_same_rack": null,
+      "false_alarms_per_day_same_rack": 0.1,
+      "episodes_test_unknown_rack": 21
+    }
+  },
+  "random_same_count": {
+    "events_test": 2497.9,
+    "episodes_test": 2393,
+    "recall_early_any_rack": 0.987,
+    "recall_any_rack": 0.999,
+    "precision_any_rack": 0.285,
+    "median_lead_min_any_rack": 98.61,
+    "false_alarms_per_day_any_rack": 35.881,
+    "recall_early_same_rack": 0.062,
+    "recall_same_rack": 0.091,
+    "precision_same_rack": 0.081,
+    "median_lead_min_same_rack": 61.53,
+    "false_alarms_per_day_same_rack": 46.144,
+    "episodes_test_unknown_rack": 21
+  },
+  "precision_lift_vs_random_any_rack": 3.32,
+  "precision_lift_vs_random_same_rack": 11.32
+}

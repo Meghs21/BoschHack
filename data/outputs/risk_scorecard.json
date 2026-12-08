@@ -1,0 +1,85 @@
+{
+ "period": [
+  "2005-11-01 06:00:00+00:00",
+  "2005-12-21 00:00:00+00:00"
+ ],
+ "incidents": 121,
+ "base_escalation_rate": 0.364,
+ "base_more_failures_rate": 0.314,
+ "agent4": {
+  "Low": {
+   "n": 60,
+   "escalation_rate": 0.283,
+   "more_failures_rate": 0.267,
+   "median_duration_min": 5.0,
+   "median_racks": 1.0
+  },
+  "Med": {
+   "n": 28,
+   "escalation_rate": 0.357,
+   "more_failures_rate": 0.321,
+   "median_duration_min": 5.0,
+   "median_racks": 3.0
+  },
+  "High": {
+   "n": 33,
+   "escalation_rate": 0.515,
+   "more_failures_rate": 0.394,
+   "median_duration_min": 10.0,
+   "median_racks": 64.0
+  }
+ },
+ "ordinal_auc_escalated": 0.608,
+ "ordinal_auc_more_failures": 0.565,
+ "high_minus_low_escalation": 0.233,
+ "high_minus_low_95ci": [
+  0.027,
+  0.445
+ ],
+ "share_of_escalations_flagged_med_or_high": 0.614,
+ "monotonic_on_dev": true,
+ "ablations": {
+  "impact_only_auc": 0.531,
+  "hints_only_auc": 0.644,
+  "random_bands_same_sizes_auc_95pct": 0.582
+ },
+ "matrix": [
+  [
+   "Low",
+   "Low",
+   "Med"
+  ],
+  [
+   "Med",
+   "Med",
+   "High"
+  ]
+ ],
+ "live": {
+  "upgraded_incidents": 9,
+  "upgraded_that_escalated": 9,
+  "median_minutes_start_to_upgrade": 20.0,
+  "escalations_med_or_high_at_first_decision": 0.614,
+  "escalations_med_or_high_by_the_end": 0.773,
+  "step_auc_more_to_come": {
+   "static": 0.625,
+   "live": 0.614,
+   "steps": 241
+  },
+  "note": "an upgrade follows growth that already happened: status, not prediction"
+ },
+ "by_type": {
+  "application/job": {
+   "n": 51,
+   "escalation_rate": 0.392
+  },
+  "unknown": {
+   "n": 2,
+   "escalation_rate": 0.0
+  },
+  "system/hardware": {
+   "n": 68,
+   "escalation_rate": 0.353
+  }
+ }
+}

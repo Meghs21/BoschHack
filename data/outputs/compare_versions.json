@@ -1,0 +1,249 @@
+{
+ "splits": {
+  "train_50pct": {
+   "test_from": "2005-09-19",
+   "anomalous_windows": 4444,
+   "a2-0.4": {
+    "precision": 0.477,
+    "recall": 0.86,
+    "f1": 0.614,
+    "tp": 3824,
+    "fp": 4195,
+    "fn": 620
+   },
+   "a2-0.5": {
+    "precision": 0.915,
+    "recall": 0.979,
+    "f1": 0.946,
+    "tp": 4349,
+    "fp": 402,
+    "fn": 95
+   }
+  },
+  "train_60pct": {
+   "test_from": "2005-10-10",
+   "anomalous_windows": 3776,
+   "a2-0.4": {
+    "precision": 0.517,
+    "recall": 0.858,
+    "f1": 0.645,
+    "tp": 3239,
+    "fp": 3030,
+    "fn": 537
+   },
+   "a2-0.5": {
+    "precision": 0.931,
+    "recall": 0.981,
+    "f1": 0.956,
+    "tp": 3705,
+    "fp": 273,
+    "fn": 71
+   }
+  },
+  "train_70pct": {
+   "test_from": "2005-11-01",
+   "anomalous_windows": 3305,
+   "a2-0.4": {
+    "precision": 0.624,
+    "recall": 0.856,
+    "f1": 0.722,
+    "tp": 2830,
+    "fp": 1707,
+    "fn": 475
+   },
+   "a2-0.5": {
+    "precision": 0.922,
+    "recall": 0.982,
+    "f1": 0.951,
+    "tp": 3244,
+    "fp": 273,
+    "fn": 61
+   }
+  },
+  "train_80pct": {
+   "test_from": "2005-11-22",
+   "anomalous_windows": 2331,
+   "a2-0.4": {
+    "precision": 0.69,
+    "recall": 0.882,
+    "f1": 0.774,
+    "tp": 2055,
+    "fp": 922,
+    "fn": 276
+   },
+   "a2-0.5": {
+    "precision": 0.962,
+    "recall": 0.976,
+    "f1": 0.969,
+    "tp": 2275,
+    "fp": 91,
+    "fn": 56
+   }
+  }
+ },
+ "bootstrap_70pct": {
+  "test_days": 45,
+  "f1_gain_mean": 0.232,
+  "f1_gain_95ci": [
+   0.126,
+   0.359
+  ],
+  "share_of_resamples_where_a2-0.5_wins": 1.0
+ },
+ "sensitivity_validation": {
+  "validation_from": "2005-10-02",
+  "grid": [
+   {
+    "min_count": 5,
+    "max_share": 0.01,
+    "val_f1": 0.986
+   },
+   {
+    "min_count": 5,
+    "max_share": 0.05,
+    "val_f1": 0.973
+   },
+   {
+    "min_count": 5,
+    "max_share": 0.1,
+    "val_f1": 0.973
+   },
+   {
+    "min_count": 5,
+    "max_share": 0.2,
+    "val_f1": 0.973
+   },
+   {
+    "min_count": 10,
+    "max_share": 0.01,
+    "val_f1": 0.986
+   },
+   {
+    "min_count": 10,
+    "max_share": 0.05,
+    "val_f1": 0.973
+   },
+   {
+    "min_count": 10,
+    "max_share": 0.1,
+    "val_f1": 0.973
+   },
+   {
+    "min_count": 10,
+    "max_share": 0.2,
+    "val_f1": 0.973
+   },
+   {
+    "min_count": 20,
+    "max_share": 0.01,
+    "val_f1": 0.986
+   },
+   {
+    "min_count": 20,
+    "max_share": 0.05,
+    "val_f1": 0.973
+   },
+   {
+    "min_count": 20,
+    "max_share": 0.1,
+    "val_f1": 0.973
+   },
+   {
+    "min_count": 20,
+    "max_share": 0.2,
+    "val_f1": 0.973
+   },
+   {
+    "min_count": 50,
+    "max_share": 0.01,
+    "val_f1": 0.931
+   },
+   {
+    "min_count": 50,
+    "max_share": 0.05,
+    "val_f1": 0.918
+   },
+   {
+    "min_count": 50,
+    "max_share": 0.1,
+    "val_f1": 0.918
+   },
+   {
+    "min_count": 50,
+    "max_share": 0.2,
+    "val_f1": 0.918
+   },
+   {
+    "min_count": 100,
+    "max_share": 0.01,
+    "val_f1": 0.93
+   },
+   {
+    "min_count": 100,
+    "max_share": 0.05,
+    "val_f1": 0.917
+   },
+   {
+    "min_count": 100,
+    "max_share": 0.1,
+    "val_f1": 0.917
+   },
+   {
+    "min_count": 100,
+    "max_share": 0.2,
+    "val_f1": 0.917
+   }
+  ],
+  "val_f1_range": [
+   0.917,
+   0.986
+  ],
+  "chosen_20_0.05_val_f1": 0.973,
+  "a2-0.4_val_f1": 0.43
+ },
+ "errors_70pct": {
+  "false_alarm_windows": 273,
+  "false_alarm_lines_from_templates_never_seen_in_training": 0.996,
+  "false_alarm_top_templates": [
+   {
+    "template_id": "T360",
+    "len": 1024,
+    "template": "ciod: Error loading -mode VN: invalid or missing program image, No such file or directory"
+   },
+   {
+    "template_id": "T382",
+    "len": 1024,
+    "template": "ciod: Error loading /p/gb1/light3/sppm_chkpt/sppm: not a CNK program image"
+   },
+   {
+    "template_id": "T292",
+    "len": 821,
+    "template": "Temperature Over Limit on link card"
+   },
+   {
+    "template_id": "T293",
+    "len": 349,
+    "template": "Link PGOOD error latched on link card"
+   },
+   {
+    "template_id": "T346",
+    "len": 165,
+    "template": "monitor caught java.lang.IllegalStateException: while executing <*> Operation caught java.net.SocketException: Broken pipe and is stopping"
+   }
+  ],
+  "missed_windows": 61,
+  "missed_because_template_was_marked_harmless": 1.0,
+  "missed_top_templates": [
+   {
+    "template_id": "T59",
+    "len": 299,
+    "template": "ciod: LOGIN <*> failed: <*> <*>"
+   },
+   {
+    "template_id": "T20",
+    "len": 5,
+    "template": "machine check <*>"
+   }
+  ]
+ }
+}

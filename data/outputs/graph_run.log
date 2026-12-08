@@ -1,0 +1,118 @@
+agent1: ok | reused cached hand-off files in data\processed; reused failure_episodes.parquet; hand-off complete, nothing to repair
+agent2: 7995 anomalies, 500 suppressed load-spike windows
+agent3: 488 incidents | 12229 flagged windows (7995 Agent 2 alerts) -> 488 incidents (gap 60 min any rack, 60 min same rack)
+agent4: 488 incidents scored at start + 5 min: High 105, Med 128, Low 255 | routes investigate 114, recommend 135, note 239
+report: wrote data\outputs\run_summary.json
+
+Agent 1 profile: {
+ "lines": 4747963,
+ "parse_failures": 0,
+ "start": "2005-06-03 22:42:50.363779+00:00",
+ "end": "2006-01-04 16:00:05.233639+00:00",
+ "alert_pct": 7.34,
+ "racks": 64,
+ "templates": 385,
+ "repeat_pct": 27.8,
+ "fatal_lines": 856909,
+ "fatal_not_alert": 508449,
+ "fatal_not_alert_pct": 59.3,
+ "episode_gap_min": 30,
+ "episode_scope": "rack",
+ "episode_sweep": [
+  {
+   "gap_min": 10,
+   "episodes": 9918,
+   "median_duration_min": 0.3,
+   "max_duration_h": 6.4
+  },
+  {
+   "gap_min": 30,
+   "episodes": 8229,
+   "median_duration_min": 0.7,
+   "max_duration_h": 6.4
+  },
+  {
+   "gap_min": 60,
+   "episodes": 7267,
+   "median_duration_min": 0.8,
+   "max_duration_h": 6.4
+  }
+ ],
+ "daily_cycle": {
+  "busiest_vs_quietest_hour_raw": 13.3,
+  "busiest_vs_quietest_hour_median_day": 5.6,
+  "has_daily_cycle": true,
+  "note": "raw ratio is dominated by storms; the median-day ratio is the one to trust"
+ },
+ "definitions": {
+  "errors": "level in ERROR, SEVERE, FATAL, FAILURE",
+  "is_repeat": "same node and same message as that node's previous line (flagged, never deleted)",
+  "label / is_alert / alerts / alert_share": "dataset labels: evaluation and exploration only"
+ }
+}
+
+Agent 2 decisions:
+  harmless error templates learned on training: 105 (>= 20 lines, < 5% anomalous)
+  3.08 alert moments/day <= 6 -> keep z_hard 4
+  MAD floor check: 0.30% of training windows have z_max >= 4 (aim 0.1-1%)
+  drift check: rare lines per window, train 0.000 vs test 0.000
+  test period: 3.2 alert moments/day, 50.2 rack events/day
+
+Scorecard (failure moments): {
+ "full": {
+  "alert_moments_test": 157,
+  "failure_moments_test": 145,
+  "recall_early": 0.338,
+  "recall": 0.979,
+  "precision": 0.949,
+  "median_lead_min": 74.6,
+  "false_alarms_per_day": 0.16
+ },
+ "serious": {
+  "alert_moments_test": 153,
+  "failure_moments_test": 145,
+  "recall_early": 0.324,
+  "recall": 0.972,
+  "precision": 0.961,
+  "median_lead_min": 74.6,
+  "false_alarms_per_day": 0.12
+ },
+ "watch": {
+  "alert_moments_test": 5,
+  "failure_moments_test": 145,
+  "recall_early": 0.028,
+  "recall": 0.034,
+  "precision": 0.6,
+  "median_lead_min": 54.9,
+  "false_alarms_per_day": 0.04
+ },
+ "naive_error_count": {
+  "alert_moments_test": 201,
+  "failure_moments_test": 145,
+  "recall_early": 0.434,
+  "recall": 0.945,
+  "precision": 0.766,
+  "median_lead_min": 74.9,
+  "false_alarms_per_day": 0.94
+ },
+ "random_same_count": {
+  "alert_moments_test": 1611.4,
+  "failure_moments_test": 145,
+  "recall_early": 0.983,
+  "recall": 0.997,
+  "precision": 0.284,
+  "median_lead_min": 97.16,
+  "false_alarms_per_day": 23.197
+ },
+ "random_time_shifted": {
+  "alert_moments_test": 157,
+  "failure_moments_test": 145,
+  "recall_early": 0.212,
+  "recall": 0.283,
+  "precision": 0.277,
+  "median_lead_min": 65.14,
+  "false_alarms_per_day": 2.28
+ },
+ "precision_lift_vs_random_same_count": 3.34,
+ "precision_lift_vs_random_time_shifted": 3.43
+}

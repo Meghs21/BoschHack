@@ -1,0 +1,7 @@
+[
+  "harmless error templates learned on training: 105 (>= 20 lines, < 5% anomalous)",
+  "3.08 alert moments/day <= 6 -> keep z_hard 4",
+  "MAD floor check: 0.30% of training windows have z_max >= 4 (aim 0.1-1%)",
+  "drift check: rare lines per window, train 0.000 vs test 0.000",
+  "test period: 3.2 alert moments/day, 50.2 rack events/day"
+]

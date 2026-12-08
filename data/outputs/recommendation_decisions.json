@@ -1,0 +1,6 @@
+[
+ "488 recommendations (a5-0.1): memory_cpu 196, job_abort 68, control_network 60, io_node_comm 57, filesystem 41, job_config 13, power_thermal 11, kernel_crash 10, no_threads 9, ethernet 8, crash_dump 8, interconnect 7",
+ "priority: High 114, Med 135, Low 239",
+ "claims: 2336 cited log lines; evidence check rounds: round 0: 0 problems",
+ "verified 488 / 488; claims dropped 0"
+]

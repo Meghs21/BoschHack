@@ -1,0 +1,16 @@
+pandas>=2.2
+numpy>=1.26
+polars>=1.0           # what the agents use to read the hand-off files
+pyarrow>=15           # Parquet hand-off files
+duckdb>=1.0           # store.py evidence lookups
+langgraph>=0.2        # the agent graph (graph.py)
+scikit-learn>=1.4
+joblib>=1.3
+matplotlib>=3.8
+streamlit>=1.40       # dashboard
+plotly>=5.20          # dashboard charts
+openai>=1.40          # Advisor chat (OpenAI-compatible client, default provider Groq); optional
+drain3>=0.9.11        # optional: a built-in MiniDrain is used if missing
+fastapi>=0.110        # optional: only for api/main.py
+uvicorn>=0.29         # optional: only for api/main.py
+pytest>=8

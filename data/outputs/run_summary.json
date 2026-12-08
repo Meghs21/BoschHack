@@ -1,0 +1,150 @@
+{
+  "agent1_status": "ok",
+  "error": null,
+  "profile": {
+    "lines": 4747963,
+    "parse_failures": 0,
+    "start": "2005-06-03 22:42:50.363779+00:00",
+    "end": "2006-01-04 16:00:05.233639+00:00",
+    "alert_pct": 7.34,
+    "racks": 64,
+    "templates": 385,
+    "repeat_pct": 27.8,
+    "fatal_lines": 856909,
+    "fatal_not_alert": 508449,
+    "fatal_not_alert_pct": 59.3,
+    "episode_gap_min": 30,
+    "episode_scope": "rack",
+    "episode_sweep": [
+      {
+        "gap_min": 10,
+        "episodes": 9918,
+        "median_duration_min": 0.3,
+        "max_duration_h": 6.4
+      },
+      {
+        "gap_min": 30,
+        "episodes": 8229,
+        "median_duration_min": 0.7,
+        "max_duration_h": 6.4
+      },
+      {
+        "gap_min": 60,
+        "episodes": 7267,
+        "median_duration_min": 0.8,
+        "max_duration_h": 6.4
+      }
+    ],
+    "daily_cycle": {
+      "busiest_vs_quietest_hour_raw": 13.3,
+      "busiest_vs_quietest_hour_median_day": 5.6,
+      "has_daily_cycle": true,
+      "note": "raw ratio is dominated by storms; the median-day ratio is the one to trust"
+    },
+    "definitions": {
+      "errors": "level in ERROR, SEVERE, FATAL, FAILURE",
+      "is_repeat": "same node and same message as that node's previous line (flagged, never deleted)",
+      "label / is_alert / alerts / alert_share": "dataset labels: evaluation and exploration only"
+    }
+  },
+  "detection_decisions": [
+    "harmless error templates learned on training: 105 (>= 20 lines, < 5% anomalous)",
+    "3.08 alert moments/day <= 6 -> keep z_hard 4",
+    "MAD floor check: 0.30% of training windows have z_max >= 4 (aim 0.1-1%)",
+    "drift check: rare lines per window, train 0.000 vs test 0.000",
+    "test period: 3.2 alert moments/day, 50.2 rack events/day"
+  ],
+  "correlation_decisions": [
+    "12229 flagged windows (7995 Agent 2 alerts) -> 488 incidents (gap 60 min any rack, 60 min same rack)",
+    "multi-rack incidents: 248 (51%); origin simultaneous in 112 of them",
+    "kind: {'system/hardware': 356, 'unknown': 9, 'application/job': 123}",
+    "longest incident 385 min; incidents without any Agent 2 alert (cooldown-only): 0"
+  ],
+  "risk_decisions": [
+    "488 incidents scored at start + 5 min: High 105, Med 128, Low 255",
+    "rate table learned on 346 training incidents (before 2005-11-01 06:00); base escalation rate 26%",
+    "training escalation rate by band: High 42% (n=69), Low 16% (n=185), Med 35% (n=92)",
+    "live: 25 incidents upgraded as their impact grew; now High 114, Med 135, Low 239",
+    "type -> owner (policy): system/hardware 362, unknown 10, application/job 116",
+    "matrix: no hint -> ['Low', 'Low', 'Med'], >= 1 hint -> ['Med', 'Med', 'High'] for impact single/multi/wide (multi >= 2 racks, wide >= 8)"
+  ],
+  "rec_decisions": [
+    "488 recommendations (a5-0.1): memory_cpu 196, job_abort 68, control_network 60, io_node_comm 57, filesystem 41, job_config 13, power_thermal 11, kernel_crash 10, no_threads 9, ethernet 8, crash_dump 8, interconnect 7",
+    "priority: High 114, Med 135, Low 239",
+    "claims: 2336 cited log lines; evidence check rounds: round 0: 0 problems",
+    "verified 488 / 488; claims dropped 0"
+  ],
+  "trace": [
+    "agent1: ok | reused cached hand-off files in data\\processed; reused failure_episodes.parquet; hand-off complete, nothing to repair",
+    "agent2: 7995 anomalies, 500 suppressed load-spike windows",
+    "agent3: 488 incidents | 12229 flagged windows (7995 Agent 2 alerts) -> 488 incidents (gap 60 min any rack, 60 min same rack)",
+    "agent4: 488 incidents scored at start + 5 min: High 105, Med 128, Low 255 | routes investigate 114, recommend 135, note 239",
+    "agent5: 488 recommendations built",
+    "checker: round 0, 0 problems"
+  ],
+  "routes": {
+    "investigate": 114,
+    "recommend": 135,
+    "note": 239
+  },
+  "n_incidents": 488,
+  "n_anomalies": 7995,
+  "scorecard_main": {
+    "full": {
+      "alert_moments_test": 157,
+      "failure_moments_test": 145,
+      "recall_early": 0.338,
+      "recall": 0.979,
+      "precision": 0.949,
+      "median_lead_min": 74.6,
+      "false_alarms_per_day": 0.16
+    },
+    "serious": {
+      "alert_moments_test": 153,
+      "failure_moments_test": 145,
+      "recall_early": 0.324,
+      "recall": 0.972,
+      "precision": 0.961,
+      "median_lead_min": 74.6,
+      "false_alarms_per_day": 0.12
+    },
+    "watch": {
+      "alert_moments_test": 5,
+      "failure_moments_test": 145,
+      "recall_early": 0.028,
+      "recall": 0.034,
+      "precision": 0.6,
+      "median_lead_min": 54.9,
+      "false_alarms_per_day": 0.04
+    },
+    "naive_error_count": {
+      "alert_moments_test": 201,
+      "failure_moments_test": 145,
+      "recall_early": 0.434,
+      "recall": 0.945,
+      "precision": 0.766,
+      "median_lead_min": 74.9,
+      "false_alarms_per_day": 0.94
+    },
+    "random_same_count": {
+      "alert_moments_test": 1611.4,
+      "failure_moments_test": 145,
+      "recall_early": 0.983,
+      "recall": 0.997,
+      "precision": 0.284,
+      "median_lead_min": 97.16,
+      "false_alarms_per_day": 23.197
+    },
+    "random_time_shifted": {
+      "alert_moments_test": 157,
+      "failure_moments_test": 145,
+      "recall_early": 0.212,
+      "recall": 0.283,
+      "precision": 0.277,
+      "median_lead_min": 65.14,
+      "false_alarms_per_day": 2.28
+    },
+    "precision_lift_vs_random_same_count": 3.34,
+    "precision_lift_vs_random_time_shifted": 3.43
+  }
+}

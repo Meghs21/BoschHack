@@ -1,0 +1,4203 @@
+{
+  "summary": {
+    "test_period": {
+      "from": "2005-11-01 06:00:00+00:00",
+      "to": "2005-12-21 00:00:00+00:00"
+    },
+    "failure_moments_test": 145,
+    "warned_before_start": 51,
+    "warned_before_start_pct": 35.2,
+    "warned_on_same_rack": 31,
+    "median_lead_min": 67.0,
+    "by_signal": {
+      "susp_errors": 50,
+      "rare_templates": 1
+    },
+    "note": "window-level alerts (before cooldown), so this can be slightly above recall_early in scorecard.json"
+  },
+  "warnings": [
+    {
+      "failure_start": "2005-11-04 23:19:25.578287+00:00",
+      "failure_racks": [
+        "R77"
+      ],
+      "failure_categories": [
+        "KERNRTSP"
+      ],
+      "episode_ids": [
+        "EP-05551"
+      ],
+      "warning": {
+        "anomaly_id": "AN-5210",
+        "rack": "R35",
+        "level": "serious",
+        "alert_time": "2005-11-04 22:40:00+00:00",
+        "signal": "susp_errors",
+        "observed": 1.0,
+        "normal": 0.0,
+        "z_score": 4.0
+      },
+      "same_rack": false,
+      "lead_min": 39.4,
+      "evidence_templates": [
+        {
+          "template_id": "T47",
+          "count": 8,
+          "text": "0:097a3f50 1:0feea610 2:1eeeeeee 3:00003a00"
+        },
+        {
+          "template_id": "T6",
+          "count": 6,
+          "text": "CE sym 31, at 0x0a80d500, mask 0x80"
+        },
+        {
+          "template_id": "T20",
+          "count": 2,
+          "text": "machine check enable..............1"
+        }
+      ],
+      "evidence_log_lines": [
+        {
+          "log_id": "L-4022441",
+          "ts": "2005-11-04 22:36:06.220414",
+          "node": "R35-M1-NA-C:J08-U01",
+          "level": "FATAL",
+          "message": "machine check interrupt"
+        },
+        {
+          "log_id": "L-4022442",
+          "ts": "2005-11-04 22:36:06.382764",
+          "node": "R35-M1-NA-C:J08-U01",
+          "level": "FATAL",
+          "message": "instruction address: 0x0010eab8"
+        },
+        {
+          "log_id": "L-4022443",
+          "ts": "2005-11-04 22:36:06.572369",
+          "node": "R35-M1-NA-C:J08-U01",
+          "level": "FATAL",
+          "message": "machine check status register: 0x81000000"
+        },
+        {
+          "log_id": "L-4022444",
+          "ts": "2005-11-04 22:36:06.763565",
+          "node": "R35-M1-NA-C:J08-U01",
+          "level": "FATAL",
+          "message": "summary...........................1"
+        },
+        {
+          "log_id": "L-4022647",
+          "ts": "2005-11-04 22:37:02.170925",
+          "node": "R35-M1-NA-C:J08-U01",
+          "level": "FATAL",
+          "message": "rts panic! - stopping execution"
+        }
+      ]
+    },
+    {
+      "failure_start": "2005-11-07 22:11:44.893548+00:00",
+      "failure_racks": [
+        "R63"
+      ],
+      "failure_categories": [
+        "MONPOW"
+      ],
+      "episode_ids": [
+        "EP-05557"
+      ],
+      "warning": {
+        "anomaly_id": "AN-5214",
+        "rack": "R63",
+        "level": "serious",
+        "alert_time": "2005-11-07 20:55:00+00:00",
+        "signal": "susp_errors",
+        "observed": 206.0,
+        "normal": 0.0,
+        "z_score": 824.0
+      },
+      "same_rack": true,
+      "lead_min": 76.7,
+      "evidence_templates": [
+        {
+          "template_id": "T292",
+          "count": 353,
+          "text": "Temperature Over Limit on link card"
+        },
+        {
+          "template_id": "T177",
+          "count": 3,
+          "text": "LinkCard power module U58 is not accessible"
+        },
+        {
+          "template_id": "T291",
+          "count": 3,
+          "text": "No power module U58 found found on link card"
+        }
+      ],
+      "evidence_log_lines": [
+        {
+          "log_id": "L-4056676",
+          "ts": "2005-11-07 20:28:07.381935",
+          "node": "R63-M0-L2",
+          "level": "FATAL",
+          "message": "No power module U58 found found on link card"
+        },
+        {
+          "log_id": "L-4056677",
+          "ts": "2005-11-07 20:28:08.702456",
+          "node": "R63-M0-L2",
+          "level": "FATAL",
+          "message": "Temperature Over Limit on link card"
+        },
+        {
+          "log_id": "L-4056679",
+          "ts": "2005-11-07 20:28:57.195352",
+          "node": "R63-M0-L2",
+          "level": "FATAL",
+          "message": "No power module U58 found found on link card"
+        },
+        {
+          "log_id": "L-4056680",
+          "ts": "2005-11-07 20:28:58.431060",
+          "node": "R63-M0-L2",
+          "level": "FATAL",
+          "message": "Temperature Over Limit on link card"
+        },
+        {
+          "log_id": "L-4056681",
+          "ts": "2005-11-07 20:28:59.913947",
+          "node": "R63-M0-L2",
+          "level": "FATAL",
+          "message": "Temperature Over Limit on link card"
+        }
+      ]
+    },
+    {
+      "failure_start": "2005-11-08 21:42:00.353619+00:00",
+      "failure_racks": [
+        "R63"
+      ],
+      "failure_categories": [
+        "KERNTERM"
+      ],
+      "episode_ids": [
+        "EP-05560"
+      ],
+      "warning": {
+        "anomaly_id": "AN-5219",
+        "rack": "R63",
+        "level": "serious",
+        "alert_time": "2005-11-08 21:00:00+00:00",
+        "signal": "susp_errors",
+        "observed": 1024.0,
+        "normal": 0.0,
+        "z_score": 4096.0
+      },
+      "same_rack": true,
+      "lead_min": 42.0,
+      "evidence_templates": [
+        {
+          "template_id": "T259",
+          "count": 512,
+          "text": "rts: kernel terminated for reason 1004"
+        },
+        {
+          "template_id": "T287",
+          "count": 512,
+          "text": "Error receiving packet on tree network, expecting type 57 instead of type 3 (softheader=00000001 7a3d0003 00000002 00000000) PSR0=00001f01 PSR1=00000000 PRXF=00000002 PIXF=00000007"
+        }
+      ],
+      "evidence_log_lines": [
+        {
+          "log_id": "L-4101443",
+          "ts": "2005-11-08 20:58:58.818536",
+          "node": "R63-M0-N3-C:J09-U11",
+          "level": "FATAL",
+          "message": "rts: kernel terminated for reason 1004"
+        },
+        {
+          "log_id": "L-4101444",
+          "ts": "2005-11-08 20:58:58.851380",
+          "node": "R63-M0-N3-C:J15-U11",
+          "level": "FATAL",
+          "message": "rts: kernel terminated for reason 1004"
+        },
+        {
+          "log_id": "L-4101445",
+          "ts": "2005-11-08 20:58:58.978231",
+          "node": "R63-M0-N3-C:J11-U11",
+          "level": "FATAL",
+          "message": "rts: kernel terminated for reason 1004"
+        },
+        {
+          "log_id": "L-4101446",
+          "ts": "2005-11-08 20:58:59.001811",
+          "node": "R63-M0-N3-C:J13-U11",
+          "level": "FATAL",
+          "message": "rts: kernel terminated for reason 1004"
+        },
+        {
+          "log_id": "L-4101447",
+          "ts": "2005-11-08 20:58:59.025400",
+          "node": "R63-M0-N3-C:J17-U11",
+          "level": "FATAL",
+          "message": "rts: kernel terminated for reason 1004"
+        }
+      ]
+    },
+    {
+      "failure_start": "2005-11-11 18:48:26.765719+00:00",
+      "failure_racks": [
+        "R63"
+      ],
+      "failure_categories": [
+        "MONPOW"
+      ],
+      "episode_ids": [
+        "EP-05566"
+      ],
+      "warning": {
+        "anomaly_id": "AN-5225",
+        "rack": "R00",
+        "level": "serious",
+        "alert_time": "2005-11-11 17:25:00+00:00",
+        "signal": "susp_errors",
+        "observed": 8.0,
+        "normal": 0.0,
+        "z_score": 32.0
+      },
+      "same_rack": false,
+      "lead_min": 83.4,
+      "evidence_templates": [
+        {
+          "template_id": "T292",
+          "count": 8,
+          "text": "Temperature Over Limit on link card"
+        }
+      ],
+      "evidence_log_lines": [
+        {
+          "log_id": "L-4188797",
+          "ts": "2005-11-11 17:20:24.685246",
+          "node": "R00-M1-L1",
+          "level": "FATAL",
+          "message": "Temperature Over Limit on link card"
+        },
+        {
+          "log_id": "L-4188803",
+          "ts": "2005-11-11 17:20:30.087888",
+          "node": "R00-M1-L3",
+          "level": "FATAL",
+          "message": "Temperature Over Limit on link card"
+        },
+        {
+          "log_id": "L-4188806",
+          "ts": "2005-11-11 17:20:30.879304",
+          "node": "R00-M1-L2",
+          "level": "FATAL",
+          "message": "Temperature Over Limit on link card"
+        },
+        {
+          "log_id": "L-4188809",
+          "ts": "2005-11-11 17:20:31.579674",
+          "node": "R00-M1-L0",
+          "level": "FATAL",
+          "message": "Temperature Over Limit on link card"
+        },
+        {
+          "log_id": "L-4188810",
+          "ts": "2005-11-11 17:20:31.998648",
+          "node": "R00-M0-L2",
+          "level": "FATAL",
+          "message": "Temperature Over Limit on link card"
+        }
+      ]
+    },
+    {
+      "failure_start": "2005-11-11 20:10:53.822743+00:00",
+      "failure_racks": [
+        "R76"
+      ],
+      "failure_categories": [
+        "KERNMC"
+      ],
+      "episode_ids": [
+        "EP-05567"
+      ],
+      "warning": {
+        "anomaly_id": "AN-5287",
+        "rack": "R76",
+        "level": "serious",
+        "alert_time": "2005-11-11 19:10:00+00:00",
+        "signal": "susp_errors",
+        "observed": 16.0,
+        "normal": 0.0,
+        "z_score": 64.0
+      },
+      "same_rack": true,
+      "lead_min": 60.9,
+      "evidence_templates": [
+        {
+          "template_id": "T292",
+          "count": 8,
+          "text": "Temperature Over Limit on link card"
+        },
+        {
+          "template_id": "T293",
+          "count": 8,
+          "text": "Link PGOOD error latched on link card"
+        }
+      ],
+      "evidence_log_lines": [
+        {
+          "log_id": "L-4189653",
+          "ts": "2005-11-11 19:08:02.243497",
+          "node": "R76-M1-L3",
+          "level": "FATAL",
+          "message": "Link PGOOD error latched on link card"
+        },
+        {
+          "log_id": "L-4189654",
+          "ts": "2005-11-11 19:08:02.257094",
+          "node": "R76-M1-L3",
+          "level": "FATAL",
+          "message": "Temperature Over Limit on link card"
+        },
+        {
+          "log_id": "L-4189661",
+          "ts": "2005-11-11 19:08:03.906225",
+          "node": "R76-M0-L1",
+          "level": "FATAL",
+          "message": "Link PGOOD error latched on link card"
+        },
+        {
+          "log_id": "L-4189662",
+          "ts": "2005-11-11 19:08:03.917595",
+          "node": "R76-M0-L1",
+          "level": "FATAL",
+          "message": "Temperature Over Limit on link card"
+        },
+        {
+          "log_id": "L-4189700",
+          "ts": "2005-11-11 19:08:08.396326",
+          "node": "R76-M1-L0",
+          "level": "FATAL",
+          "message": "Link PGOOD error latched on link card"
+        }
+      ]
+    },
+    {
+      "failure_start": "2005-11-15 02:25:22.702067+00:00",
+      "failure_racks": [
+        "R46"
+      ],
+      "failure_categories": [
+        "KERNREC"
+      ],
+      "episode_ids": [
+        "EP-05577"
+      ],
+      "warning": {
+        "anomaly_id": "AN-5296",
+        "rack": "R41",
+        "level": "serious",
+        "alert_time": "2005-11-15 01:40:00+00:00",
+        "signal": "susp_errors",
+        "observed": 4.0,
+        "normal": 0.0,
+        "z_score": 16.0
+      },
+      "same_rack": false,
+      "lead_min": 45.4,
+      "evidence_templates": [
+        {
+          "template_id": "T205",
+          "count": 26,
+          "text": "DCR 0x2DC : 0x00000000"
+        },
+        {
+          "template_id": "T203",
+          "count": 2,
+          "text": "external input interrupt (unit=0x02 bit=0x00): uncorrectable torus error"
+        },
+        {
+          "template_id": "T204",
+          "count": 2,
+          "text": "Torus non-recoverable error DCRs follow."
+        }
+      ],
+      "evidence_log_lines": [
+        {
+          "log_id": "L-4197771",
+          "ts": "2005-11-15 01:38:29.731276",
+          "node": "R41-M0-NB-C:J11-U11",
+          "level": "FATAL",
+          "message": "external input interrupt (unit=0x02 bit=0x00): uncorrectable torus error"
+        },
+        {
+          "log_id": "L-4197772",
+          "ts": "2005-11-15 01:38:29.843917",
+          "node": "R41-M0-N8-C:J14-U01",
+          "level": "FATAL",
+          "message": "external input interrupt (unit=0x02 bit=0x00): uncorrectable torus error"
+        },
+        {
+          "log_id": "L-4197773",
+          "ts": "2005-11-15 01:38:29.954557",
+          "node": "R41-M0-NB-C:J11-U11",
+          "level": "FATAL",
+          "message": "Torus non-recoverable error DCRs follow."
+        },
+        {
+          "log_id": "L-4197774",
+          "ts": "2005-11-15 01:38:30.037702",
+          "node": "R41-M0-N8-C:J14-U01",
+          "level": "FATAL",
+          "message": "Torus non-recoverable error DCRs follow."
+        },
+        {
+          "log_id": "L-4197775",
+          "ts": "2005-11-15 01:38:30.074956",
+          "node": "R41-M0-NB-C:J11-U11",
+          "level": "FATAL",
+          "message": "DCR 0x2DC : 0x00000000"
+        }
+      ]
+    },
+    {
+      "failure_start": "2005-11-15 19:59:39.616815+00:00",
+      "failure_racks": [
+        "R00"
+      ],
+      "failure_categories": [
+        "KERNSOCK"
+      ],
+      "episode_ids": [
+        "EP-05591"
+      ],
+      "warning": {
+        "anomaly_id": "AN-5314",
+        "rack": "R63",
+        "level": "serious",
+        "alert_time": "2005-11-15 18:10:00+00:00",
+        "signal": "susp_errors",
+        "observed": 1.0,
+        "normal": 0.0,
+        "z_score": 4.0
+      },
+      "same_rack": false,
+      "lead_min": 109.7,
+      "evidence_templates": [
+        {
+          "template_id": "T292",
+          "count": 1,
+          "text": "Temperature Over Limit on link card"
+        }
+      ],
+      "evidence_log_lines": [
+        {
+          "log_id": "L-4207909",
+          "ts": "2005-11-15 18:07:25.925412",
+          "node": "R63-M0-L2",
+          "level": "FATAL",
+          "message": "Temperature Over Limit on link card"
+        }
+      ]
+    },
+    {
+      "failure_start": "2005-11-17 01:34:01.366862+00:00",
+      "failure_racks": [
+        "R56",
+        "R57"
+      ],
+      "failure_categories": [
+        "APPCHILD"
+      ],
+      "episode_ids": [
+        "EP-05597",
+        "EP-05598"
+      ],
+      "warning": {
+        "anomaly_id": "AN-5320",
+        "rack": "R51",
+        "level": "serious",
+        "alert_time": "2005-11-17 01:05:00+00:00",
+        "signal": "susp_errors",
+        "observed": 1.0,
+        "normal": 0.0,
+        "z_score": 4.0
+      },
+      "same_rack": false,
+      "lead_min": 29.0,
+      "evidence_templates": [
+        {
+          "template_id": "T47",
+          "count": 8,
+          "text": "0:00000000 1:000c5fb0 2:1eeeeeee 3:000c65b0"
+        },
+        {
+          "template_id": "T20",
+          "count": 2,
+          "text": "machine check enable..............1"
+        },
+        {
+          "template_id": "T24",
+          "count": 2,
+          "text": "data read plb error...............0"
+        }
+      ],
+      "evidence_log_lines": [
+        {
+          "log_id": "L-4214359",
+          "ts": "2005-11-17 01:02:30.987187",
+          "node": "R51-M1-NC-C:J05-U01",
+          "level": "FATAL",
+          "message": "machine check interrupt"
+        },
+        {
+          "log_id": "L-4214360",
+          "ts": "2005-11-17 01:02:31.029770",
+          "node": "R51-M1-NC-C:J05-U01",
+          "level": "FATAL",
+          "message": "instruction address: 0x00017500"
+        },
+        {
+          "log_id": "L-4214361",
+          "ts": "2005-11-17 01:02:31.132649",
+          "node": "R51-M1-NC-C:J05-U01",
+          "level": "FATAL",
+          "message": "machine check status register: 0x81000000"
+        },
+        {
+          "log_id": "L-4214362",
+          "ts": "2005-11-17 01:02:31.234545",
+          "node": "R51-M1-NC-C:J05-U01",
+          "level": "FATAL",
+          "message": "summary...........................1"
+        },
+        {
+          "log_id": "L-4214404",
+          "ts": "2005-11-17 01:02:39.142073",
+          "node": "R51-M1-NC-C:J05-U01",
+          "level": "FATAL",
+          "message": "rts panic! - stopping execution"
+        }
+      ]
+    },
+    {
+      "failure_start": "2005-11-17 13:19:13.479858+00:00",
+      "failure_racks": [
+        "R36",
+        "R40",
+        "R41",
+        "R42",
+        "R43",
+        "R44",
+        "R45",
+        "R46",
+        "R47",
+        "R50",
+        "R51",
+        "R52",
+        "R53",
+        "R54",
+        "R55",
+        "R56",
+        "R57",
+        "R60",
+        "R61",
+        "R62",
+        "R63",
+        "R64",
+        "R65",
+        "R66",
+        "R67",
+        "R70",
+        "R71",
+        "R72",
+        "R73",
+        "R74",
+        "R75",
+        "R76",
+        "R77"
+      ],
+      "failure_categories": [
+        "APPSEV",
+        "KERNMC",
+        "KERNSERV"
+      ],
+      "episode_ids": [
+        "EP-05615",
+        "EP-05617",
+        "EP-05618",
+        "EP-05619",
+        "EP-05620"
+      ],
+      "warning": {
+        "anomaly_id": "AN-5324",
+        "rack": "R40",
+        "level": "serious",
+        "alert_time": "2005-11-17 12:10:00+00:00",
+        "signal": "susp_errors",
+        "observed": 1.0,
+        "normal": 0.0,
+        "z_score": 4.0
+      },
+      "same_rack": true,
+      "lead_min": 69.2,
+      "evidence_templates": [
+        {
+          "template_id": "T168",
+          "count": 1,
+          "text": "MailboxMonitor::serviceMailboxes() lib_ido_error: -1019 socket closed"
+        }
+      ],
+      "evidence_log_lines": [
+        {
+          "log_id": "L-4214919",
+          "ts": "2005-11-17 12:06:49.218672",
+          "node": "R40-M0-NC-I:J18-U11",
+          "level": "FATAL",
+          "message": "MailboxMonitor::serviceMailboxes() lib_ido_error: -1019 socket closed"
+        }
+      ]
+    },
+    {
+      "failure_start": "2005-11-17 14:12:52.384699+00:00",
+      "failure_racks": [
+        "R40",
+        "R41",
+        "R42",
+        "R43",
+        "R44",
+        "R45",
+        "R46",
+        "R47",
+        "R50",
+        "R51",
+        "R52",
+        "R53",
+        "R54",
+        "R55",
+        "R56",
+        "R57",
+        "R60",
+        "R61",
+        "R62",
+        "R63",
+        "R64",
+        "R65",
+        "R66",
+        "R67",
+        "R70",
+        "R71",
+        "R72",
+        "R73",
+        "R74",
+        "R75",
+        "R76",
+        "R77"
+      ],
+      "failure_categories": [
+        "APPSEV"
+      ],
+      "episode_ids": [
+        "EP-05650",
+        "EP-05651",
+        "EP-05652",
+        "EP-05653",
+        "EP-05654"
+      ],
+      "warning": {
+        "anomaly_id": "AN-5340",
+        "rack": "R40",
+        "level": "serious",
+        "alert_time": "2005-11-17 13:40:00+00:00",
+        "signal": "susp_errors",
+        "observed": 14.0,
+        "normal": 0.0,
+        "z_score": 56.0
+      },
+      "same_rack": true,
+      "lead_min": 32.9,
+      "evidence_templates": [
+        {
+          "template_id": "T337",
+          "count": 16,
+          "text": "ciod: Received signal 15, code=0, errno=0, address=0x000001b0"
+        },
+        {
+          "template_id": "T341",
+          "count": 16,
+          "text": "ciod: Error reading message prefix on CioStream socket to 172.16.96.116:43775, Link has been severed"
+        }
+      ],
+      "evidence_log_lines": [
+        {
+          "log_id": "L-4216002",
+          "ts": "2005-11-17 13:33:25.780388",
+          "node": "R40-M1-NC-I:J18-U11",
+          "level": "FATAL",
+          "message": "ciod: Error reading message prefix on CioStream socket to 172.16.96.116:43804, Link has been severed"
+        },
+        {
+          "log_id": "L-4216003",
+          "ts": "2005-11-17 13:33:25.939252",
+          "node": "R40-M1-NC-I:J18-U01",
+          "level": "FATAL",
+          "message": "ciod: Error reading message prefix on CioStream socket to 172.16.96.116:43803, Link has been severed"
+        },
+        {
+          "log_id": "L-4216106",
+          "ts": "2005-11-17 13:33:41.793112",
+          "node": "R40-M1-N4-I:J18-U11",
+          "level": "FATAL",
+          "message": "ciod: Error reading message prefix on CioStream socket to 172.16.96.116:43800, Link has been severed"
+        },
+        {
+          "log_id": "L-4216107",
+          "ts": "2005-11-17 13:33:41.936304",
+          "node": "R40-M1-N4-I:J18-U01",
+          "level": "FATAL",
+          "message": "ciod: Error reading message prefix on CioStream socket to 172.16.96.116:43799, Link has been severed"
+        },
+        {
+          "log_id": "L-4216118",
+          "ts": "2005-11-17 13:33:43.553986",
+          "node": "R40-M1-N8-I:J18-U11",
+          "level": "FATAL",
+          "message": "ciod: Error reading message prefix on CioStream socket to 172.16.96.116:43802, Link has been severed"
+        }
+      ]
+    },
+    {
+      "failure_start": "2005-11-17 14:47:21.390728+00:00",
+      "failure_racks": [
+        "R50"
+      ],
+      "failure_categories": [
+        "KERNSERV"
+      ],
+      "episode_ids": [
+        "EP-05682"
+      ],
+      "warning": {
+        "anomaly_id": "AN-5348",
+        "rack": "R50",
+        "level": "serious",
+        "alert_time": "2005-11-17 13:45:00+00:00",
+        "signal": "susp_errors",
+        "observed": 32.0,
+        "normal": 0.0,
+        "z_score": 128.0
+      },
+      "same_rack": true,
+      "lead_min": 62.4,
+      "evidence_templates": [
+        {
+          "template_id": "T339",
+          "count": 32,
+          "text": "Power Good signal deactivated: R73-M1-N0. A service action may be required."
+        },
+        {
+          "template_id": "T337",
+          "count": 16,
+          "text": "ciod: Received signal 15, code=0, errno=0, address=0x000001b0"
+        },
+        {
+          "template_id": "T341",
+          "count": 16,
+          "text": "ciod: Error reading message prefix on CioStream socket to 172.16.96.116:43391, Link has been severed"
+        }
+      ],
+      "evidence_log_lines": [
+        {
+          "log_id": "L-4216141",
+          "ts": "2005-11-17 13:33:47.076019",
+          "node": "R50-M1-N0-I:J18-U11",
+          "level": "FATAL",
+          "message": "ciod: Error reading message prefix on CioStream socket to 172.16.96.116:43396, Link has been severed"
+        },
+        {
+          "log_id": "L-4216152",
+          "ts": "2005-11-17 13:33:48.702939",
+          "node": "R50-M0-NC-I:J18-U11",
+          "level": "FATAL",
+          "message": "ciod: Error reading message prefix on CioStream socket to 172.16.96.116:43470, Link has been severed"
+        },
+        {
+          "log_id": "L-4216153",
+          "ts": "2005-11-17 13:33:48.855281",
+          "node": "R50-M0-NC-I:J18-U01",
+          "level": "FATAL",
+          "message": "ciod: Error reading message prefix on CioStream socket to 172.16.96.116:43469, Link has been severed"
+        },
+        {
+          "log_id": "L-4216216",
+          "ts": "2005-11-17 13:33:59.134006",
+          "node": "R50-M1-NC-I:J18-U11",
+          "level": "FATAL",
+          "message": "ciod: Error reading message prefix on CioStream socket to 172.16.96.116:43398, Link has been severed"
+        },
+        {
+          "log_id": "L-4216218",
+          "ts": "2005-11-17 13:33:59.452076",
+          "node": "R50-M1-NC-I:J18-U01",
+          "level": "FATAL",
+          "message": "ciod: Error reading message prefix on CioStream socket to 172.16.96.116:43397, Link has been severed"
+        }
+      ]
+    },
+    {
+      "failure_start": "2005-11-17 16:00:32.043074+00:00",
+      "failure_racks": [
+        "R00",
+        "R73"
+      ],
+      "failure_categories": [
+        "KERNSOCK",
+        "MONPOW"
+      ],
+      "episode_ids": [
+        "EP-05683",
+        "EP-05684"
+      ],
+      "warning": {
+        "anomaly_id": "AN-5372",
+        "rack": "R50",
+        "level": "serious",
+        "alert_time": "2005-11-17 14:50:00+00:00",
+        "signal": "susp_errors",
+        "observed": 15.0,
+        "normal": 0.0,
+        "z_score": 60.0
+      },
+      "same_rack": false,
+      "lead_min": 70.5,
+      "evidence_templates": [
+        {
+          "template_id": "T339",
+          "count": 15,
+          "text": "Power Good signal deactivated: R73-M1-N0. A service action may be required."
+        }
+      ],
+      "evidence_log_lines": [
+        {
+          "log_id": "L-4219523",
+          "ts": "2005-11-17 14:47:21.390728",
+          "node": "R50-M1-NC-I:J18-U11",
+          "level": "FATAL",
+          "message": "Power Good signal deactivated: R73-M1-N12. A service action may be required."
+        },
+        {
+          "log_id": "L-4219524",
+          "ts": "2005-11-17 14:47:21.600882",
+          "node": "R50-M1-NC-I:J18-U11",
+          "level": "FATAL",
+          "message": "Power Good signal deactivated: R73-M1-N14. A service action may be required."
+        },
+        {
+          "log_id": "L-4219525",
+          "ts": "2005-11-17 14:47:21.722074",
+          "node": "R50-M1-NC-I:J18-U11",
+          "level": "FATAL",
+          "message": "Power Good signal deactivated: R73-M1-N15. A service action may be required."
+        },
+        {
+          "log_id": "L-4219526",
+          "ts": "2005-11-17 14:47:21.848225",
+          "node": "R50-M1-NC-I:J18-U11",
+          "level": "FATAL",
+          "message": "Power Good signal deactivated: R73-M1-N13. A service action may be required."
+        },
+        {
+          "log_id": "L-4219527",
+          "ts": "2005-11-17 14:47:21.972466",
+          "node": "R50-M1-NC-I:J18-U11",
+          "level": "FATAL",
+          "message": "Power Good signal deactivated: R73-M1-N8. A service action may be required."
+        }
+      ]
+    },
+    {
+      "failure_start": "2005-11-17 17:55:31.041041+00:00",
+      "failure_racks": [
+        "R00",
+        "R01",
+        "R02",
+        "R03",
+        "R04",
+        "R06"
+      ],
+      "failure_categories": [
+        "KERNMNTF"
+      ],
+      "episode_ids": [
+        "EP-05685",
+        "EP-05686",
+        "EP-05687",
+        "EP-05688",
+        "EP-05689"
+      ],
+      "warning": {
+        "anomaly_id": "AN-5374",
+        "rack": "R00",
+        "level": "serious",
+        "alert_time": "2005-11-17 16:10:00+00:00",
+        "signal": "susp_errors",
+        "observed": 1.0,
+        "normal": 0.0,
+        "z_score": 4.0
+      },
+      "same_rack": true,
+      "lead_min": 105.5,
+      "evidence_templates": [
+        {
+          "template_id": "T302",
+          "count": 1,
+          "text": "idoproxy communication failure: socket closed"
+        }
+      ],
+      "evidence_log_lines": [
+        {
+          "log_id": "L-4219597",
+          "ts": "2005-11-17 16:06:18.368783",
+          "node": "R00-M0-NC-I:J18-U11",
+          "level": "FATAL",
+          "message": "idoproxy communication failure: socket closed"
+        }
+      ]
+    },
+    {
+      "failure_start": "2005-11-18 13:34:57.893995+00:00",
+      "failure_racks": [
+        "R00",
+        "R01",
+        "R02",
+        "R03",
+        "R04",
+        "R05",
+        "R06",
+        "R07",
+        "R10",
+        "R11",
+        "R12",
+        "R13",
+        "R14",
+        "R15",
+        "R16",
+        "R17",
+        "R20",
+        "R21",
+        "R22",
+        "R23",
+        "R24",
+        "R25",
+        "R26",
+        "R27",
+        "R30",
+        "R31",
+        "R32",
+        "R33",
+        "R34",
+        "R35",
+        "R36",
+        "R37",
+        "R40",
+        "R41",
+        "R42",
+        "R43",
+        "R44",
+        "R45",
+        "R46",
+        "R47",
+        "R50",
+        "R51",
+        "R52",
+        "R53",
+        "R54",
+        "R55",
+        "R56",
+        "R57",
+        "R60",
+        "R61",
+        "R62",
+        "R63",
+        "R64",
+        "R65",
+        "R66",
+        "R67",
+        "R70",
+        "R71",
+        "R72",
+        "R73",
+        "R74",
+        "R75",
+        "R76",
+        "R77"
+      ],
+      "failure_categories": [
+        "APPRES",
+        "APPSEV"
+      ],
+      "episode_ids": [
+        "EP-05706",
+        "EP-05707",
+        "EP-05708",
+        "EP-05709",
+        "EP-05710"
+      ],
+      "warning": {
+        "anomaly_id": "AN-5383",
+        "rack": "R00",
+        "level": "serious",
+        "alert_time": "2005-11-18 12:15:00+00:00",
+        "signal": "susp_errors",
+        "observed": 1.0,
+        "normal": 0.0,
+        "z_score": 4.0
+      },
+      "same_rack": true,
+      "lead_min": 80.0,
+      "evidence_templates": [
+        {
+          "template_id": "T168",
+          "count": 1,
+          "text": "MailboxMonitor::serviceMailboxes() lib_ido_error: -1019 socket closed"
+        }
+      ],
+      "evidence_log_lines": [
+        {
+          "log_id": "L-4220411",
+          "ts": "2005-11-18 12:12:13.634936",
+          "node": "R00-M0-NC-I:J18-U11",
+          "level": "FATAL",
+          "message": "MailboxMonitor::serviceMailboxes() lib_ido_error: -1019 socket closed"
+        }
+      ]
+    },
+    {
+      "failure_start": "2005-11-18 14:27:46.304582+00:00",
+      "failure_racks": [
+        "R03",
+        "R07"
+      ],
+      "failure_categories": [
+        "MONPOW"
+      ],
+      "episode_ids": [
+        "EP-05770",
+        "EP-05771"
+      ],
+      "warning": {
+        "anomaly_id": "AN-5405",
+        "rack": "R03",
+        "level": "serious",
+        "alert_time": "2005-11-18 13:40:00+00:00",
+        "signal": "susp_errors",
+        "observed": 5.0,
+        "normal": 0.0,
+        "z_score": 20.0
+      },
+      "same_rack": true,
+      "lead_min": 47.8,
+      "evidence_templates": [
+        {
+          "template_id": "T341",
+          "count": 5,
+          "text": "ciod: Error reading message prefix on CioStream socket to 172.16.96.116:58340, Connection reset by peer"
+        },
+        {
+          "template_id": "T299",
+          "count": 1,
+          "text": "1 ddr error(s) detected and corrected on rank 0, symbol 2 over 379 seconds"
+        },
+        {
+          "template_id": "T300",
+          "count": 1,
+          "text": "total of 1 ddr error(s) detected and corrected over 379 seconds"
+        }
+      ],
+      "evidence_log_lines": [
+        {
+          "log_id": "L-4222111",
+          "ts": "2005-11-18 13:35:33.199705",
+          "node": "R03-M0-N4-I:J18-U01",
+          "level": "FATAL",
+          "message": "ciod: Error reading message prefix on CioStream socket to 172.16.96.116:58340, Connection reset by peer"
+        },
+        {
+          "log_id": "L-4222113",
+          "ts": "2005-11-18 13:35:33.520454",
+          "node": "R03-M1-N8-I:J18-U01",
+          "level": "FATAL",
+          "message": "ciod: Error reading message prefix on CioStream socket to 172.16.96.116:58350, Link has been severed"
+        },
+        {
+          "log_id": "L-4222118",
+          "ts": "2005-11-18 13:35:34.289616",
+          "node": "R03-M0-N0-I:J18-U11",
+          "level": "FATAL",
+          "message": "ciod: Error reading message prefix on CioStream socket to 172.16.96.116:58345, Connection reset by peer"
+        },
+        {
+          "log_id": "L-4222135",
+          "ts": "2005-11-18 13:35:37.186677",
+          "node": "R03-M0-N8-I:J18-U01",
+          "level": "FATAL",
+          "message": "ciod: Error reading message prefix on CioStream socket to 172.16.96.116:58342, Connection reset by peer"
+        },
+        {
+          "log_id": "L-4222138",
+          "ts": "2005-11-18 13:35:37.700075",
+          "node": "R03-M1-N0-I:J18-U11",
+          "level": "FATAL",
+          "message": "ciod: Error reading message prefix on CioStream socket to 172.16.96.116:58355, Connection reset by peer"
+        }
+      ]
+    },
+    {
+      "failure_start": "2005-11-20 02:49:36.232891+00:00",
+      "failure_racks": [
+        "R47"
+      ],
+      "failure_categories": [
+        "KERNRTSP"
+      ],
+      "episode_ids": [
+        "EP-05775"
+      ],
+      "warning": {
+        "anomaly_id": "AN-5533",
+        "rack": "R70",
+        "level": "serious",
+        "alert_time": "2005-11-20 01:10:00+00:00",
+        "signal": "susp_errors",
+        "observed": 1.0,
+        "normal": 0.0,
+        "z_score": 4.0
+      },
+      "same_rack": false,
+      "lead_min": 99.6,
+      "evidence_templates": [
+        {
+          "template_id": "T181",
+          "count": 1,
+          "text": "no ethernet link"
+        }
+      ],
+      "evidence_log_lines": [
+        {
+          "log_id": "L-4230100",
+          "ts": "2005-11-20 01:05:01.808885",
+          "node": "R70-M0-N4-I:J18-U11",
+          "level": "FATAL",
+          "message": "no ethernet link"
+        }
+      ]
+    },
+    {
+      "failure_start": "2005-11-21 06:17:53.696458+00:00",
+      "failure_racks": [
+        "R40"
+      ],
+      "failure_categories": [
+        "KERNMC"
+      ],
+      "episode_ids": [
+        "EP-05779"
+      ],
+      "warning": {
+        "anomaly_id": "AN-5537",
+        "rack": "R52",
+        "level": "serious",
+        "alert_time": "2005-11-21 05:35:00+00:00",
+        "signal": "susp_errors",
+        "observed": 1.0,
+        "normal": 0.0,
+        "z_score": 4.0
+      },
+      "same_rack": false,
+      "lead_min": 42.9,
+      "evidence_templates": [
+        {
+          "template_id": "T47",
+          "count": 8,
+          "text": "0:00000010 1:0fea03d0 2:1eeeeeee 3:00000050"
+        },
+        {
+          "template_id": "T126",
+          "count": 6,
+          "text": "program interrupt: fp compare...............0"
+        },
+        {
+          "template_id": "T129",
+          "count": 2,
+          "text": "data store interrupt caused by dcbf.........0"
+        }
+      ],
+      "evidence_log_lines": [
+        {
+          "log_id": "L-4235030",
+          "ts": "2005-11-21 05:31:26.022597",
+          "node": "R52-M0-N2-C:J13-U11",
+          "level": "FATAL",
+          "message": "machine check interrupt"
+        },
+        {
+          "log_id": "L-4235031",
+          "ts": "2005-11-21 05:31:26.240848",
+          "node": "R52-M0-N2-C:J13-U11",
+          "level": "FATAL",
+          "message": "instruction address: 0x0014cf54"
+        },
+        {
+          "log_id": "L-4235032",
+          "ts": "2005-11-21 05:31:26.499473",
+          "node": "R52-M0-N2-C:J13-U11",
+          "level": "FATAL",
+          "message": "machine check status register: 0x81000000"
+        },
+        {
+          "log_id": "L-4235033",
+          "ts": "2005-11-21 05:31:26.756650",
+          "node": "R52-M0-N2-C:J13-U11",
+          "level": "FATAL",
+          "message": "summary...........................1"
+        },
+        {
+          "log_id": "L-4235169",
+          "ts": "2005-11-21 05:33:06.676852",
+          "node": "R52-M0-N2-C:J13-U11",
+          "level": "FATAL",
+          "message": "rts panic! - stopping execution"
+        }
+      ]
+    },
+    {
+      "failure_start": "2005-11-21 15:23:15.945788+00:00",
+      "failure_racks": [
+        "R00"
+      ],
+      "failure_categories": [
+        "KERNSOCK"
+      ],
+      "episode_ids": [
+        "EP-05854"
+      ],
+      "warning": {
+        "anomaly_id": "AN-5549",
+        "rack": "R00",
+        "level": "serious",
+        "alert_time": "2005-11-21 14:45:00+00:00",
+        "signal": "susp_errors",
+        "observed": 8.0,
+        "normal": 0.0,
+        "z_score": 32.0
+      },
+      "same_rack": true,
+      "lead_min": 38.3,
+      "evidence_templates": [
+        {
+          "template_id": "T216",
+          "count": 16,
+          "text": "ciod: Error reading message prefix after LOAD_MESSAGE on CioStream socket to 172.16.96.116:43185: Link has been severed"
+        }
+      ],
+      "evidence_log_lines": [
+        {
+          "log_id": "L-4238142",
+          "ts": "2005-11-21 14:38:10.458521",
+          "node": "R00-M0-NC-I:J18-U11",
+          "level": "FATAL",
+          "message": "ciod: Error reading message prefix after LOAD_MESSAGE on CioStream socket to 172.16.96.116:43186: Link has been severed"
+        },
+        {
+          "log_id": "L-4238143",
+          "ts": "2005-11-21 14:38:10.670017",
+          "node": "R00-M0-NC-I:J18-U01",
+          "level": "FATAL",
+          "message": "ciod: Error reading message prefix after LOAD_MESSAGE on CioStream socket to 172.16.96.116:43185: Link has been severed"
+        },
+        {
+          "log_id": "L-4238144",
+          "ts": "2005-11-21 14:38:10.836494",
+          "node": "R00-M0-N8-I:J18-U11",
+          "level": "FATAL",
+          "message": "ciod: Error reading message prefix after LOAD_MESSAGE on CioStream socket to 172.16.96.116:43191: Link has been severed"
+        },
+        {
+          "log_id": "L-4238145",
+          "ts": "2005-11-21 14:38:11.004728",
+          "node": "R00-M0-N8-I:J18-U01",
+          "level": "FATAL",
+          "message": "ciod: Error reading message prefix after LOAD_MESSAGE on CioStream socket to 172.16.96.116:43192: Link has been severed"
+        },
+        {
+          "log_id": "L-4238152",
+          "ts": "2005-11-21 14:38:12.498622",
+          "node": "R00-M0-N4-I:J18-U11",
+          "level": "FATAL",
+          "message": "ciod: Error reading message prefix after LOAD_MESSAGE on CioStream socket to 172.16.96.116:43190: Link has been severed"
+        }
+      ]
+    },
+    {
+      "failure_start": "2005-11-21 19:06:58.577919+00:00",
+      "failure_racks": [
+        "R00",
+        "R01",
+        "R02",
+        "R03",
+        "R04",
+        "R05",
+        "R06",
+        "R07",
+        "R10",
+        "R11",
+        "R12",
+        "R13",
+        "R14",
+        "R15",
+        "R16",
+        "R17",
+        "R20",
+        "R21",
+        "R22",
+        "R23",
+        "R24",
+        "R25",
+        "R26",
+        "R27",
+        "R30",
+        "R31",
+        "R32",
+        "R33",
+        "R34",
+        "R35",
+        "R36",
+        "R37",
+        "R40",
+        "R41",
+        "R42",
+        "R43",
+        "R44",
+        "R45",
+        "R46",
+        "R47",
+        "R50",
+        "R51",
+        "R52",
+        "R53",
+        "R54",
+        "R55",
+        "R56",
+        "R57",
+        "R60",
+        "R61",
+        "R62",
+        "R63",
+        "R64",
+        "R65",
+        "R66",
+        "R67",
+        "R70",
+        "R71",
+        "R72",
+        "R73",
+        "R74",
+        "R75",
+        "R76",
+        "R77"
+      ],
+      "failure_categories": [
+        "APPRES",
+        "APPTO"
+      ],
+      "episode_ids": [
+        "EP-05856",
+        "EP-05857",
+        "EP-05858",
+        "EP-05859",
+        "EP-05860"
+      ],
+      "warning": {
+        "anomaly_id": "AN-5613",
+        "rack": "R00",
+        "level": "serious",
+        "alert_time": "2005-11-21 18:00:00+00:00",
+        "signal": "susp_errors",
+        "observed": 3.0,
+        "normal": 0.0,
+        "z_score": 12.0
+      },
+      "same_rack": true,
+      "lead_min": 67.0,
+      "evidence_templates": [
+        {
+          "template_id": "T236",
+          "count": 3,
+          "text": "Lustre mount FAILED : bglio2 : block_id : location"
+        }
+      ],
+      "evidence_log_lines": [
+        {
+          "log_id": "L-4254302",
+          "ts": "2005-11-21 17:58:38.473986",
+          "node": "R00-M0-N4-I:J18-U11",
+          "level": "FATAL",
+          "message": "Lustre mount FAILED : bglio3 : block_id : location"
+        },
+        {
+          "log_id": "L-4254303",
+          "ts": "2005-11-21 17:58:38.623791",
+          "node": "R00-M0-N4-I:J18-U01",
+          "level": "FATAL",
+          "message": "Lustre mount FAILED : bglio4 : block_id : location"
+        },
+        {
+          "log_id": "L-4254304",
+          "ts": "2005-11-21 17:58:38.973643",
+          "node": "R00-M0-N0-I:J18-U01",
+          "level": "FATAL",
+          "message": "Lustre mount FAILED : bglio2 : block_id : location"
+        }
+      ]
+    },
+    {
+      "failure_start": "2005-11-21 20:20:35.518676+00:00",
+      "failure_racks": [
+        "R01",
+        "R02",
+        "R03",
+        "R04",
+        "R05",
+        "R06",
+        "R07",
+        "R10",
+        "R11",
+        "R12",
+        "R13",
+        "R14",
+        "R15",
+        "R17",
+        "R20",
+        "R21",
+        "R22",
+        "R23",
+        "R24",
+        "R25",
+        "R26",
+        "R30",
+        "R34",
+        "R35",
+        "R37",
+        "R42",
+        "R43",
+        "R44",
+        "R45",
+        "R46",
+        "R50",
+        "R52",
+        "R54",
+        "R55",
+        "R60",
+        "R61",
+        "R62",
+        "R64",
+        "R65",
+        "R66",
+        "R67",
+        "R70",
+        "R71",
+        "R72",
+        "R73",
+        "R75",
+        "R76",
+        "R77"
+      ],
+      "failure_categories": [
+        "APPTO"
+      ],
+      "episode_ids": [
+        "EP-05920",
+        "EP-05921",
+        "EP-05922",
+        "EP-05923",
+        "EP-05924"
+      ],
+      "warning": {
+        "anomaly_id": "AN-5615",
+        "rack": "R01",
+        "level": "serious",
+        "alert_time": "2005-11-21 19:15:00+00:00",
+        "signal": "susp_errors",
+        "observed": 9.0,
+        "normal": 0.0,
+        "z_score": 36.0
+      },
+      "same_rack": true,
+      "lead_min": 65.6,
+      "evidence_templates": [
+        {
+          "template_id": "T362",
+          "count": 9,
+          "text": "ciod: Error reading message prefix on CioStream socket to 172.16.96.116:41243, Connection timed out"
+        },
+        {
+          "template_id": "T341",
+          "count": 4,
+          "text": "ciod: Error reading message prefix on CioStream socket to 172.16.96.116:41246, Connection reset by peer"
+        }
+      ],
+      "evidence_log_lines": [
+        {
+          "log_id": "L-4255035",
+          "ts": "2005-11-21 19:07:07.026024",
+          "node": "R01-M0-N8-I:J18-U01",
+          "level": "FATAL",
+          "message": "ciod: Error reading message prefix on CioStream socket to 172.16.96.116:41245, Connection timed out"
+        },
+        {
+          "log_id": "L-4255133",
+          "ts": "2005-11-21 19:07:23.428923",
+          "node": "R01-M0-N4-I:J18-U01",
+          "level": "FATAL",
+          "message": "ciod: Error reading message prefix on CioStream socket to 172.16.96.116:41243, Connection timed out"
+        },
+        {
+          "log_id": "L-4255334",
+          "ts": "2005-11-21 19:07:56.869591",
+          "node": "R01-M0-N0-I:J18-U11",
+          "level": "FATAL",
+          "message": "ciod: Error reading message prefix on CioStream socket to 172.16.96.116:41248, Connection timed out"
+        },
+        {
+          "log_id": "L-4255335",
+          "ts": "2005-11-21 19:07:57.019428",
+          "node": "R01-M0-N0-I:J18-U01",
+          "level": "FATAL",
+          "message": "ciod: Error reading message prefix on CioStream socket to 172.16.96.116:41247, Connection timed out"
+        },
+        {
+          "log_id": "L-4255339",
+          "ts": "2005-11-21 19:07:57.641780",
+          "node": "R01-M1-N0-I:J18-U11",
+          "level": "FATAL",
+          "message": "ciod: Error reading message prefix on CioStream socket to 172.16.96.116:41258, Connection timed out"
+        }
+      ]
+    },
+    {
+      "failure_start": "2005-11-21 21:39:35.348988+00:00",
+      "failure_racks": [
+        "R00",
+        "R01",
+        "R02",
+        "R03",
+        "R04",
+        "R05",
+        "R06",
+        "R07",
+        "R10",
+        "R11",
+        "R12",
+        "R13",
+        "R14",
+        "R15",
+        "R16",
+        "R17",
+        "R20",
+        "R21",
+        "R22",
+        "R23",
+        "R24",
+        "R25",
+        "R26",
+        "R27",
+        "R30",
+        "R31",
+        "R32",
+        "R33",
+        "R34",
+        "R35",
+        "R36",
+        "R37",
+        "R40",
+        "R41",
+        "R42",
+        "R43",
+        "R44",
+        "R45",
+        "R46",
+        "R47",
+        "R50",
+        "R51",
+        "R52",
+        "R53",
+        "R54",
+        "R55",
+        "R56",
+        "R57",
+        "R60",
+        "R61",
+        "R62",
+        "R63",
+        "R64",
+        "R65",
+        "R66",
+        "R67",
+        "R70",
+        "R71",
+        "R72",
+        "R73",
+        "R74",
+        "R75",
+        "R76",
+        "R77"
+      ],
+      "failure_categories": [
+        "APPRES"
+      ],
+      "episode_ids": [
+        "EP-05968",
+        "EP-05969",
+        "EP-05970",
+        "EP-05971",
+        "EP-05972"
+      ],
+      "warning": {
+        "anomaly_id": "AN-5678",
+        "rack": "R01",
+        "level": "serious",
+        "alert_time": "2005-11-21 20:25:00+00:00",
+        "signal": "susp_errors",
+        "observed": 1.0,
+        "normal": 0.0,
+        "z_score": 4.0
+      },
+      "same_rack": true,
+      "lead_min": 74.6,
+      "evidence_templates": [
+        {
+          "template_id": "T362",
+          "count": 1,
+          "text": "ciod: Error reading message prefix on CioStream socket to 172.16.96.116:52551, Connection timed out"
+        }
+      ],
+      "evidence_log_lines": [
+        {
+          "log_id": "L-4256181",
+          "ts": "2005-11-21 20:20:52.415635",
+          "node": "R01-M1-N4-I:J18-U11",
+          "level": "FATAL",
+          "message": "ciod: Error reading message prefix on CioStream socket to 172.16.96.116:52551, Connection timed out"
+        }
+      ]
+    },
+    {
+      "failure_start": "2005-11-21 22:46:24.044051+00:00",
+      "failure_racks": [
+        "R00",
+        "R01",
+        "R02",
+        "R03",
+        "R04",
+        "R05",
+        "R06",
+        "R07",
+        "R10",
+        "R11",
+        "R12",
+        "R13",
+        "R14",
+        "R15",
+        "R16",
+        "R17",
+        "R20",
+        "R21",
+        "R22",
+        "R23",
+        "R24",
+        "R25",
+        "R26",
+        "R27",
+        "R30",
+        "R31",
+        "R32",
+        "R33",
+        "R34",
+        "R35",
+        "R36",
+        "R37",
+        "R40",
+        "R41",
+        "R42",
+        "R43",
+        "R44",
+        "R45",
+        "R46",
+        "R47",
+        "R50",
+        "R51",
+        "R52",
+        "R53",
+        "R54",
+        "R55",
+        "R56",
+        "R57",
+        "R60",
+        "R61",
+        "R62",
+        "R63",
+        "R64",
+        "R65",
+        "R66",
+        "R67",
+        "R70",
+        "R71",
+        "R72",
+        "R73",
+        "R74",
+        "R75",
+        "R76",
+        "R77"
+      ],
+      "failure_categories": [
+        "APPTO"
+      ],
+      "episode_ids": [
+        "EP-06032",
+        "EP-06033",
+        "EP-06034",
+        "EP-06035",
+        "EP-06036"
+      ],
+      "warning": {
+        "anomaly_id": "AN-5726",
+        "rack": "R00",
+        "level": "serious",
+        "alert_time": "2005-11-21 21:45:00+00:00",
+        "signal": "susp_errors",
+        "observed": 15.0,
+        "normal": 0.0,
+        "z_score": 60.0
+      },
+      "same_rack": true,
+      "lead_min": 61.4,
+      "evidence_templates": [
+        {
+          "template_id": "T341",
+          "count": 16,
+          "text": "ciod: Error reading message prefix on CioStream socket to 172.16.96.116:52526, Connection reset by peer"
+        },
+        {
+          "template_id": "T337",
+          "count": 14,
+          "text": "ciod: Received signal 15, code=0, errno=0, address=0x0000044a"
+        }
+      ],
+      "evidence_log_lines": [
+        {
+          "log_id": "L-4256215",
+          "ts": "2005-11-21 21:39:35.743124",
+          "node": "R00-M0-N4-I:J18-U11",
+          "level": "FATAL",
+          "message": "ciod: Error reading message prefix on CioStream socket to 172.16.96.116:52531, Connection reset by peer"
+        },
+        {
+          "log_id": "L-4256605",
+          "ts": "2005-11-21 21:40:40.169310",
+          "node": "R00-M0-NC-I:J18-U11",
+          "level": "FATAL",
+          "message": "ciod: Error reading message prefix on CioStream socket to 172.16.96.116:52527, Connection reset by peer"
+        },
+        {
+          "log_id": "L-4256606",
+          "ts": "2005-11-21 21:40:40.318008",
+          "node": "R00-M0-NC-I:J18-U01",
+          "level": "FATAL",
+          "message": "ciod: Error reading message prefix on CioStream socket to 172.16.96.116:52526, Connection reset by peer"
+        },
+        {
+          "log_id": "L-4256608",
+          "ts": "2005-11-21 21:40:40.900421",
+          "node": "R00-M1-N8-I:J18-U11",
+          "level": "FATAL",
+          "message": "ciod: Error reading message prefix on CioStream socket to 172.16.96.116:52537, Connection reset by peer"
+        },
+        {
+          "log_id": "L-4256615",
+          "ts": "2005-11-21 21:40:42.023106",
+          "node": "R00-M1-N0-I:J18-U11",
+          "level": "FATAL",
+          "message": "ciod: Error reading message prefix on CioStream socket to 172.16.96.116:52541, Connection reset by peer"
+        }
+      ]
+    },
+    {
+      "failure_start": "2005-11-22 00:04:56.071919+00:00",
+      "failure_racks": [
+        "R00",
+        "R01",
+        "R02",
+        "R03",
+        "R04",
+        "R05",
+        "R06",
+        "R07",
+        "R10",
+        "R11",
+        "R12",
+        "R13",
+        "R15",
+        "R16",
+        "R17",
+        "R20",
+        "R21",
+        "R22",
+        "R23",
+        "R24",
+        "R25",
+        "R26",
+        "R27",
+        "R30",
+        "R31",
+        "R32",
+        "R33",
+        "R34",
+        "R36",
+        "R37",
+        "R40",
+        "R41",
+        "R42",
+        "R43",
+        "R44",
+        "R45",
+        "R46",
+        "R47",
+        "R50",
+        "R51",
+        "R52",
+        "R53",
+        "R54",
+        "R55",
+        "R56",
+        "R57",
+        "R60",
+        "R61",
+        "R62",
+        "R63",
+        "R64",
+        "R65",
+        "R67",
+        "R70",
+        "R71",
+        "R72",
+        "R73",
+        "R74",
+        "R75",
+        "R76",
+        "R77"
+      ],
+      "failure_categories": [
+        "APPRES",
+        "APPSEV"
+      ],
+      "episode_ids": [
+        "EP-06096",
+        "EP-06097",
+        "EP-06098",
+        "EP-06099",
+        "EP-06100"
+      ],
+      "warning": {
+        "anomaly_id": "AN-5826",
+        "rack": "R44",
+        "level": "serious",
+        "alert_time": "2005-11-21 23:00:00+00:00",
+        "signal": "susp_errors",
+        "observed": 24.0,
+        "normal": 0.0,
+        "z_score": 96.0
+      },
+      "same_rack": true,
+      "lead_min": 64.9,
+      "evidence_templates": [
+        {
+          "template_id": "T362",
+          "count": 22,
+          "text": "ciod: Error reading message prefix on CioStream socket to 172.16.96.116:41658, Connection timed out"
+        },
+        {
+          "template_id": "T341",
+          "count": 9,
+          "text": "ciod: Error reading message prefix on CioStream socket to 172.16.96.116:41657, Connection reset by peer"
+        }
+      ],
+      "evidence_log_lines": [
+        {
+          "log_id": "L-4258225",
+          "ts": "2005-11-21 22:46:43.280541",
+          "node": "R44-M0-N8-I:J18-U11",
+          "level": "FATAL",
+          "message": "ciod: Error reading message prefix on CioStream socket to 172.16.96.116:41658, Connection timed out"
+        },
+        {
+          "log_id": "L-4258226",
+          "ts": "2005-11-21 22:46:43.371867",
+          "node": "R44-M0-NC-I:J18-U01",
+          "level": "FATAL",
+          "message": "ciod: Error reading message prefix on CioStream socket to 172.16.96.116:41663, Connection timed out"
+        },
+        {
+          "log_id": "L-4258229",
+          "ts": "2005-11-21 22:46:43.663535",
+          "node": "R44-M1-NC-I:J18-U11",
+          "level": "FATAL",
+          "message": "ciod: Error reading message prefix on CioStream socket to 172.16.96.116:41670, Connection timed out"
+        },
+        {
+          "log_id": "L-4258309",
+          "ts": "2005-11-21 22:46:52.813946",
+          "node": "R44-M1-N0-I:J18-U01",
+          "level": "FATAL",
+          "message": "ciod: Error reading message prefix on CioStream socket to 172.16.96.116:41671, Connection timed out"
+        },
+        {
+          "log_id": "L-4258315",
+          "ts": "2005-11-21 22:46:53.467688",
+          "node": "R44-M0-N4-I:J18-U11",
+          "level": "FATAL",
+          "message": "ciod: Error reading message prefix on CioStream socket to 172.16.96.116:41660, Connection timed out"
+        }
+      ]
+    },
+    {
+      "failure_start": "2005-11-22 00:41:41.313572+00:00",
+      "failure_racks": [
+        "R00"
+      ],
+      "failure_categories": [
+        "KERNSOCK"
+      ],
+      "episode_ids": [
+        "EP-06157"
+      ],
+      "warning": {
+        "anomaly_id": "AN-5790",
+        "rack": "R00",
+        "level": "serious",
+        "alert_time": "2005-11-21 23:05:00+00:00",
+        "signal": "susp_errors",
+        "observed": 14.0,
+        "normal": 0.0,
+        "z_score": 56.0
+      },
+      "same_rack": true,
+      "lead_min": 96.7,
+      "evidence_templates": [
+        {
+          "template_id": "T362",
+          "count": 27,
+          "text": "ciod: Error reading message prefix on CioStream socket to 172.16.96.116:40697, Connection timed out"
+        },
+        {
+          "template_id": "T341",
+          "count": 3,
+          "text": "ciod: Error reading message prefix on CioStream socket to 172.16.96.116:40702, Connection reset by peer"
+        }
+      ],
+      "evidence_log_lines": [
+        {
+          "log_id": "L-4258203",
+          "ts": "2005-11-21 22:46:33.953484",
+          "node": "R00-M1-N4-I:J18-U01",
+          "level": "FATAL",
+          "message": "ciod: Error reading message prefix on CioStream socket to 172.16.96.116:40705, Connection timed out"
+        },
+        {
+          "log_id": "L-4258291",
+          "ts": "2005-11-21 22:46:50.445524",
+          "node": "R00-M0-NC-I:J18-U01",
+          "level": "FATAL",
+          "message": "ciod: Error reading message prefix on CioStream socket to 172.16.96.116:40697, Connection timed out"
+        },
+        {
+          "log_id": "L-4258402",
+          "ts": "2005-11-21 22:47:02.460824",
+          "node": "R00-M1-N8-I:J18-U11",
+          "level": "FATAL",
+          "message": "ciod: Error reading message prefix on CioStream socket to 172.16.96.116:40708, Connection timed out"
+        },
+        {
+          "log_id": "L-4258608",
+          "ts": "2005-11-21 22:47:28.189889",
+          "node": "R00-M0-NC-I:J18-U11",
+          "level": "FATAL",
+          "message": "ciod: Error reading message prefix on CioStream socket to 172.16.96.116:40698, Connection timed out"
+        },
+        {
+          "log_id": "L-4258610",
+          "ts": "2005-11-21 22:47:28.458764",
+          "node": "R00-M1-N0-I:J18-U11",
+          "level": "FATAL",
+          "message": "ciod: Error reading message prefix on CioStream socket to 172.16.96.116:40712, Connection timed out"
+        }
+      ]
+    },
+    {
+      "failure_start": "2005-11-22 22:52:43.442135+00:00",
+      "failure_racks": [
+        "R02"
+      ],
+      "failure_categories": [
+        "KERNRTSP"
+      ],
+      "episode_ids": [
+        "EP-06161"
+      ],
+      "warning": {
+        "anomaly_id": "AN-5915",
+        "rack": "R62",
+        "level": "serious",
+        "alert_time": "2005-11-22 21:30:00+00:00",
+        "signal": "susp_errors",
+        "observed": 7.0,
+        "normal": 0.0,
+        "z_score": 28.0
+      },
+      "same_rack": false,
+      "lead_min": 82.7,
+      "evidence_templates": [
+        {
+          "template_id": "T341",
+          "count": 7,
+          "text": "ciod: Error reading message prefix on CioStream socket to 172.16.96.116:33619, Link has been severed"
+        }
+      ],
+      "evidence_log_lines": [
+        {
+          "log_id": "L-4266728",
+          "ts": "2005-11-22 21:26:33.688935",
+          "node": "R62-M0-NC-I:J18-U01",
+          "level": "FATAL",
+          "message": "ciod: Error reading message prefix on CioStream socket to 172.16.96.116:33625, Link has been severed"
+        },
+        {
+          "log_id": "L-4266731",
+          "ts": "2005-11-22 21:26:33.848480",
+          "node": "R62-M0-N0-I:J18-U11",
+          "level": "FATAL",
+          "message": "ciod: Error reading message prefix on CioStream socket to 172.16.96.116:33624, Link has been severed"
+        },
+        {
+          "log_id": "L-4266733",
+          "ts": "2005-11-22 21:26:33.987164",
+          "node": "R62-M0-N0-I:J18-U01",
+          "level": "FATAL",
+          "message": "ciod: Error reading message prefix on CioStream socket to 172.16.96.116:33623, Link has been severed"
+        },
+        {
+          "log_id": "L-4266735",
+          "ts": "2005-11-22 21:26:34.125356",
+          "node": "R62-M0-N4-I:J18-U11",
+          "level": "FATAL",
+          "message": "ciod: Error reading message prefix on CioStream socket to 172.16.96.116:33620, Link has been severed"
+        },
+        {
+          "log_id": "L-4266737",
+          "ts": "2005-11-22 21:26:34.258164",
+          "node": "R62-M0-N8-I:J18-U11",
+          "level": "FATAL",
+          "message": "ciod: Error reading message prefix on CioStream socket to 172.16.96.116:33622, Link has been severed"
+        }
+      ]
+    },
+    {
+      "failure_start": "2005-11-23 00:48:18.209119+00:00",
+      "failure_racks": [
+        "R05",
+        "R47"
+      ],
+      "failure_categories": [
+        "APPSEV",
+        "KERNCON"
+      ],
+      "episode_ids": [
+        "EP-06162",
+        "EP-06163"
+      ],
+      "warning": {
+        "anomaly_id": "AN-5917",
+        "rack": "R02",
+        "level": "serious",
+        "alert_time": "2005-11-22 22:55:00+00:00",
+        "signal": "susp_errors",
+        "observed": 90.0,
+        "normal": 0.0,
+        "z_score": 360.0
+      },
+      "same_rack": false,
+      "lead_min": 113.3,
+      "evidence_templates": [
+        {
+          "template_id": "T364",
+          "count": 32,
+          "text": "fpr0=0x00000000 00000000 00000000 00000000"
+        },
+        {
+          "template_id": "T308",
+          "count": 8,
+          "text": "r00=0x00000000 r01=0x000c8400 r02=0x1eeeeeee r03=0x00000002"
+        },
+        {
+          "template_id": "T337",
+          "count": 8,
+          "text": "ciod: Received signal 15, code=0, errno=0, address=0x000001f2"
+        }
+      ],
+      "evidence_log_lines": [
+        {
+          "log_id": "L-4267381",
+          "ts": "2005-11-22 22:52:43.442135",
+          "node": "R02-M0-N6-C:J16-U01",
+          "level": "FATAL",
+          "message": "data storage interrupt"
+        },
+        {
+          "log_id": "L-4267384",
+          "ts": "2005-11-22 22:52:43.840443",
+          "node": "R02-M0-N6-C:J16-U01",
+          "level": "FATAL",
+          "message": "Exception Syndrome Register: 0x00800000"
+        },
+        {
+          "log_id": "L-4267400",
+          "ts": "2005-11-22 22:52:46.335592",
+          "node": "R02-M0-N6-C:J16-U01",
+          "level": "FATAL",
+          "message": "Machine State Register: 0x00001000"
+        },
+        {
+          "log_id": "L-4267413",
+          "ts": "2005-11-22 22:52:48.046263",
+          "node": "R02-M0-N6-C:J16-U01",
+          "level": "FATAL",
+          "message": "Core Configuration Register 0: 0x00002000"
+        },
+        {
+          "log_id": "L-4267422",
+          "ts": "2005-11-22 22:52:49.682073",
+          "node": "R02-M0-N6-C:J16-U01",
+          "level": "FATAL",
+          "message": "General Purpose Registers:"
+        }
+      ]
+    },
+    {
+      "failure_start": "2005-11-23 04:35:44.521428+00:00",
+      "failure_racks": [
+        "R63"
+      ],
+      "failure_categories": [
+        "APPSEV"
+      ],
+      "episode_ids": [
+        "EP-06166"
+      ],
+      "warning": {
+        "anomaly_id": "AN-5921",
+        "rack": "R63",
+        "level": "serious",
+        "alert_time": "2005-11-23 03:50:00+00:00",
+        "signal": "susp_errors",
+        "observed": 6.0,
+        "normal": 0.0,
+        "z_score": 24.0
+      },
+      "same_rack": true,
+      "lead_min": 45.7,
+      "evidence_templates": [
+        {
+          "template_id": "T341",
+          "count": 6,
+          "text": "ciod: Error reading message prefix on CioStream socket to 172.16.96.116:41912, Link has been severed"
+        },
+        {
+          "template_id": "T55",
+          "count": 6,
+          "text": "ciod: pollControlDescriptors: Detected the debugger died."
+        },
+        {
+          "template_id": "T183",
+          "count": 2,
+          "text": "ciod: In packet from node 182.0 (R63-M0-N4-C:J09-U01), message code 2 is not 3 or 4294967295 (softheader=001600b6 00030000 00000001 00000000)"
+        }
+      ],
+      "evidence_log_lines": [
+        {
+          "log_id": "L-4270018",
+          "ts": "2005-11-23 03:49:47.256475",
+          "node": "R63-M0-N8-I:J18-U01",
+          "level": "FATAL",
+          "message": "ciod: Error reading message prefix on CioStream socket to 172.16.96.116:41913, Link has been severed"
+        },
+        {
+          "log_id": "L-4270019",
+          "ts": "2005-11-23 03:49:47.396767",
+          "node": "R63-M0-N4-I:J18-U11",
+          "level": "FATAL",
+          "message": "ciod: Error reading message prefix on CioStream socket to 172.16.96.116:41912, Link has been severed"
+        },
+        {
+          "log_id": "L-4270020",
+          "ts": "2005-11-23 03:49:47.533990",
+          "node": "R63-M0-N0-I:J18-U11",
+          "level": "FATAL",
+          "message": "ciod: Error reading message prefix on CioStream socket to 172.16.96.116:41918, Link has been severed"
+        },
+        {
+          "log_id": "L-4270021",
+          "ts": "2005-11-23 03:49:47.651408",
+          "node": "R63-M0-NC-I:J18-U01",
+          "level": "FATAL",
+          "message": "ciod: Error reading message prefix on CioStream socket to 172.16.96.116:41915, Link has been severed"
+        },
+        {
+          "log_id": "L-4270022",
+          "ts": "2005-11-23 03:49:48.282671",
+          "node": "R63-M0-NC-I:J18-U11",
+          "level": "FATAL",
+          "message": "ciod: Error reading message prefix on CioStream socket to 172.16.96.116:41916, Link has been severed"
+        }
+      ]
+    },
+    {
+      "failure_start": "2005-11-23 05:07:17.876622+00:00",
+      "failure_racks": [
+        "R62"
+      ],
+      "failure_categories": [
+        "APPSEV"
+      ],
+      "episode_ids": [
+        "EP-06167"
+      ],
+      "warning": {
+        "anomaly_id": "AN-5920",
+        "rack": "R62",
+        "level": "serious",
+        "alert_time": "2005-11-23 03:35:00+00:00",
+        "signal": "susp_errors",
+        "observed": 7.0,
+        "normal": 0.0,
+        "z_score": 28.0
+      },
+      "same_rack": true,
+      "lead_min": 92.3,
+      "evidence_templates": [
+        {
+          "template_id": "T341",
+          "count": 7,
+          "text": "ciod: Error reading message prefix on CioStream socket to 172.16.96.116:41042, Link has been severed"
+        },
+        {
+          "template_id": "T55",
+          "count": 7,
+          "text": "ciod: pollControlDescriptors: Detected the debugger died."
+        }
+      ],
+      "evidence_log_lines": [
+        {
+          "log_id": "L-4270003",
+          "ts": "2005-11-23 03:31:30.828863",
+          "node": "R62-M0-NC-I:J18-U01",
+          "level": "FATAL",
+          "message": "ciod: Error reading message prefix on CioStream socket to 172.16.96.116:41047, Link has been severed"
+        },
+        {
+          "log_id": "L-4270004",
+          "ts": "2005-11-23 03:31:30.951856",
+          "node": "R62-M0-N0-I:J18-U01",
+          "level": "FATAL",
+          "message": "ciod: Error reading message prefix on CioStream socket to 172.16.96.116:41045, Link has been severed"
+        },
+        {
+          "log_id": "L-4270005",
+          "ts": "2005-11-23 03:31:31.070613",
+          "node": "R62-M0-N8-I:J18-U01",
+          "level": "FATAL",
+          "message": "ciod: Error reading message prefix on CioStream socket to 172.16.96.116:41043, Link has been severed"
+        },
+        {
+          "log_id": "L-4270006",
+          "ts": "2005-11-23 03:31:31.199213",
+          "node": "R62-M0-NC-I:J18-U11",
+          "level": "FATAL",
+          "message": "ciod: Error reading message prefix on CioStream socket to 172.16.96.116:41048, Link has been severed"
+        },
+        {
+          "log_id": "L-4270007",
+          "ts": "2005-11-23 03:31:31.314620",
+          "node": "R62-M0-N0-I:J18-U11",
+          "level": "FATAL",
+          "message": "ciod: Error reading message prefix on CioStream socket to 172.16.96.116:41046, Link has been severed"
+        }
+      ]
+    },
+    {
+      "failure_start": "2005-11-23 23:52:38.311608+00:00",
+      "failure_racks": [
+        "R62",
+        "R66",
+        "R67"
+      ],
+      "failure_categories": [
+        "APPSEV"
+      ],
+      "episode_ids": [
+        "EP-06169",
+        "EP-06170",
+        "EP-06171"
+      ],
+      "warning": {
+        "anomaly_id": "AN-5923",
+        "rack": "R00",
+        "level": "serious",
+        "alert_time": "2005-11-23 22:10:00+00:00",
+        "signal": "susp_errors",
+        "observed": 1.0,
+        "normal": 0.0,
+        "z_score": 4.0
+      },
+      "same_rack": false,
+      "lead_min": 102.6,
+      "evidence_templates": [
+        {
+          "template_id": "T302",
+          "count": 1,
+          "text": "idoproxy communication failure: socket closed"
+        }
+      ],
+      "evidence_log_lines": [
+        {
+          "log_id": "L-4272779",
+          "ts": "2005-11-23 22:06:59.281175",
+          "node": "R00-M0-NC-I:J18-U11",
+          "level": "FATAL",
+          "message": "idoproxy communication failure: socket closed"
+        }
+      ]
+    },
+    {
+      "failure_start": "2005-11-27 00:39:50.627021+00:00",
+      "failure_racks": [
+        "R00",
+        "R01",
+        "R02",
+        "R03",
+        "R04",
+        "R05",
+        "R06",
+        "R07",
+        "R10",
+        "R11",
+        "R12",
+        "R13",
+        "R14",
+        "R15",
+        "R16",
+        "R17",
+        "R20",
+        "R21",
+        "R22",
+        "R23",
+        "R24",
+        "R25",
+        "R26",
+        "R27",
+        "R30",
+        "R31",
+        "R32",
+        "R33",
+        "R34",
+        "R35",
+        "R36",
+        "R37"
+      ],
+      "failure_categories": [
+        "APPSEV"
+      ],
+      "episode_ids": [
+        "EP-06526",
+        "EP-06527",
+        "EP-06528",
+        "EP-06529",
+        "EP-06530"
+      ],
+      "warning": {
+        "anomaly_id": "AN-6249",
+        "rack": "R00",
+        "level": "serious",
+        "alert_time": "2005-11-26 22:45:00+00:00",
+        "signal": "susp_errors",
+        "observed": 16.0,
+        "normal": 0.0,
+        "z_score": 64.0
+      },
+      "same_rack": true,
+      "lead_min": 114.8,
+      "evidence_templates": [
+        {
+          "template_id": "T337",
+          "count": 16,
+          "text": "ciod: Received signal 15, code=0, errno=0, address=0x000001f2"
+        },
+        {
+          "template_id": "T341",
+          "count": 16,
+          "text": "ciod: Error reading message prefix on CioStream socket to 172.16.96.116:46692, Link has been severed"
+        },
+        {
+          "template_id": "T6",
+          "count": 6,
+          "text": "CE sym 18, at 0x014a4f20, mask 0x80"
+        }
+      ],
+      "evidence_log_lines": [
+        {
+          "log_id": "L-4293175",
+          "ts": "2005-11-26 22:42:14.065645",
+          "node": "R00-M1-N8-I:J18-U11",
+          "level": "FATAL",
+          "message": "ciod: Error reading message prefix on CioStream socket to 172.16.96.116:46703, Link has been severed"
+        },
+        {
+          "log_id": "L-4293177",
+          "ts": "2005-11-26 22:42:14.386135",
+          "node": "R00-M1-N8-I:J18-U01",
+          "level": "FATAL",
+          "message": "ciod: Error reading message prefix on CioStream socket to 172.16.96.116:46702, Link has been severed"
+        },
+        {
+          "log_id": "L-4293183",
+          "ts": "2005-11-26 22:42:15.635707",
+          "node": "R00-M1-N0-I:J18-U11",
+          "level": "FATAL",
+          "message": "ciod: Error reading message prefix on CioStream socket to 172.16.96.116:46707, Link has been severed"
+        },
+        {
+          "log_id": "L-4293185",
+          "ts": "2005-11-26 22:42:15.944426",
+          "node": "R00-M1-N0-I:J18-U01",
+          "level": "FATAL",
+          "message": "ciod: Error reading message prefix on CioStream socket to 172.16.96.116:46706, Link has been severed"
+        },
+        {
+          "log_id": "L-4293186",
+          "ts": "2005-11-26 22:42:16.086069",
+          "node": "R00-M1-N4-I:J18-U11",
+          "level": "FATAL",
+          "message": "ciod: Error reading message prefix on CioStream socket to 172.16.96.116:46701, Link has been severed"
+        }
+      ]
+    },
+    {
+      "failure_start": "2005-11-27 03:38:02.920989+00:00",
+      "failure_racks": [
+        "R00",
+        "R01",
+        "R02",
+        "R03",
+        "R04",
+        "R05",
+        "R06",
+        "R07",
+        "R10",
+        "R11",
+        "R12",
+        "R13",
+        "R14",
+        "R15",
+        "R16",
+        "R17",
+        "R20",
+        "R21",
+        "R22",
+        "R23",
+        "R24",
+        "R25",
+        "R26",
+        "R27",
+        "R30",
+        "R31",
+        "R32",
+        "R33",
+        "R34",
+        "R35",
+        "R36",
+        "R37"
+      ],
+      "failure_categories": [
+        "APPSEV"
+      ],
+      "episode_ids": [
+        "EP-06590",
+        "EP-06591",
+        "EP-06592",
+        "EP-06593",
+        "EP-06594"
+      ],
+      "warning": {
+        "anomaly_id": "AN-6313",
+        "rack": "R00",
+        "level": "serious",
+        "alert_time": "2005-11-27 02:55:00+00:00",
+        "signal": "susp_errors",
+        "observed": 16.0,
+        "normal": 0.0,
+        "z_score": 64.0
+      },
+      "same_rack": true,
+      "lead_min": 43.0,
+      "evidence_templates": [
+        {
+          "template_id": "T337",
+          "count": 16,
+          "text": "ciod: Received signal 15, code=0, errno=0, address=0x000001f2"
+        },
+        {
+          "template_id": "T341",
+          "count": 16,
+          "text": "ciod: Error reading message prefix on CioStream socket to 172.16.96.116:52329, Link has been severed"
+        }
+      ],
+      "evidence_log_lines": [
+        {
+          "log_id": "L-4295758",
+          "ts": "2005-11-27 02:51:19.564346",
+          "node": "R00-M0-NC-I:J18-U11",
+          "level": "FATAL",
+          "message": "ciod: Error reading message prefix on CioStream socket to 172.16.96.116:52330, Link has been severed"
+        },
+        {
+          "log_id": "L-4295763",
+          "ts": "2005-11-27 02:51:20.383337",
+          "node": "R00-M1-N8-I:J18-U11",
+          "level": "FATAL",
+          "message": "ciod: Error reading message prefix on CioStream socket to 172.16.96.116:52340, Link has been severed"
+        },
+        {
+          "log_id": "L-4295819",
+          "ts": "2005-11-27 02:51:29.868214",
+          "node": "R00-M1-NC-I:J18-U01",
+          "level": "FATAL",
+          "message": "ciod: Error reading message prefix on CioStream socket to 172.16.96.116:52341, Link has been severed"
+        },
+        {
+          "log_id": "L-4296182",
+          "ts": "2005-11-27 02:52:29.273510",
+          "node": "R00-M0-NC-I:J18-U01",
+          "level": "FATAL",
+          "message": "ciod: Error reading message prefix on CioStream socket to 172.16.96.116:52329, Link has been severed"
+        },
+        {
+          "log_id": "L-4296185",
+          "ts": "2005-11-27 02:52:29.749186",
+          "node": "R00-M1-N8-I:J18-U01",
+          "level": "FATAL",
+          "message": "ciod: Error reading message prefix on CioStream socket to 172.16.96.116:52339, Link has been severed"
+        }
+      ]
+    },
+    {
+      "failure_start": "2005-11-27 04:34:20.634641+00:00",
+      "failure_racks": [
+        "R00",
+        "R01",
+        "R02",
+        "R03",
+        "R04",
+        "R05",
+        "R06",
+        "R07",
+        "R10",
+        "R11",
+        "R12",
+        "R13",
+        "R14",
+        "R15",
+        "R16",
+        "R17",
+        "R20",
+        "R21",
+        "R22",
+        "R23",
+        "R24",
+        "R25",
+        "R26",
+        "R27",
+        "R30",
+        "R31",
+        "R32",
+        "R33",
+        "R34",
+        "R35",
+        "R36",
+        "R37"
+      ],
+      "failure_categories": [
+        "APPSEV"
+      ],
+      "episode_ids": [
+        "EP-06622",
+        "EP-06623",
+        "EP-06624",
+        "EP-06625",
+        "EP-06626"
+      ],
+      "warning": {
+        "anomaly_id": "AN-6313",
+        "rack": "R00",
+        "level": "serious",
+        "alert_time": "2005-11-27 02:55:00+00:00",
+        "signal": "susp_errors",
+        "observed": 16.0,
+        "normal": 0.0,
+        "z_score": 64.0
+      },
+      "same_rack": true,
+      "lead_min": 99.3,
+      "evidence_templates": [
+        {
+          "template_id": "T337",
+          "count": 16,
+          "text": "ciod: Received signal 15, code=0, errno=0, address=0x000001f2"
+        },
+        {
+          "template_id": "T341",
+          "count": 16,
+          "text": "ciod: Error reading message prefix on CioStream socket to 172.16.96.116:52329, Link has been severed"
+        }
+      ],
+      "evidence_log_lines": [
+        {
+          "log_id": "L-4295758",
+          "ts": "2005-11-27 02:51:19.564346",
+          "node": "R00-M0-NC-I:J18-U11",
+          "level": "FATAL",
+          "message": "ciod: Error reading message prefix on CioStream socket to 172.16.96.116:52330, Link has been severed"
+        },
+        {
+          "log_id": "L-4295763",
+          "ts": "2005-11-27 02:51:20.383337",
+          "node": "R00-M1-N8-I:J18-U11",
+          "level": "FATAL",
+          "message": "ciod: Error reading message prefix on CioStream socket to 172.16.96.116:52340, Link has been severed"
+        },
+        {
+          "log_id": "L-4295819",
+          "ts": "2005-11-27 02:51:29.868214",
+          "node": "R00-M1-NC-I:J18-U01",
+          "level": "FATAL",
+          "message": "ciod: Error reading message prefix on CioStream socket to 172.16.96.116:52341, Link has been severed"
+        },
+        {
+          "log_id": "L-4296182",
+          "ts": "2005-11-27 02:52:29.273510",
+          "node": "R00-M0-NC-I:J18-U01",
+          "level": "FATAL",
+          "message": "ciod: Error reading message prefix on CioStream socket to 172.16.96.116:52329, Link has been severed"
+        },
+        {
+          "log_id": "L-4296185",
+          "ts": "2005-11-27 02:52:29.749186",
+          "node": "R00-M1-N8-I:J18-U01",
+          "level": "FATAL",
+          "message": "ciod: Error reading message prefix on CioStream socket to 172.16.96.116:52339, Link has been severed"
+        }
+      ]
+    },
+    {
+      "failure_start": "2005-11-28 18:54:21.223898+00:00",
+      "failure_racks": [
+        "R40",
+        "R41",
+        "R42",
+        "R43",
+        "R44",
+        "R45",
+        "R46",
+        "R47",
+        "R50",
+        "R51",
+        "R52",
+        "R53",
+        "R54",
+        "R55",
+        "R56",
+        "R57",
+        "R60",
+        "R61",
+        "R62",
+        "R63",
+        "R64",
+        "R65",
+        "R66",
+        "R67",
+        "R70",
+        "R71",
+        "R72",
+        "R73",
+        "R74",
+        "R75",
+        "R76",
+        "R77"
+      ],
+      "failure_categories": [
+        "APPSEV"
+      ],
+      "episode_ids": [
+        "EP-06719",
+        "EP-06720",
+        "EP-06721",
+        "EP-06722",
+        "EP-06723"
+      ],
+      "warning": {
+        "anomaly_id": "AN-6441",
+        "rack": "R63",
+        "level": "serious",
+        "alert_time": "2005-11-28 18:05:00+00:00",
+        "signal": "susp_errors",
+        "observed": 792.0,
+        "normal": 0.0,
+        "z_score": 3168.0
+      },
+      "same_rack": true,
+      "lead_min": 49.4,
+      "evidence_templates": [
+        {
+          "template_id": "T336",
+          "count": 180,
+          "text": "fpr14=0xffffffff ffffffff 048e074a 403a9c74"
+        },
+        {
+          "template_id": "T364",
+          "count": 140,
+          "text": "fpr0=0x10055620 00000000 00094fa5 7ffff980"
+        },
+        {
+          "template_id": "T308",
+          "count": 80,
+          "text": "r00=0xfffffff4 r01=0x00085fa0 r02=0x1eeeeeee r03=0x00000000"
+        }
+      ],
+      "evidence_log_lines": [
+        {
+          "log_id": "L-4302002",
+          "ts": "2005-11-28 17:59:40.291474",
+          "node": "R63-M0-N0-C:J11-U11",
+          "level": "FATAL",
+          "message": "data TLB error interrupt"
+        },
+        {
+          "log_id": "L-4302005",
+          "ts": "2005-11-28 17:59:40.652162",
+          "node": "R63-M0-N0-C:J11-U11",
+          "level": "FATAL",
+          "message": "Machine State Register: 0x00003000"
+        },
+        {
+          "log_id": "L-4302018",
+          "ts": "2005-11-28 17:59:42.378691",
+          "node": "R63-M0-N0-C:J11-U11",
+          "level": "FATAL",
+          "message": "Core Configuration Register 0: 0x00002000"
+        },
+        {
+          "log_id": "L-4302027",
+          "ts": "2005-11-28 17:59:43.541293",
+          "node": "R63-M0-N0-C:J11-U11",
+          "level": "FATAL",
+          "message": "General Purpose Registers:"
+        },
+        {
+          "log_id": "L-4302028",
+          "ts": "2005-11-28 17:59:43.665802",
+          "node": "R63-M0-N0-C:J11-U11",
+          "level": "FATAL",
+          "message": "r00=0xfffffff4 r01=0x00085fa0 r02=0x1eeeeeee r03=0x00000000"
+        }
+      ]
+    },
+    {
+      "failure_start": "2005-11-29 00:33:46.054772+00:00",
+      "failure_racks": [
+        "R00",
+        "R60",
+        "R62",
+        "R63",
+        "R66",
+        "R70"
+      ],
+      "failure_categories": [
+        "KERNSOCK"
+      ],
+      "episode_ids": [
+        "EP-06753",
+        "EP-06754",
+        "EP-06755",
+        "EP-06756",
+        "EP-06757"
+      ],
+      "warning": {
+        "anomaly_id": "AN-6473",
+        "rack": "R50",
+        "level": "serious",
+        "alert_time": "2005-11-29 00:05:00+00:00",
+        "signal": "susp_errors",
+        "observed": 1.0,
+        "normal": 0.0,
+        "z_score": 4.0
+      },
+      "same_rack": false,
+      "lead_min": 28.8,
+      "evidence_templates": [
+        {
+          "template_id": "T366",
+          "count": 1,
+          "text": "idoproxy communication failure: BGLERR_IDO_PKT_TIMEOUT connection lost to node/link/service card"
+        }
+      ],
+      "evidence_log_lines": [
+        {
+          "log_id": "L-4304221",
+          "ts": "2005-11-29 00:00:28.899266",
+          "node": "R50-M1-NC-I:J18-U11",
+          "level": "FATAL",
+          "message": "idoproxy communication failure: BGLERR_IDO_PKT_TIMEOUT connection lost to node/link/service card"
+        }
+      ]
+    },
+    {
+      "failure_start": "2005-11-29 23:25:15.721514+00:00",
+      "failure_racks": [
+        "R67"
+      ],
+      "failure_categories": [
+        "KERNMC"
+      ],
+      "episode_ids": [
+        "EP-06786"
+      ],
+      "warning": {
+        "anomaly_id": "AN-6483",
+        "rack": "R40",
+        "level": "serious",
+        "alert_time": "2005-11-29 21:40:00+00:00",
+        "signal": "susp_errors",
+        "observed": 16.0,
+        "normal": 0.0,
+        "z_score": 64.0
+      },
+      "same_rack": false,
+      "lead_min": 105.3,
+      "evidence_templates": [
+        {
+          "template_id": "T341",
+          "count": 16,
+          "text": "ciod: Error reading message prefix on CioStream socket to 172.16.96.116:46112, Link has been severed"
+        },
+        {
+          "template_id": "T337",
+          "count": 15,
+          "text": "ciod: Received signal 15, code=0, errno=0, address=0x000001f2"
+        }
+      ],
+      "evidence_log_lines": [
+        {
+          "log_id": "L-4305631",
+          "ts": "2005-11-29 21:36:03.115825",
+          "node": "R40-M1-N0-I:J18-U11",
+          "level": "FATAL",
+          "message": "ciod: Error reading message prefix on CioStream socket to 172.16.96.116:46127, Link has been severed"
+        },
+        {
+          "log_id": "L-4305662",
+          "ts": "2005-11-29 21:36:05.372916",
+          "node": "R40-M1-NC-I:J18-U11",
+          "level": "FATAL",
+          "message": "ciod: Error reading message prefix on CioStream socket to 172.16.96.116:46125, Link has been severed"
+        },
+        {
+          "log_id": "L-4305665",
+          "ts": "2005-11-29 21:36:05.560361",
+          "node": "R40-M1-NC-I:J18-U01",
+          "level": "FATAL",
+          "message": "ciod: Error reading message prefix on CioStream socket to 172.16.96.116:46124, Link has been severed"
+        },
+        {
+          "log_id": "L-4305896",
+          "ts": "2005-11-29 21:36:22.666801",
+          "node": "R40-M1-N4-I:J18-U11",
+          "level": "FATAL",
+          "message": "ciod: Error reading message prefix on CioStream socket to 172.16.96.116:46121, Link has been severed"
+        },
+        {
+          "log_id": "L-4305898",
+          "ts": "2005-11-29 21:36:22.800225",
+          "node": "R40-M1-N4-I:J18-U01",
+          "level": "FATAL",
+          "message": "ciod: Error reading message prefix on CioStream socket to 172.16.96.116:46120, Link has been severed"
+        }
+      ]
+    },
+    {
+      "failure_start": "2005-11-30 02:25:55.003857+00:00",
+      "failure_racks": [
+        "R57"
+      ],
+      "failure_categories": [
+        "APPSEV"
+      ],
+      "episode_ids": [
+        "EP-06851"
+      ],
+      "warning": {
+        "anomaly_id": "AN-6556",
+        "rack": "R57",
+        "level": "serious",
+        "alert_time": "2005-11-30 01:40:00+00:00",
+        "signal": "susp_errors",
+        "observed": 16.0,
+        "normal": 0.0,
+        "z_score": 64.0
+      },
+      "same_rack": true,
+      "lead_min": 45.9,
+      "evidence_templates": [
+        {
+          "template_id": "T341",
+          "count": 16,
+          "text": "ciod: Error reading message prefix on CioStream socket to 172.16.96.116:58358, Link has been severed"
+        },
+        {
+          "template_id": "T337",
+          "count": 6,
+          "text": "ciod: Received signal 15, code=0, errno=0, address=0x000001f2"
+        }
+      ],
+      "evidence_log_lines": [
+        {
+          "log_id": "L-4311387",
+          "ts": "2005-11-30 01:35:52.226617",
+          "node": "R57-M0-N4-I:J18-U11",
+          "level": "FATAL",
+          "message": "ciod: Error reading message prefix on CioStream socket to 172.16.96.116:58359, Link has been severed"
+        },
+        {
+          "log_id": "L-4311388",
+          "ts": "2005-11-30 01:35:52.380511",
+          "node": "R57-M0-N4-I:J18-U01",
+          "level": "FATAL",
+          "message": "ciod: Error reading message prefix on CioStream socket to 172.16.96.116:58358, Link has been severed"
+        },
+        {
+          "log_id": "L-4311412",
+          "ts": "2005-11-30 01:35:56.900471",
+          "node": "R57-M1-N4-I:J18-U11",
+          "level": "FATAL",
+          "message": "ciod: Error reading message prefix on CioStream socket to 172.16.96.116:58367, Link has been severed"
+        },
+        {
+          "log_id": "L-4311413",
+          "ts": "2005-11-30 01:35:57.079067",
+          "node": "R57-M1-N4-I:J18-U01",
+          "level": "FATAL",
+          "message": "ciod: Error reading message prefix on CioStream socket to 172.16.96.116:58366, Link has been severed"
+        },
+        {
+          "log_id": "L-4311414",
+          "ts": "2005-11-30 01:35:57.246848",
+          "node": "R57-M0-N0-I:J18-U11",
+          "level": "FATAL",
+          "message": "ciod: Error reading message prefix on CioStream socket to 172.16.96.116:58363, Link has been severed"
+        }
+      ]
+    },
+    {
+      "failure_start": "2005-11-30 15:06:56.346385+00:00",
+      "failure_racks": [
+        "R03",
+        "R04",
+        "R05",
+        "R06",
+        "R07",
+        "R10",
+        "R11",
+        "R13",
+        "R14",
+        "R15",
+        "R17",
+        "R20",
+        "R21",
+        "R22",
+        "R26",
+        "R27",
+        "R30",
+        "R33",
+        "R34",
+        "R36",
+        "R37",
+        "R40",
+        "R43",
+        "R45",
+        "R46",
+        "R50",
+        "R51",
+        "R52",
+        "R53",
+        "R54",
+        "R55",
+        "R57",
+        "R60",
+        "R61",
+        "R62",
+        "R63",
+        "R66",
+        "R70",
+        "R73",
+        "R75",
+        "R77"
+      ],
+      "failure_categories": [
+        "APPSEV"
+      ],
+      "episode_ids": [
+        "EP-06854",
+        "EP-06855",
+        "EP-06856",
+        "EP-06857",
+        "EP-06858"
+      ],
+      "warning": {
+        "anomaly_id": "AN-6572",
+        "rack": "R50",
+        "level": "serious",
+        "alert_time": "2005-11-30 13:10:00+00:00",
+        "signal": "susp_errors",
+        "observed": 1.0,
+        "normal": 0.0,
+        "z_score": 4.0
+      },
+      "same_rack": true,
+      "lead_min": 116.9,
+      "evidence_templates": [
+        {
+          "template_id": "T302",
+          "count": 1,
+          "text": "idoproxy communication failure: socket closed"
+        }
+      ],
+      "evidence_log_lines": [
+        {
+          "log_id": "L-4316271",
+          "ts": "2005-11-30 13:06:34.114498",
+          "node": "R50-M1-NC-I:J18-U11",
+          "level": "FATAL",
+          "message": "idoproxy communication failure: socket closed"
+        }
+      ]
+    },
+    {
+      "failure_start": "2005-12-01 15:56:34.382300+00:00",
+      "failure_racks": [
+        "R47"
+      ],
+      "failure_categories": [
+        "APPSEV"
+      ],
+      "episode_ids": [
+        "EP-06897"
+      ],
+      "warning": {
+        "anomaly_id": "AN-6615",
+        "rack": "R17",
+        "level": "watch",
+        "alert_time": "2005-12-01 14:35:00+00:00",
+        "signal": "rare_templates",
+        "observed": 6.0,
+        "normal": 0.0,
+        "z_score": 6.0
+      },
+      "same_rack": false,
+      "lead_min": 81.6,
+      "evidence_templates": [
+        {
+          "template_id": "T372",
+          "count": 155,
+          "text": "0 microseconds spent in the rbs signal handler during 0 calls. 0 microseconds was the maximum time for a single instance of a correctable ddr."
+        },
+        {
+          "template_id": "T373",
+          "count": 155,
+          "text": "10576 total interrupts. 0 critical input interrupts. 0 microseconds total spent on critical input interrupts, 0 microseconds max time in a critical input interrupt."
+        }
+      ],
+      "evidence_log_lines": [
+        {
+          "log_id": "L-4323760",
+          "ts": "2005-12-01 14:34:45.094935",
+          "node": "R17-M0-NF-C:J09-U11",
+          "level": "INFO",
+          "message": "0 microseconds spent in the rbs signal handler during 0 calls. 0 microseconds was the maximum time for a single instance of a correctable ddr."
+        },
+        {
+          "log_id": "L-4323761",
+          "ts": "2005-12-01 14:34:45.163891",
+          "node": "R17-M0-NF-C:J09-U11",
+          "level": "INFO",
+          "message": "10732 total interrupts. 0 critical input interrupts. 0 microseconds total spent on critical input interrupts, 0 microseconds max time in a critical input interrupt."
+        },
+        {
+          "log_id": "L-4323762",
+          "ts": "2005-12-01 14:34:45.267843",
+          "node": "R17-M0-NF-C:J15-U11",
+          "level": "INFO",
+          "message": "0 microseconds spent in the rbs signal handler during 0 calls. 0 microseconds was the maximum time for a single instance of a correctable ddr."
+        },
+        {
+          "log_id": "L-4323763",
+          "ts": "2005-12-01 14:34:45.287951",
+          "node": "R17-M0-NF-C:J15-U11",
+          "level": "INFO",
+          "message": "10730 total interrupts. 0 critical input interrupts. 0 microseconds total spent on critical input interrupts, 0 microseconds max time in a critical input interrupt."
+        },
+        {
+          "log_id": "L-4323765",
+          "ts": "2005-12-01 14:34:45.318357",
+          "node": "R17-M0-NF-C:J11-U11",
+          "level": "INFO",
+          "message": "0 microseconds spent in the rbs signal handler during 0 calls. 0 microseconds was the maximum time for a single instance of a correctable ddr."
+        }
+      ]
+    },
+    {
+      "failure_start": "2005-12-01 17:17:11.808809+00:00",
+      "failure_racks": [
+        "R00",
+        "R47"
+      ],
+      "failure_categories": [
+        "APPSEV"
+      ],
+      "episode_ids": [
+        "EP-06899",
+        "EP-06901"
+      ],
+      "warning": {
+        "anomaly_id": "AN-6617",
+        "rack": "R47",
+        "level": "serious",
+        "alert_time": "2005-12-01 16:00:00+00:00",
+        "signal": "susp_errors",
+        "observed": 8.0,
+        "normal": 0.0,
+        "z_score": 32.0
+      },
+      "same_rack": true,
+      "lead_min": 77.2,
+      "evidence_templates": [
+        {
+          "template_id": "T341",
+          "count": 8,
+          "text": "ciod: Error reading message prefix on CioStream socket to 172.16.96.116:41221, Link has been severed"
+        }
+      ],
+      "evidence_log_lines": [
+        {
+          "log_id": "L-4455445",
+          "ts": "2005-12-01 15:56:34.382300",
+          "node": "R47-M1-NC-I:J18-U11",
+          "level": "FATAL",
+          "message": "ciod: Error reading message prefix on CioStream socket to 172.16.96.116:41241, Link has been severed"
+        },
+        {
+          "log_id": "L-4455446",
+          "ts": "2005-12-01 15:56:34.543345",
+          "node": "R47-M1-NC-I:J18-U01",
+          "level": "FATAL",
+          "message": "ciod: Error reading message prefix on CioStream socket to 172.16.96.116:41239, Link has been severed"
+        },
+        {
+          "log_id": "L-4455447",
+          "ts": "2005-12-01 15:56:34.671347",
+          "node": "R47-M1-N8-I:J18-U11",
+          "level": "FATAL",
+          "message": "ciod: Error reading message prefix on CioStream socket to 172.16.96.116:41229, Link has been severed"
+        },
+        {
+          "log_id": "L-4455448",
+          "ts": "2005-12-01 15:56:34.798703",
+          "node": "R47-M1-N8-I:J18-U01",
+          "level": "FATAL",
+          "message": "ciod: Error reading message prefix on CioStream socket to 172.16.96.116:41228, Link has been severed"
+        },
+        {
+          "log_id": "L-4455449",
+          "ts": "2005-12-01 15:56:34.929082",
+          "node": "R47-M1-N0-I:J18-U11",
+          "level": "FATAL",
+          "message": "ciod: Error reading message prefix on CioStream socket to 172.16.96.116:41236, Link has been severed"
+        }
+      ]
+    },
+    {
+      "failure_start": "2005-12-01 18:38:58.196899+00:00",
+      "failure_racks": [
+        "R01"
+      ],
+      "failure_categories": [
+        "APPSEV"
+      ],
+      "episode_ids": [
+        "EP-06902"
+      ],
+      "warning": {
+        "anomaly_id": "AN-6618",
+        "rack": "R47",
+        "level": "serious",
+        "alert_time": "2005-12-01 17:20:00+00:00",
+        "signal": "susp_errors",
+        "observed": 8.0,
+        "normal": 0.0,
+        "z_score": 32.0
+      },
+      "same_rack": false,
+      "lead_min": 79.0,
+      "evidence_templates": [
+        {
+          "template_id": "T341",
+          "count": 8,
+          "text": "ciod: Error reading message prefix on CioStream socket to 172.16.96.116:36715, Link has been severed"
+        }
+      ],
+      "evidence_log_lines": [
+        {
+          "log_id": "L-4588193",
+          "ts": "2005-12-01 17:17:11.808809",
+          "node": "R47-M1-NC-I:J18-U11",
+          "level": "FATAL",
+          "message": "ciod: Error reading message prefix on CioStream socket to 172.16.96.116:36727, Link has been severed"
+        },
+        {
+          "log_id": "L-4588194",
+          "ts": "2005-12-01 17:17:11.982094",
+          "node": "R47-M1-NC-I:J18-U01",
+          "level": "FATAL",
+          "message": "ciod: Error reading message prefix on CioStream socket to 172.16.96.116:36726, Link has been severed"
+        },
+        {
+          "log_id": "L-4588195",
+          "ts": "2005-12-01 17:17:12.118926",
+          "node": "R47-M1-N8-I:J18-U11",
+          "level": "FATAL",
+          "message": "ciod: Error reading message prefix on CioStream socket to 172.16.96.116:36722, Link has been severed"
+        },
+        {
+          "log_id": "L-4588196",
+          "ts": "2005-12-01 17:17:12.250060",
+          "node": "R47-M1-N8-I:J18-U01",
+          "level": "FATAL",
+          "message": "ciod: Error reading message prefix on CioStream socket to 172.16.96.116:36719, Link has been severed"
+        },
+        {
+          "log_id": "L-4588197",
+          "ts": "2005-12-01 17:17:12.385571",
+          "node": "R47-M1-N0-I:J18-U11",
+          "level": "FATAL",
+          "message": "ciod: Error reading message prefix on CioStream socket to 172.16.96.116:36725, Link has been severed"
+        }
+      ]
+    },
+    {
+      "failure_start": "2005-12-03 15:01:12.086435+00:00",
+      "failure_racks": [
+        "R00",
+        "R01",
+        "R02",
+        "R03",
+        "R04",
+        "R05",
+        "R06",
+        "R07",
+        "R10",
+        "R11",
+        "R12",
+        "R13",
+        "R14",
+        "R15",
+        "R16",
+        "R17",
+        "R20",
+        "R21",
+        "R22",
+        "R23",
+        "R24",
+        "R25",
+        "R26",
+        "R27",
+        "R30",
+        "R31",
+        "R32",
+        "R33",
+        "R34",
+        "R35",
+        "R36",
+        "R37",
+        "R47",
+        "R60",
+        "R61",
+        "R64",
+        "R65",
+        "R70",
+        "R71",
+        "R72",
+        "R73",
+        "R74",
+        "R75",
+        "R76",
+        "R77"
+      ],
+      "failure_categories": [
+        "APPSEV"
+      ],
+      "episode_ids": [
+        "EP-07092",
+        "EP-07093",
+        "EP-07094",
+        "EP-07095",
+        "EP-07096"
+      ],
+      "warning": {
+        "anomaly_id": "AN-6807",
+        "rack": "R47",
+        "level": "serious",
+        "alert_time": "2005-12-03 13:10:00+00:00",
+        "signal": "susp_errors",
+        "observed": 8.0,
+        "normal": 0.0,
+        "z_score": 32.0
+      },
+      "same_rack": true,
+      "lead_min": 111.2,
+      "evidence_templates": [
+        {
+          "template_id": "T236",
+          "count": 8,
+          "text": "Lustre mount FAILED : bglio629 : block_id : location"
+        }
+      ],
+      "evidence_log_lines": [
+        {
+          "log_id": "L-4599069",
+          "ts": "2005-12-03 13:08:59.197183",
+          "node": "R47-M1-N0-I:J18-U01",
+          "level": "FATAL",
+          "message": "Lustre mount FAILED : bglio630 : block_id : location"
+        },
+        {
+          "log_id": "L-4599070",
+          "ts": "2005-12-03 13:08:59.332545",
+          "node": "R47-M1-N8-I:J18-U11",
+          "level": "FATAL",
+          "message": "Lustre mount FAILED : bglio637 : block_id : location"
+        },
+        {
+          "log_id": "L-4599071",
+          "ts": "2005-12-03 13:08:59.498772",
+          "node": "R47-M1-N0-I:J18-U11",
+          "level": "FATAL",
+          "message": "Lustre mount FAILED : bglio629 : block_id : location"
+        },
+        {
+          "log_id": "L-4599072",
+          "ts": "2005-12-03 13:09:01.170501",
+          "node": "R47-M1-N4-I:J18-U01",
+          "level": "FATAL",
+          "message": "Lustre mount FAILED : bglio632 : block_id : location"
+        },
+        {
+          "log_id": "L-4599073",
+          "ts": "2005-12-03 13:09:01.405366",
+          "node": "R47-M1-NC-I:J18-U11",
+          "level": "FATAL",
+          "message": "Lustre mount FAILED : bglio639 : block_id : location"
+        }
+      ]
+    },
+    {
+      "failure_start": "2005-12-03 15:57:10.801718+00:00",
+      "failure_racks": [
+        "R47"
+      ],
+      "failure_categories": [
+        "APPSEV"
+      ],
+      "episode_ids": [
+        "EP-07138"
+      ],
+      "warning": {
+        "anomaly_id": "AN-6840",
+        "rack": "R47",
+        "level": "serious",
+        "alert_time": "2005-12-03 15:05:00+00:00",
+        "signal": "susp_errors",
+        "observed": 8.0,
+        "normal": 0.0,
+        "z_score": 32.0
+      },
+      "same_rack": true,
+      "lead_min": 52.2,
+      "evidence_templates": [
+        {
+          "template_id": "T341",
+          "count": 8,
+          "text": "ciod: Error reading message prefix on CioStream socket to 172.16.96.116:50993, Link has been severed"
+        }
+      ],
+      "evidence_log_lines": [
+        {
+          "log_id": "L-4599164",
+          "ts": "2005-12-03 15:01:12.386336",
+          "node": "R47-M1-NC-I:J18-U11",
+          "level": "FATAL",
+          "message": "ciod: Error reading message prefix on CioStream socket to 172.16.96.116:51000, Link has been severed"
+        },
+        {
+          "log_id": "L-4599166",
+          "ts": "2005-12-03 15:01:12.574938",
+          "node": "R47-M1-NC-I:J18-U01",
+          "level": "FATAL",
+          "message": "ciod: Error reading message prefix on CioStream socket to 172.16.96.116:50999, Link has been severed"
+        },
+        {
+          "log_id": "L-4599172",
+          "ts": "2005-12-03 15:01:12.696950",
+          "node": "R47-M1-N8-I:J18-U11",
+          "level": "FATAL",
+          "message": "ciod: Error reading message prefix on CioStream socket to 172.16.96.116:50996, Link has been severed"
+        },
+        {
+          "log_id": "L-4599177",
+          "ts": "2005-12-03 15:01:13.149881",
+          "node": "R47-M1-N8-I:J18-U01",
+          "level": "FATAL",
+          "message": "ciod: Error reading message prefix on CioStream socket to 172.16.96.116:50995, Link has been severed"
+        },
+        {
+          "log_id": "L-4599183",
+          "ts": "2005-12-03 15:01:13.273452",
+          "node": "R47-M1-N0-I:J18-U11",
+          "level": "FATAL",
+          "message": "ciod: Error reading message prefix on CioStream socket to 172.16.96.116:50998, Link has been severed"
+        }
+      ]
+    },
+    {
+      "failure_start": "2005-12-04 18:31:18.662257+00:00",
+      "failure_racks": [
+        "R50",
+        "R60",
+        "R62",
+        "R63",
+        "R66",
+        "R71"
+      ],
+      "failure_categories": [
+        "KERNRTSP",
+        "KERNSOCK"
+      ],
+      "episode_ids": [
+        "EP-07177",
+        "EP-07178",
+        "EP-07179",
+        "EP-07180",
+        "EP-07181"
+      ],
+      "warning": {
+        "anomaly_id": "AN-6871",
+        "rack": "R22",
+        "level": "serious",
+        "alert_time": "2005-12-04 17:10:00+00:00",
+        "signal": "susp_errors",
+        "observed": 2.0,
+        "normal": 0.0,
+        "z_score": 8.0
+      },
+      "same_rack": false,
+      "lead_min": 81.3,
+      "evidence_templates": [
+        {
+          "template_id": "T341",
+          "count": 2,
+          "text": "ciod: Error reading message prefix on CioStream socket to 172.16.96.116:57322, Link has been severed"
+        },
+        {
+          "template_id": "T301",
+          "count": 1,
+          "text": "1 L3 EDRAM error(s) (dcr 0x0157) detected and corrected over 2487 seconds"
+        }
+      ],
+      "evidence_log_lines": [
+        {
+          "log_id": "L-4615163",
+          "ts": "2005-12-04 17:05:23.200964",
+          "node": "R22-M0-N6-C:J16-U11",
+          "level": "INFO",
+          "message": "1 L3 EDRAM error(s) (dcr 0x0157) detected and corrected over 2487 seconds"
+        },
+        {
+          "log_id": "L-4615306",
+          "ts": "2005-12-04 17:05:49.694059",
+          "node": "R22-M1-N8-I:J18-U11",
+          "level": "FATAL",
+          "message": "ciod: Error reading message prefix on CioStream socket to 172.16.96.116:57323, Link has been severed"
+        },
+        {
+          "log_id": "L-4615307",
+          "ts": "2005-12-04 17:05:49.866927",
+          "node": "R22-M1-N8-I:J18-U01",
+          "level": "FATAL",
+          "message": "ciod: Error reading message prefix on CioStream socket to 172.16.96.116:57322, Link has been severed"
+        }
+      ]
+    },
+    {
+      "failure_start": "2005-12-04 19:15:26.629367+00:00",
+      "failure_racks": [
+        "R60",
+        "R61",
+        "R62",
+        "R63",
+        "R64",
+        "R65",
+        "R66",
+        "R67",
+        "R70"
+      ],
+      "failure_categories": [
+        "APPSEV",
+        "KERNSERV"
+      ],
+      "episode_ids": [
+        "EP-07183",
+        "EP-07185",
+        "EP-07186",
+        "EP-07187",
+        "EP-07188"
+      ],
+      "warning": {
+        "anomaly_id": "AN-6891",
+        "rack": "R60",
+        "level": "serious",
+        "alert_time": "2005-12-04 19:05:00+00:00",
+        "signal": "susp_errors",
+        "observed": 1.0,
+        "normal": 0.0,
+        "z_score": 4.0
+      },
+      "same_rack": true,
+      "lead_min": 10.4,
+      "evidence_templates": [
+        {
+          "template_id": "T302",
+          "count": 1,
+          "text": "idoproxy communication failure: socket closed"
+        }
+      ],
+      "evidence_log_lines": [
+        {
+          "log_id": "L-4616117",
+          "ts": "2005-12-04 19:00:55.699683",
+          "node": "R60-M1-NC-I:J18-U11",
+          "level": "FATAL",
+          "message": "idoproxy communication failure: socket closed"
+        }
+      ]
+    },
+    {
+      "failure_start": "2005-12-04 19:51:06.510721+00:00",
+      "failure_racks": [
+        "R40",
+        "R41",
+        "R42",
+        "R43",
+        "R44",
+        "R45",
+        "R46",
+        "R47",
+        "R50",
+        "R51",
+        "R52",
+        "R53",
+        "R54",
+        "R55",
+        "R56",
+        "R57"
+      ],
+      "failure_categories": [
+        "KERNMNTF"
+      ],
+      "episode_ids": [
+        "EP-07193",
+        "EP-07194",
+        "EP-07195",
+        "EP-07196",
+        "EP-07197"
+      ],
+      "warning": {
+        "anomaly_id": "AN-6890",
+        "rack": "R50",
+        "level": "serious",
+        "alert_time": "2005-12-04 19:05:00+00:00",
+        "signal": "susp_errors",
+        "observed": 1.0,
+        "normal": 0.0,
+        "z_score": 4.0
+      },
+      "same_rack": true,
+      "lead_min": 46.1,
+      "evidence_templates": [
+        {
+          "template_id": "T302",
+          "count": 1,
+          "text": "idoproxy communication failure: socket closed"
+        }
+      ],
+      "evidence_log_lines": [
+        {
+          "log_id": "L-4616116",
+          "ts": "2005-12-04 19:00:55.676264",
+          "node": "R50-M1-NC-I:J18-U11",
+          "level": "FATAL",
+          "message": "idoproxy communication failure: socket closed"
+        }
+      ]
+    },
+    {
+      "failure_start": "2005-12-06 13:33:12.948203+00:00",
+      "failure_racks": [
+        "R12"
+      ],
+      "failure_categories": [
+        "KERNRTSP"
+      ],
+      "episode_ids": [
+        "EP-07230"
+      ],
+      "warning": {
+        "anomaly_id": "AN-6934",
+        "rack": "R63",
+        "level": "serious",
+        "alert_time": "2005-12-06 12:50:00+00:00",
+        "signal": "susp_errors",
+        "observed": 1.0,
+        "normal": 0.0,
+        "z_score": 4.0
+      },
+      "same_rack": false,
+      "lead_min": 43.2,
+      "evidence_templates": [
+        {
+          "template_id": "T302",
+          "count": 1,
+          "text": "idoproxy communication failure: socket closed"
+        }
+      ],
+      "evidence_log_lines": [
+        {
+          "log_id": "L-4624281",
+          "ts": "2005-12-06 12:49:52.168455",
+          "node": "R63-M0-NC-I:J18-U11",
+          "level": "FATAL",
+          "message": "idoproxy communication failure: socket closed"
+        }
+      ]
+    },
+    {
+      "failure_start": "2005-12-07 03:34:51.600628+00:00",
+      "failure_racks": [
+        "R63"
+      ],
+      "failure_categories": [
+        "APPSEV"
+      ],
+      "episode_ids": [
+        "EP-07232"
+      ],
+      "warning": {
+        "anomaly_id": "AN-6937",
+        "rack": "R03",
+        "level": "serious",
+        "alert_time": "2005-12-07 01:50:00+00:00",
+        "signal": "susp_errors",
+        "observed": 121.0,
+        "normal": 0.0,
+        "z_score": 484.0
+      },
+      "same_rack": false,
+      "lead_min": 104.9,
+      "evidence_templates": [
+        {
+          "template_id": "T336",
+          "count": 64,
+          "text": "fpr0=0xffffffff ffffffff ffffffff ffffffff"
+        },
+        {
+          "template_id": "T308",
+          "count": 16,
+          "text": "r00=0x00003000 r01=0x00088850 r02=0x1eeeeeee r03=0x0000f048"
+        },
+        {
+          "template_id": "T321",
+          "count": 12,
+          "text": "invalid (Inf-Inf)........................0"
+        }
+      ],
+      "evidence_log_lines": [
+        {
+          "log_id": "L-4627326",
+          "ts": "2005-12-07 01:42:21.572502",
+          "node": "R03-M0-N7-C:J07-U01",
+          "level": "FATAL",
+          "message": "Machine Check Status Register: 0xa0800000"
+        },
+        {
+          "log_id": "L-4627336",
+          "ts": "2005-12-07 01:42:23.009834",
+          "node": "R03-M0-N7-C:J07-U01",
+          "level": "FATAL",
+          "message": "Machine State Register: 0x00003000"
+        },
+        {
+          "log_id": "L-4627349",
+          "ts": "2005-12-07 01:42:25.051362",
+          "node": "R03-M0-N7-C:J07-U01",
+          "level": "FATAL",
+          "message": "Core Configuration Register 0: 0x00002000"
+        },
+        {
+          "log_id": "L-4627363",
+          "ts": "2005-12-07 01:42:27.104698",
+          "node": "R03-M0-N7-C:J07-U01",
+          "level": "FATAL",
+          "message": "disable speculative access...............0"
+        },
+        {
+          "log_id": "L-4627364",
+          "ts": "2005-12-07 01:42:27.243181",
+          "node": "R03-M0-N7-C:J07-U01",
+          "level": "FATAL",
+          "message": "close EDRAM pages as soon as possible....0"
+        }
+      ]
+    },
+    {
+      "failure_start": "2005-12-07 04:24:05.939993+00:00",
+      "failure_racks": [
+        "R40",
+        "R41",
+        "R42",
+        "R43",
+        "R44",
+        "R45",
+        "R46",
+        "R47",
+        "R50",
+        "R51",
+        "R52",
+        "R53",
+        "R54",
+        "R55",
+        "R56",
+        "R57"
+      ],
+      "failure_categories": [
+        "APPSEV"
+      ],
+      "episode_ids": [
+        "EP-07234",
+        "EP-07235",
+        "EP-07236",
+        "EP-07237",
+        "EP-07238"
+      ],
+      "warning": {
+        "anomaly_id": "AN-6938",
+        "rack": "R63",
+        "level": "serious",
+        "alert_time": "2005-12-07 03:35:00+00:00",
+        "signal": "susp_errors",
+        "observed": 8.0,
+        "normal": 0.0,
+        "z_score": 32.0
+      },
+      "same_rack": false,
+      "lead_min": 49.1,
+      "evidence_templates": [
+        {
+          "template_id": "T341",
+          "count": 8,
+          "text": "ciod: Error reading message prefix on CioStream socket to 172.16.96.116:45195, Link has been severed"
+        }
+      ],
+      "evidence_log_lines": [
+        {
+          "log_id": "L-4634050",
+          "ts": "2005-12-07 03:34:51.600628",
+          "node": "R63-M0-N0-I:J18-U11",
+          "level": "FATAL",
+          "message": "ciod: Error reading message prefix on CioStream socket to 172.16.96.116:45202, Link has been severed"
+        },
+        {
+          "log_id": "L-4634052",
+          "ts": "2005-12-07 03:34:51.679112",
+          "node": "R63-M0-N0-I:J18-U01",
+          "level": "FATAL",
+          "message": "ciod: Error reading message prefix on CioStream socket to 172.16.96.116:45201, Link has been severed"
+        },
+        {
+          "log_id": "L-4634053",
+          "ts": "2005-12-07 03:34:51.732760",
+          "node": "R63-M0-NC-I:J18-U11",
+          "level": "FATAL",
+          "message": "ciod: Error reading message prefix on CioStream socket to 172.16.96.116:45200, Link has been severed"
+        },
+        {
+          "log_id": "L-4634055",
+          "ts": "2005-12-07 03:34:51.840343",
+          "node": "R63-M0-NC-I:J18-U01",
+          "level": "FATAL",
+          "message": "ciod: Error reading message prefix on CioStream socket to 172.16.96.116:45199, Link has been severed"
+        },
+        {
+          "log_id": "L-4634056",
+          "ts": "2005-12-07 03:34:51.868291",
+          "node": "R63-M0-N8-I:J18-U11",
+          "level": "FATAL",
+          "message": "ciod: Error reading message prefix on CioStream socket to 172.16.96.116:45198, Link has been severed"
+        }
+      ]
+    },
+    {
+      "failure_start": "2005-12-08 07:15:19.576599+00:00",
+      "failure_racks": [
+        "R62",
+        "R63"
+      ],
+      "failure_categories": [
+        "APPSEV"
+      ],
+      "episode_ids": [
+        "EP-07255",
+        "EP-07256"
+      ],
+      "warning": {
+        "anomaly_id": "AN-7020",
+        "rack": "R62",
+        "level": "serious",
+        "alert_time": "2005-12-08 06:20:00+00:00",
+        "signal": "susp_errors",
+        "observed": 8.0,
+        "normal": 0.0,
+        "z_score": 32.0
+      },
+      "same_rack": true,
+      "lead_min": 55.3,
+      "evidence_templates": [
+        {
+          "template_id": "T341",
+          "count": 8,
+          "text": "ciod: Error reading message prefix on CioStream socket to 172.16.96.116:44688, Link has been severed"
+        }
+      ],
+      "evidence_log_lines": [
+        {
+          "log_id": "L-4650710",
+          "ts": "2005-12-08 06:18:30.051375",
+          "node": "R62-M0-NC-I:J18-U11",
+          "level": "FATAL",
+          "message": "ciod: Error reading message prefix on CioStream socket to 172.16.96.116:44695, Link has been severed"
+        },
+        {
+          "log_id": "L-4650712",
+          "ts": "2005-12-08 06:18:30.165350",
+          "node": "R62-M0-NC-I:J18-U01",
+          "level": "FATAL",
+          "message": "ciod: Error reading message prefix on CioStream socket to 172.16.96.116:44694, Link has been severed"
+        },
+        {
+          "log_id": "L-4650713",
+          "ts": "2005-12-08 06:18:30.288472",
+          "node": "R62-M0-N0-I:J18-U11",
+          "level": "FATAL",
+          "message": "ciod: Error reading message prefix on CioStream socket to 172.16.96.116:44693, Link has been severed"
+        },
+        {
+          "log_id": "L-4650714",
+          "ts": "2005-12-08 06:18:30.393378",
+          "node": "R62-M0-N0-I:J18-U01",
+          "level": "FATAL",
+          "message": "ciod: Error reading message prefix on CioStream socket to 172.16.96.116:44692, Link has been severed"
+        },
+        {
+          "log_id": "L-4650715",
+          "ts": "2005-12-08 06:18:30.503464",
+          "node": "R62-M0-N4-I:J18-U01",
+          "level": "FATAL",
+          "message": "ciod: Error reading message prefix on CioStream socket to 172.16.96.116:44688, Link has been severed"
+        }
+      ]
+    },
+    {
+      "failure_start": "2005-12-08 16:49:49.746566+00:00",
+      "failure_racks": [
+        "R02",
+        "R03",
+        "R05",
+        "R06",
+        "R07",
+        "R10",
+        "R12",
+        "R13",
+        "R14",
+        "R15",
+        "R16",
+        "R20",
+        "R21",
+        "R22",
+        "R23",
+        "R27",
+        "R30",
+        "R31",
+        "R35",
+        "R36",
+        "R37",
+        "R40",
+        "R42",
+        "R43",
+        "R44",
+        "R45",
+        "R46",
+        "R47",
+        "R50",
+        "R51",
+        "R52",
+        "R53",
+        "R54",
+        "R55",
+        "R56",
+        "R57",
+        "R60",
+        "R62",
+        "R63",
+        "R64",
+        "R65",
+        "R66",
+        "R67",
+        "R70",
+        "R71",
+        "R72",
+        "R73",
+        "R74",
+        "R77"
+      ],
+      "failure_categories": [
+        "KERNMNTF"
+      ],
+      "episode_ids": [
+        "EP-07259",
+        "EP-07260",
+        "EP-07261",
+        "EP-07262",
+        "EP-07263"
+      ],
+      "warning": {
+        "anomaly_id": "AN-7024",
+        "rack": "R00",
+        "level": "serious",
+        "alert_time": "2005-12-08 16:15:00+00:00",
+        "signal": "susp_errors",
+        "observed": 1.0,
+        "normal": 0.0,
+        "z_score": 4.0
+      },
+      "same_rack": false,
+      "lead_min": 34.8,
+      "evidence_templates": [
+        {
+          "template_id": "T302",
+          "count": 1,
+          "text": "idoproxy communication failure: socket closed"
+        }
+      ],
+      "evidence_log_lines": [
+        {
+          "log_id": "L-4650995",
+          "ts": "2005-12-08 16:13:15.357748",
+          "node": "R00-M0-NC-I:J18-U11",
+          "level": "FATAL",
+          "message": "idoproxy communication failure: socket closed"
+        }
+      ]
+    },
+    {
+      "failure_start": "2005-12-18 20:30:59.803976+00:00",
+      "failure_racks": [
+        "R00",
+        "R01",
+        "R02",
+        "R03",
+        "R04",
+        "R05",
+        "R06",
+        "R07",
+        "R10",
+        "R11",
+        "R12",
+        "R13",
+        "R14",
+        "R15",
+        "R16",
+        "R17",
+        "R20",
+        "R21",
+        "R22",
+        "R23",
+        "R24",
+        "R25",
+        "R26",
+        "R27",
+        "R30",
+        "R31",
+        "R32",
+        "R33",
+        "R34",
+        "R35",
+        "R36",
+        "R37",
+        "R40",
+        "R41",
+        "R42",
+        "R43",
+        "R44",
+        "R45",
+        "R46",
+        "R47",
+        "R50",
+        "R51",
+        "R52",
+        "R53",
+        "R54",
+        "R55",
+        "R56",
+        "R57",
+        "R60",
+        "R61",
+        "R62",
+        "R63",
+        "R64",
+        "R65",
+        "R66",
+        "R67",
+        "R70",
+        "R71",
+        "R72",
+        "R73",
+        "R74",
+        "R75",
+        "R76",
+        "R77"
+      ],
+      "failure_categories": [
+        "APPSEV"
+      ],
+      "episode_ids": [
+        "EP-07858",
+        "EP-07859",
+        "EP-07860",
+        "EP-07861",
+        "EP-07862"
+      ],
+      "warning": {
+        "anomaly_id": "AN-7622",
+        "rack": "R62",
+        "level": "serious",
+        "alert_time": "2005-12-18 18:45:00+00:00",
+        "signal": "susp_errors",
+        "observed": 97.0,
+        "normal": 0.0,
+        "z_score": 388.0
+      },
+      "same_rack": true,
+      "lead_min": 106.0,
+      "evidence_templates": [
+        {
+          "template_id": "T336",
+          "count": 18,
+          "text": "fpr14=0xffffffff ffffffff ffffffff ffffffff"
+        },
+        {
+          "template_id": "T364",
+          "count": 14,
+          "text": "fpr0=0xf7b9a788 0001827f 3f6a8c91 3ec756aa"
+        },
+        {
+          "template_id": "T308",
+          "count": 8,
+          "text": "r00=0x00000001 r01=0x1ffa9410 r02=0x1eeeeeee r03=0x000006f8"
+        }
+      ],
+      "evidence_log_lines": [
+        {
+          "log_id": "L-4694194",
+          "ts": "2005-12-18 18:41:50.924244",
+          "node": "R62-M1-NA-C:J14-U01",
+          "level": "FATAL",
+          "message": "Machine Check Status Register: 0x81000000"
+        },
+        {
+          "log_id": "L-4694204",
+          "ts": "2005-12-18 18:41:52.266162",
+          "node": "R62-M1-NA-C:J14-U01",
+          "level": "FATAL",
+          "message": "Machine State Register: 0x0002f900"
+        },
+        {
+          "log_id": "L-4694217",
+          "ts": "2005-12-18 18:41:54.045390",
+          "node": "R62-M1-NA-C:J14-U01",
+          "level": "FATAL",
+          "message": "Core Configuration Register 0: 0x00002000"
+        },
+        {
+          "log_id": "L-4694226",
+          "ts": "2005-12-18 18:41:55.242254",
+          "node": "R62-M1-NA-C:J14-U01",
+          "level": "FATAL",
+          "message": "General Purpose Registers:"
+        },
+        {
+          "log_id": "L-4694227",
+          "ts": "2005-12-18 18:41:55.379511",
+          "node": "R62-M1-NA-C:J14-U01",
+          "level": "FATAL",
+          "message": "r00=0x00000001 r01=0x1ffa9410 r02=0x1eeeeeee r03=0x000006f8"
+        }
+      ]
+    }
+  ]
+}

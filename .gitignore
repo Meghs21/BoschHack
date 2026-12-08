@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Secrets / local tool settings (never commit API keys)
+.env
+.env.*
+.claude/
+
+# Data: download BGL from LogHub (see README); only the small samples are tracked
+data/raw/*
+!data/raw/samples/
+data/processed/
+
+# Large or archived pipeline outputs (regenerate with python graph.py)
+data/outputs/*a2-0.3*
+data/outputs/*a2-0.4*

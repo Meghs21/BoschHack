@@ -1,0 +1,131 @@
+{
+ "split": "2005-11-01 06:00:00+00:00",
+ "dev_end": "2005-12-21 00:00:00+00:00",
+ "rule_choice_on_training": {
+  "earliest": 0.773,
+  "most_lines": 0.707
+ },
+ "train_majority_category": "memory_cpu",
+ "tag_category": {
+  "KERNDTLB": "memory_cpu",
+  "KERNSTOR": "memory_cpu",
+  "KERNMC": "memory_cpu",
+  "KERNTLBE": "memory_cpu",
+  "KERNBIT": "memory_cpu",
+  "KERNPROG": "memory_cpu",
+  "KERNFLOAT": "memory_cpu",
+  "MMCS": "memory_cpu",
+  "APPSEV": "io_node_comm",
+  "APPREAD": "io_node_comm",
+  "APPRES": "io_node_comm",
+  "APPTO": "io_node_comm",
+  "KERNMNTF": "filesystem",
+  "KERNMNT": "filesystem",
+  "APPOUT": "filesystem",
+  "KERNTERM": "job_abort",
+  "KERNRTSP": "job_abort",
+  "KERNRTSA": "job_abort",
+  "KERNREC": "interconnect",
+  "KERNEXT": "interconnect",
+  "APPTORUS": "interconnect",
+  "APPUNAV": "job_config",
+  "APPBUSY": "job_config",
+  "APPCHILD": "job_config",
+  "APPALLOC": "job_config",
+  "KERNMICRO": "control_network",
+  "KERNSOCK": "control_network",
+  "KERNCON": "control_network",
+  "LINKIAP": "control_network",
+  "LINKPAP": "control_network",
+  "LINKDISC": "control_network",
+  "LINKBLL": "control_network",
+  "MASABNORM": "control_network",
+  "MASNORM": "control_network",
+  "MONNULL": "control_network",
+  "MONILL": "control_network",
+  "KERNPOW": "power_thermal",
+  "KERNSERV": "power_thermal",
+  "MONPOW": "power_thermal",
+  "KERNPAN": "kernel_crash",
+  "KERNNOETH": "ethernet"
+ },
+ "train": {
+  "incidents": 346,
+  "with_label_lines": 331,
+  "coverage_known_cause": 0.98,
+  "main_eq_first_failure": 0.982,
+  "main_eq_majority": 0.858,
+  "main_in_labelled_set": 0.988,
+  "labelled_categories_named": 0.973,
+  "main_eq_first_95ci": [
+   0.967,
+   0.994
+  ],
+  "baseline_majority_category": 0.447,
+  "alt_rule_most_lines": {
+   "main_eq_first_failure": 0.707,
+   "main_eq_majority": 0.84,
+   "main_in_labelled_set": 0.994
+  },
+  "categories": {
+   "memory_cpu": 148,
+   "job_abort": 62,
+   "control_network": 43,
+   "filesystem": 37,
+   "io_node_comm": 17,
+   "job_config": 9,
+   "no_threads": 7,
+   "kernel_crash": 7,
+   "ethernet": 6,
+   "power_thermal": 6,
+   "interconnect": 4
+  },
+  "confusion_main_vs_first": {
+   "job_config -> job_abort": 1,
+   "job_config -> memory_cpu": 1,
+   "memory_cpu -> control_network": 1,
+   "interconnect -> job_abort": 1,
+   "filesystem -> memory_cpu": 1,
+   "memory_cpu -> job_abort": 1
+  }
+ },
+ "dev": {
+  "incidents": 121,
+  "with_label_lines": 114,
+  "coverage_known_cause": 0.926,
+  "main_eq_first_failure": 0.921,
+  "main_eq_majority": 0.711,
+  "main_in_labelled_set": 0.93,
+  "labelled_categories_named": 0.817,
+  "main_eq_first_95ci": [
+   0.868,
+   0.965
+  ],
+  "baseline_majority_category": 0.36,
+  "alt_rule_most_lines": {
+   "main_eq_first_failure": 0.605,
+   "main_eq_majority": 0.807,
+   "main_in_labelled_set": 0.939
+  },
+  "categories": {
+   "memory_cpu": 36,
+   "io_node_comm": 35,
+   "control_network": 16,
+   "crash_dump": 7,
+   "power_thermal": 5,
+   "job_abort": 5,
+   "job_config": 4,
+   "kernel_crash": 3,
+   "interconnect": 3,
+   "filesystem": 3,
+   "ethernet": 2,
+   "no_threads": 2
+  },
+  "confusion_main_vs_first": {
+   "crash_dump -> memory_cpu": 6,
+   "memory_cpu -> job_abort": 1,
+   "crash_dump -> control_network": 1,
+   "io_node_comm -> filesystem": 1
+  }
+ }
+}
