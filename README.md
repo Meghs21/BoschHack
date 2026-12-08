@@ -41,7 +41,7 @@ We say this on purpose instead of hiding it.
 
 ```bash
 pip install -r requirements.txt
-python -m pytest -q                                  # 231 pass, 1 skipped (real-data tests skip if the data is missing)
+python -m pytest -q                                  # 231 pass, 1 skipped with the data; a fresh clone without data/processed: 223 pass, 9 skipped
 ```
 
 The data is not in the repo (the raw log is 709 MB). Download `BGL.tar.gz` from LogHub
