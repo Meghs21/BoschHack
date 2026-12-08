@@ -1,0 +1,13 @@
+[
+ {
+  "when": "2026-12-08T05:03:32+00:00",
+  "reason": "final evaluation: all agents frozen at a2-0.5 / a3-0.1 / a4-0.2 / a5-0.1, code at commit c8885f8",
+  "versions": {
+   "agent2": "a2-0.5",
+   "agent3": "a3-0.1",
+   "agent4": "a4-0.2",
+   "agent5": "a5-0.1"
+  },
+  "opening": 1
+ }
+]

@@ -193,7 +193,7 @@ It uses monotonic constraints, a fit → validation → test split with one-hori
 |---|---|---|
 | train | 2005-06-03 → 2005-11-01 06:00 (70% of span) | learning: harmless list, Agent 4 training |
 | **dev-test** | 2005-11-01 06:00 → **2005-12-21 00:00** (49.8 days, 158 strict failure moments) | all scoring, tuning, comparisons |
-| **hold-out (sealed)** | 2005-12-21 00:00 → 2006-01-04 16:00 (~14.7 days, 22 strict failure moments) | scored **once** at the very end |
+| **hold-out (OPENED ONCE 2026-12-08)** | 2005-12-21 00:00 → 2006-01-04 16:00 (~14.7 days, 22 strict failure moments) | scored **once** at the very end |
 - Every dev script stops at the hold-out through `split_time()` / `dev_end()`. Agents still *process* the hold-out (they read no labels).
 - Only `python -m evaluation.score_holdout --final "reason"` scores it. Each opening is logged to `data/outputs/holdout_log.json`; a second needs `--again` and must be reported.
 - Why ~15 days, not 10: the last 10 days held only 18 failure moments (one miss = 5.5 points of recall).
@@ -211,6 +211,34 @@ failure moment (180 in test).
 
 **Loose rules (`evaluate_moments` in scorecard.json):** any rack, up to 120 min before and 60 min after the start,
 30-min moments. Use these only for internal comparisons, never on slides.
+
+## FINAL hold-out results (opened once, 2026-12-08 05:03 UTC, commit c8885f8, a2-0.5 / a3-0.1 / a4-0.2 / a5-0.1)
+**The hold-out is now spent. Any further change must be reported as "after the hold-out"; a second opening needs `--again` and must be stated.**
+Before opening, the scorer gained the end-to-end funnel and Agent 4/5 versions (dev-test pipeline scorecard checked identical after the refactor).
+
+| Hold-out (2005-12-21 → 2006-01-04, 14.7 days, 22 failure moments) | Hold-out | Baseline on the hold-out | Dev-test (for comparison) |
+|---|---|---|---|
+| Agent 2 window P / R / F1 | **1.000 / 1.000 / 1.000** (320 anomalous of 270,400 windows) | any error line 0.941 / 1.000 / 0.970; random precision 0.161 | 0.921 / 0.982 / 0.950 |
+| Strict: detected / alerts right | **100% / 100%** | random times 1.3% / 0.8% | 96.8% / 91.6% |
+| Strict: warned early | 0% | random 1.1% | 8.9% |
+| Agent 3: incidents, purity, coverage, split | 21, 95.2%, **100%**, 0% | | 142*, 94.4%*, 97.2%*, 0%* |
+| Agent 4 escalation Low / Med / High (n = 10 / 8 / 3) | 20% / 25% / 33% (ordered) | base rate 24% | 28% / 36% / 52% |
+| Agent 4 ordinal AUC; High − Low | 0.56; +13 pts, 95% CI [−40, +89] | random ≈ 0.5 | 0.61; +23 pts [+3, +45] |
+| Agent 4 escalations at Med/High: first decision → by the end | 60% → **100%** | | 61% → 77% |
+| Agent 5 category = first labelled failure | **95.2%** [85.7, 100] | always memory/CPU: 61.9% | 92.1% (majority 36.0%) |
+| Pipeline: failures inside an incident, lost between agents | **100%**, 0% | | 96.8%, 0% |
+| Operator workload | 3,229 log lines/day → **1.43 incidents/day**, 100% on a real failure | 23.2 error windows/day, 94.1% | 2.43/day, 94.2% |
+| Time to notice (first alert after failure start) | median 3.0 min, 90% within 4.4 min | | 2.4 min, 4.6 min |
+
+\* Agent 3 dev-test values are the full test period.
+
+**How to read it.** Opened once (2026-12-08, logged in `data/outputs/holdout_log.json`) after every agent was frozen; nothing was
+tuned on it. Detection, grouping and cause categories held up or improved. But the hold-out is a **quieter, easier period**: the
+plain "any error line" rule already reaches F1 0.97 there (0.80 on dev-test), so Agent 2's perfect score adds less over the baseline
+than on dev-test. Agent 4 is the weak part, as expected: bands stay ordered, but with 21 incidents the uncertainty is huge (CI −40 to
++89 points) and AUC is 0.56, so risk stays a triage aid, not a forecast. No failure was warned before it started. Agents 2 and 3 were
+scored on this period once before the hold-out was set, so for them it is not completely fresh. The pipeline funnel counts 23 failure
+moments because its period ends 5 minutes later (to include incidents decided at the very end); the strict scorer counts 22.
 
 ## Current results (BGL, a2-0.5)
 **Dev-test period (2005-11-01 → 2005-12-21, hold-out excluded). These are the numbers to quote from now on:**
@@ -360,6 +388,7 @@ ECOD (PyOD), PCA (loglizer), GBM. Keep the GBM as the Day-2 predictor and retest
 | 2026-12-07 | Slides use the strict (report) rules only | the loose rules credit alerts on other racks |
 | 2026-12-07 | Agent 2 is anomaly detection: main metric = window-level P/R/F1 against label lines | the standard BGL benchmark; the early-warning limits belong to Agent 4 |
 | 2026-12-07 | **a2-0.5**: signal = suspicious errors (error lines minus 121 templates harmless in training) | level-based errors caused 1,733 false alarms, and the ≥ 3 gate caused 498 misses; F1 rose from 0.733 to 0.954 (the EDA notebook's "templates, not severity" advice) |
+| 2026-12-08 | **Hold-out opened once** (all agents frozen, commit c8885f8) | final honest numbers: detection/grouping/categories held (F1 1.0 on an easier period, Agent 5 95%), Agent 4 weak (AUC 0.56, 21 incidents); reported as is |
 | 2026-12-08 | Advisor model = openai/gpt-oss-120b; numbers must come from tools; replay priority follows the risk as of the clock | live test: llama-3.3-70b is not on the account; the model invented a probability that passed the id check; the saved priority leaked the final risk into replay |
 | 2026-12-08 | Advisor LLM = Groq (OpenAI-compatible) with a check-and-fix loop | the key provided is a Groq key; answers must pass the same evidence rules as Agent 5, failures are shown not hidden |
 | 2026-12-08 | Advisor tools first (LLM-agnostic, replay-safe, with an answer checker); LLM later | no API key on this machine; the tools are the part that can leak labels or the future, so they are built and tested first |

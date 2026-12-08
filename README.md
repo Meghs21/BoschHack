@@ -13,11 +13,11 @@ raw logs ─▶ Agent 1 ─▶ Agent 2 ─▶ Agent 3 ─▶ Agent 4 ─▶ Agen
 Dashboard (Streamlit) + Advisor (LLM chat that can only answer through 9 tools, and is checked like Agent 5)
 ```
 
-## Headline results (dev-test period, never used for tuning)
+## Headline results
 
 All numbers are on the **dev-test period** (2005-11-01 06:00 → 2005-12-21, 49.8 days, 158 failure moments).
-Everything was tuned on the training period (the first 70% of the time span). A further ~15 days are a **sealed hold-out**
-that has not been opened yet (see [Honest evaluation](#honest-evaluation)).
+Everything was tuned on the training period (the first 70% of the time span). The last ~15 days were a **sealed hold-out**,
+opened once at the very end: see [Final hold-out results](#final-hold-out-results-opened-once).
 
 | What | Result | Baseline |
 |---|---|---|
@@ -184,9 +184,35 @@ See [dashboard/README.md](dashboard/README.md).
 
 Time to notice: first alert median **2.4 min** after a failure starts (90% within 4.6 min).
 
+## Final hold-out results (opened once)
+
+| Hold-out (2005-12-21 → 2006-01-04, 14.7 days, 22 failure moments) | Hold-out | Baseline on the hold-out | Dev-test (for comparison) |
+|---|---|---|---|
+| Agent 2 window P / R / F1 | **1.000 / 1.000 / 1.000** (320 anomalous of 270,400 windows) | any error line 0.941 / 1.000 / 0.970; random precision 0.161 | 0.921 / 0.982 / 0.950 |
+| Strict: detected / alerts right | **100% / 100%** | random times 1.3% / 0.8% | 96.8% / 91.6% |
+| Strict: warned early | 0% | random 1.1% | 8.9% |
+| Agent 3: incidents, purity, coverage, split | 21, 95.2%, **100%**, 0% | | 142*, 94.4%*, 97.2%*, 0%* |
+| Agent 4 escalation Low / Med / High (n = 10 / 8 / 3) | 20% / 25% / 33% (ordered) | base rate 24% | 28% / 36% / 52% |
+| Agent 4 ordinal AUC; High − Low | 0.56; +13 pts, 95% CI [−40, +89] | random ≈ 0.5 | 0.61; +23 pts [+3, +45] |
+| Agent 4 escalations at Med/High: first decision → by the end | 60% → **100%** | | 61% → 77% |
+| Agent 5 category = first labelled failure | **95.2%** [85.7, 100] | always memory/CPU: 61.9% | 92.1% (majority 36.0%) |
+| Pipeline: failures inside an incident, lost between agents | **100%**, 0% | | 96.8%, 0% |
+| Operator workload | 3,229 log lines/day → **1.43 incidents/day**, 100% on a real failure | 23.2 error windows/day, 94.1% | 2.43/day, 94.2% |
+| Time to notice (first alert after failure start) | median 3.0 min, 90% within 4.4 min | | 2.4 min, 4.6 min |
+
+\* Agent 3 dev-test values are the full test period.
+
+**How to read it.** Opened once (2026-12-08, logged in `data/outputs/holdout_log.json`) after every agent was frozen; nothing was
+tuned on it. Detection, grouping and cause categories held up or improved. But the hold-out is a **quieter, easier period**: the
+plain "any error line" rule already reaches F1 0.97 there (0.80 on dev-test), so Agent 2's perfect score adds less over the baseline
+than on dev-test. Agent 4 is the weak part, as expected: bands stay ordered, but with 21 incidents the uncertainty is huge (CI −40 to
++89 points) and AUC is 0.56, so risk stays a triage aid, not a forecast. No failure was warned before it started. Agents 2 and 3 were
+scored on this period once before the hold-out was set, so for them it is not completely fresh. The pipeline funnel counts 23 failure
+moments because its period ends 5 minutes later (to include incidents decided at the very end); the strict scorer counts 22.
+
 ## Honest evaluation
 - **Time split, never shuffled.** Train = first 70% (to 2005-11-01 06:00). Dev-test to 2005-12-21. **Hold-out** 2005-12-21 → 2006-01-04,
-  sealed in code: only `python -m evaluation.score_holdout --final "reason"` scores it, each opening is logged, and a test fails if other code names it.
+  opened exactly once at the end (results above), sealed in code until then: only `python -m evaluation.score_holdout --final "reason"` scores it, each opening is logged, and a test fails if other code names it.
 - **Labels are for scoring only.** Detectors, correlator, risk and recommender never read them (checked by static tests and by
   flipping all labels and getting identical output). The one exception is Agent 2's harmless-template list, learned on training labels only.
 - **Baselines everywhere**: random times, majority class, naive error count, ML alternatives. Strict rules are used for headline numbers.

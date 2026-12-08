@@ -1,0 +1,256 @@
+{
+ "period": [
+  "2005-12-21 00:00:00+00:00",
+  "2006-01-04 16:00:00+00:00"
+ ],
+ "versions": {
+  "agent2": "a2-0.5",
+  "agent3": "a3-0.1",
+  "agent4": "a4-0.2",
+  "agent5": "a5-0.1"
+ },
+ "by_window": {
+  "test_windows": 270400,
+  "anomalous_windows": 320,
+  "active_windows": 1989,
+  "agent2": {
+   "tp": 320,
+   "fp": 0,
+   "fn": 0,
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0
+  },
+  "any_error_line": {
+   "tp": 320,
+   "fp": 20,
+   "fn": 0,
+   "precision": 0.941,
+   "recall": 1.0,
+   "f1": 0.97
+  },
+  "errors_ge_3_old_rule": {
+   "tp": 268,
+   "fp": 20,
+   "fn": 52,
+   "precision": 0.931,
+   "recall": 0.838,
+   "f1": 0.882
+  },
+  "random_precision_same_count": 0.161
+ },
+ "strict": {
+  "period": [
+   "2005-12-21 00:00:00+00:00",
+   "2006-01-04 16:00:00+00:00"
+  ],
+  "failure_moments_test": 22,
+  "days": 14.7,
+  "agent2_a2-0.5_all": {
+   "alert_moments_per_day": 1.5,
+   "rack_alerts_per_day": 19.43,
+   "detected": 1.0,
+   "warned_early": 0.0,
+   "alerts_right": 1.0,
+   "median_warning_min": null
+  },
+  "serious_only": {
+   "alert_moments_per_day": 1.5,
+   "rack_alerts_per_day": 19.43,
+   "detected": 1.0,
+   "warned_early": 0.0,
+   "alerts_right": 1.0,
+   "median_warning_min": null
+  },
+  "random_time_shifted_avg20": {
+   "alert_moments_per_day": 1.5,
+   "rack_alerts_per_day": 19.43,
+   "detected": 0.013,
+   "warned_early": 0.011,
+   "alerts_right": 0.008,
+   "median_warning_min": 37.94
+  }
+ },
+ "incidents": {
+  "incidents": 21,
+  "failure_moments": 22,
+  "purity": 0.952,
+  "coverage": 1.0,
+  "merged": 0.095,
+  "split": 0.0,
+  "median_duration_min": 5.0,
+  "compression": 13.905
+ },
+ "risk_agent4": {
+  "period": [
+   "2005-12-21 00:00:00+00:00",
+   "2006-01-04 16:05:00+00:00"
+  ],
+  "incidents": 21,
+  "base_escalation_rate": 0.238,
+  "base_more_failures_rate": 0.238,
+  "agent4": {
+   "Low": {
+    "n": 10,
+    "escalation_rate": 0.2,
+    "more_failures_rate": 0.2,
+    "median_duration_min": 5.0,
+    "median_racks": 3.0
+   },
+   "Med": {
+    "n": 8,
+    "escalation_rate": 0.25,
+    "more_failures_rate": 0.25,
+    "median_duration_min": 5.0,
+    "median_racks": 12.0
+   },
+   "High": {
+    "n": 3,
+    "escalation_rate": 0.333,
+    "more_failures_rate": 0.333,
+    "median_duration_min": 5.0,
+    "median_racks": 32.0
+   }
+  },
+  "ordinal_auc_escalated": 0.562,
+  "ordinal_auc_more_failures": 0.562,
+  "high_minus_low_escalation": 0.128,
+  "high_minus_low_95ci": [
+   -0.4,
+   0.889
+  ],
+  "share_of_escalations_flagged_med_or_high": 0.6,
+  "monotonic_on_dev": true,
+  "ablations": {
+   "impact_only_auc": 0.544,
+   "hints_only_auc": 0.544,
+   "random_bands_same_sizes_auc_95pct": 0.744
+  },
+  "matrix": [
+   [
+    "Low",
+    "Low",
+    "Med"
+   ],
+   [
+    "Med",
+    "Med",
+    "High"
+   ]
+  ],
+  "live": {
+   "upgraded_incidents": 3,
+   "upgraded_that_escalated": 3,
+   "median_minutes_start_to_upgrade": 10.0,
+   "escalations_med_or_high_at_first_decision": 0.6,
+   "escalations_med_or_high_by_the_end": 1.0,
+   "step_auc_more_to_come": {
+    "static": 0.548,
+    "live": 0.495,
+    "steps": 26
+   },
+   "note": "an upgrade follows growth that already happened: status, not prediction"
+  },
+  "by_type": {
+   "application/job": {
+    "n": 10,
+    "escalation_rate": 0.2
+   },
+   "system/hardware": {
+    "n": 11,
+    "escalation_rate": 0.273
+   }
+  }
+ },
+ "recommendations_agent5": {
+  "incidents": 21,
+  "with_label_lines": 21,
+  "coverage_known_cause": 0.952,
+  "main_eq_first_failure": 0.952,
+  "main_eq_majority": 0.381,
+  "main_in_labelled_set": 0.952,
+  "labelled_categories_named": 0.681,
+  "main_eq_first_95ci": [
+   0.857,
+   1.0
+  ],
+  "train_majority_category": "memory_cpu",
+  "baseline_majority_category": 0.619
+ },
+ "pipeline_end_to_end": {
+  "period": [
+   "2005-12-21 00:00:00+00:00",
+   "2006-01-04 16:05:00+00:00"
+  ],
+  "failure_moments": 23,
+  "funnel": {
+   "detected_by_agent2": 1.0,
+   "inside_an_incident": 1.0,
+   "incident_rated_high": 0.13,
+   "incident_rated_med_or_high": 0.522,
+   "incident_med_or_high_by_its_end": 0.652,
+   "lost_between_agent2_and_agent3": 0.0,
+   "never_detected": 0.0
+  },
+  "band_of_failures": {
+   "High": 0.13,
+   "Med": 0.391,
+   "Low": 0.478
+  },
+  "minutes_from_failure_start": {
+   "first_alert": {
+    "median": 3.0,
+    "p90": 4.4,
+    "share_before_start": 0.0
+   },
+   "risk_decision": {
+    "median": 2.8,
+    "p90": 4.4,
+    "share_before_start": 0.087
+   }
+  },
+  "workload": {
+   "days": 14.7,
+   "per_day": {
+    "log_lines": 3229.49,
+    "error_lines": 403.34,
+    "suspicious_error_lines": 340.69,
+    "agent2_rack_alerts": 19.43,
+    "agent2_alert_moments": 1.5,
+    "agent3_incidents": 1.43,
+    "agent4_high": 0.2,
+    "agent4_med": 0.55,
+    "agent4_low": 0.68
+   }
+  },
+  "ablation": {
+   "no pipeline: every rack-window with an error line": {
+    "items_per_day": 23.2,
+    "failures_covered": 1.0,
+    "items_on_a_real_failure": 0.941,
+    "note": "window-level scoring (labels per window), shown for scale"
+   },
+   "Agent 2 only: rack alerts": {
+    "items_per_day": 19.4,
+    "failures_covered": 1.0,
+    "items_on_a_real_failure": 1.0
+   },
+   "+ Agent 3: incidents": {
+    "items_per_day": 1.43,
+    "failures_covered": 1.0,
+    "items_on_a_real_failure": 1.0
+   },
+   "+ Agent 4: High + Med only": {
+    "items_per_day": 0.75,
+    "failures_covered": 0.522,
+    "items_on_a_real_failure": 1.0
+   },
+   "+ Agent 4: High only": {
+    "items_per_day": 0.2,
+    "failures_covered": 0.13,
+    "items_on_a_real_failure": 1.0
+   }
+  },
+  "lost_examples": []
+ }
+}
