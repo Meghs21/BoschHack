@@ -93,6 +93,7 @@ def test_incidents_do_not_overlap_in_time(real):
         assert T(b["start"]) >= T(a["end"]) or set(a["racks"]).isdisjoint(b["racks"]), (a["incident_id"], b["incident_id"])
 
 
+@pytest.mark.skipif(not (DATA / "logs.parquet").exists(), reason="data/processed not built")
 def test_evidence_lines_exist_on_incident_racks_and_time(real):
     import duckdb
     incs, _, _ = real

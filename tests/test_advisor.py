@@ -171,7 +171,7 @@ def test_no_label_columns_read():
 
 
 # ---------------------------------------------------------------- real data
-@pytest.mark.skipif(not (ROOT / "data" / "outputs" / "recommendations.json").exists(), reason="needs agent outputs")
+@pytest.mark.skipif(not (ROOT / "data" / "outputs" / "recommendations.json").exists() or not (ROOT / "data/processed/logs.parquet").exists(), reason="needs agent outputs and data/processed")
 def test_real_tools_smoke():
     c = Context(data_dir=ROOT / "data" / "processed", out_dir=ROOT / "data" / "outputs")
     for n, a in [("list_incidents", {"limit": 100}), ("get_incident", {"incident_id": "INC-0384"}), ("get_evidence", {"incident_id": "INC-0384"}),

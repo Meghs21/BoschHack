@@ -57,7 +57,7 @@ def test_split_time_stops_at_holdout():
     assert split < end == HOLDOUT_START
 
 
-@pytest.mark.skipif(not (OUT / "scorecard_strict.json").exists(), reason="outputs absent")
+@pytest.mark.skipif(not (OUT / "scorecard_strict.json").exists() or not (ROOT / "data/processed/windows_5m_rack.parquet").exists(), reason="outputs or data/processed absent")
 def test_saved_dev_scorecards_exclude_holdout():
     s = json.loads((OUT / "scorecard_strict.json").read_text())
     assert datetime.fromisoformat(s["period"][1]) == HOLDOUT_START

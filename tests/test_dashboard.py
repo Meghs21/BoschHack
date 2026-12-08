@@ -73,7 +73,7 @@ def test_no_labels_in_operator_views():
     assert not re.search(r"\"label\"|is_alert|\"alerts\"", app)
 
 
-@pytest.mark.skipif(not (OUT / "recommendations.json").exists(), reason="needs agent outputs")
+@pytest.mark.skipif(not (OUT / "recommendations.json").exists() or not (PROCESSED / "logs.parquet").exists(), reason="needs agent outputs and data/processed")
 def test_real_outputs():
     d = D.load(OUT)
     q = D.queue(d)

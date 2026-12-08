@@ -293,7 +293,7 @@ def test_real_bgl_quality_does_not_regress():
     assert w["agent2"]["f1"] > w["errors_ge_3_old_rule"]["f1"] + 0.15
 
 
-@pytest.mark.skipif(not (ROOT / "data/outputs/anomalies.json").exists(), reason="real outputs not built")
+@pytest.mark.skipif(not (ROOT / "data/outputs/anomalies.json").exists() or not (ROOT / "data/processed/logs.parquet").exists(), reason="real outputs or data/processed not built")
 def test_real_evidence_ids_exist_on_the_right_rack():
     import duckdb
     an = json.loads((ROOT / "data/outputs/anomalies.json").read_text())
