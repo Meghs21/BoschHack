@@ -193,21 +193,27 @@ def replay(cut: datetime, tmp: Path) -> dict:
 
 
 # ---------------------------------------------------------------- report
-def main(do_replay: bool = False, cut: str = "2005-12-01T00:00:00+00:00") -> dict:
-    start, end = split_time()                                  # dev-test only, hold-out sealed
+def score_period(start, end, by_window: dict) -> dict:
+    """Funnel, workload and ablation for incidents and failures starting in [start, end). by_window = that period's window scores."""
     incs = [x for x in json.loads((OUT / "incidents.json").read_text(encoding="utf-8")) if start <= T(x["start"]) < end]
     risk = {r["incident_id"]: r for r in json.loads((OUT / "risk.json").read_text(encoding="utf-8"))}
     al = alerts()
     moms = moments(start, end)
     fun = funnel(moms, al, incs, risk)
-    by_window = json.loads((OUT / "scorecard.json").read_text())["by_window"]
     res = {"period": [str(start), str(end)], **{k: v for k, v in fun.items() if k != "_rows"},
            "workload": workload(start, end, al, incs, risk),
            "ablation": ablation(moms, fun, al, incs, risk, start, end, by_window)}
+    res["lost_examples"] = [r for r in fun["_rows"] if r["detected"] and not r["in_incident"]][:5]
+    return res
+
+
+def main(do_replay: bool = False, cut: str = "2005-12-01T00:00:00+00:00") -> dict:
+    start, end = split_time()                                  # dev-test only, hold-out sealed
+    res = score_period(start, end, json.loads((OUT / "scorecard.json").read_text())["by_window"])
     if do_replay:
+        lost = res.pop("lost_examples")
         res["replay"] = replay(T(cut), Path("data/tmp_replay"))
-    lost = [r for r in fun["_rows"] if r["detected"] and not r["in_incident"]]
-    res["lost_examples"] = lost[:5]
+        res["lost_examples"] = lost
     (OUT / "pipeline_scorecard.json").write_text(json.dumps(res, indent=1, default=str), encoding="utf-8")
     (OUT / "pipeline_scorecard.md").write_text(to_md(res), encoding="utf-8")
     print(to_md(res))

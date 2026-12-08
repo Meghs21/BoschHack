@@ -24,7 +24,9 @@ LOG = OUT / "holdout_log.json"
 def _versions() -> dict:
     from agents.anomaly_detector.config import VERSION as A2
     from agents.correlator.config import VERSION as A3
-    return {"agent2": A2, "agent3": A3}
+    from agents.recommender.recommend import VERSION as A5
+    from agents.risk.config import VERSION as A4
+    return {"agent2": A2, "agent3": A3, "agent4": A4, "agent5": A5}
 
 
 def score_all() -> dict:
@@ -56,6 +58,9 @@ def score_all() -> dict:
     if (OUT / "recommendations.json").exists():
         from evaluation.evaluate_recommendations import score_period as rec_period
         out["recommendations_agent5"] = rec_period(H, end + timedelta(minutes=5))
+    if (OUT / "risk.json").exists():
+        from evaluation.evaluate_pipeline import score_period as pipe_period
+        out["pipeline_end_to_end"] = pipe_period(H, end + timedelta(minutes=5), out["by_window"])
     return out
 
 

@@ -38,8 +38,3 @@
 | + Agent 3: incidents | 2.43 | 96.8% | 94.2% |
 | + Agent 4: High + Med only | 1.23 | 48.7% | 93.4% |
 | + Agent 4: High only | 0.66 | 27.8% | 93.9% |
-
-## 5. Live replay (Agents 2–4 rerun on data cut at 2005-12-01)
-- 3,317,888 rack-windows compared: **0 flag mismatches**
-- incidents that ended ≥ 70 min before the cut: full 425, cut 425, identical 425
-- same risk, hints and live upgrades: 425/425

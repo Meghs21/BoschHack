@@ -72,17 +72,5 @@
    "items_on_a_real_failure": 0.939
   }
  },
- "replay": {
-  "cut": "2005-12-01 00:00:00+00:00",
-  "windows_compared": 3317888,
-  "flag_mismatches": 0,
-  "agent2_alerts_cut_run": 6613,
-  "incidents_ended_before_cut_minus_70min": {
-   "full": 425,
-   "cut": 425,
-   "identical": 425
-  },
-  "risk_identical": "425/425"
- },
  "lost_examples": []
 }
